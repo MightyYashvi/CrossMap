@@ -17,10 +17,21 @@ if not MODEL:
     sys.exit("Set LLM_MODEL in .env")
 client = OpenAI(api_key=os.getenv("LLM_API_KEY"), base_url=os.getenv("LLM_BASE_URL") or None)
 
-Topic = Literal["general", "performance", "chemicals", "emissions", "materials",
-                "packaging", "end_of_life", "energy_water", "social", "other"]
-Evidence = Literal["lab_test", "certificate", "supplier_declaration", "signed_declaration",
-                   "documentation", "site_visit", "other"]
+LAWS = {"DPDP", "PDPA"}   # documents that are laws, not ecolabel standards
+
+ECO_TOPICS = ["general", "performance", "chemicals", "emissions", "materials",
+              "packaging", "end_of_life", "energy_water", "social", "other"]
+LAW_TOPICS = ["definitions_scope", "consent", "notice", "purpose_limitation", "individual_rights",
+              "security", "breach_notification", "cross_border_transfer", "retention", "accuracy",
+              "accountability", "children", "marketing_do_not_call", "enforcement_penalties",
+              "regulator_admin", "other"]
+ECO_EVIDENCE = ["lab_test", "certificate", "supplier_declaration", "signed_declaration",
+                "documentation", "site_visit", "other"]
+LAW_EVIDENCE = ["policy", "notice_or_form", "consent_records", "contract", "records_logs",
+                "breach_response_plan", "officer_appointment", "documentation", "other"]
+
+Topic = Literal[tuple(ECO_TOPICS + LAW_TOPICS)]
+Evidence = Literal[tuple(ECO_EVIDENCE + LAW_EVIDENCE)]
 
 
 COMPARATORS = {"<", "<=", ">", ">=", "=", "range", "none"}
@@ -112,22 +123,22 @@ class Enrichment(BaseModel):
             return 0.5
 
 
-PROMPT = """You extract structured data from one criterion of a GECA ecolabel standard.
+PROMPT = """You extract structured data from one {kind}.
 
 Return ONLY a JSON object with these keys:
 - summary: one plain-English sentence saying what the criterion requires
-- topic: one of general, performance, chemicals, emissions, materials, packaging, end_of_life, energy_water, social, other.
-  Hints: scope -> general; warranty, durability, fitness for purpose -> performance; VOC, formaldehyde, PM10 -> emissions; wood, fabric, recycled content -> materials; wages, safety, human rights, legal compliance -> social
+- topic: one of {topics}.
+  Hints: {hints}
 - limits: list of {{item, comparator, value, unit, value_number}} for every numeric threshold. comparator is one of < <= > >= = range none.
   Copy value and unit EXACTLY as written in the text. value_number is the same value as a plain number (e.g. "seven" -> 7, "0.5mg/L" -> 0.5). If there are no numbers, return [].
 - banned_items: if the criterion bans or prohibits specific substances or materials, list each one by name; else []
 - applies_to: list of product types this criterion applies to, if stated; else []
-- evidence_types: list from lab_test, certificate, supplier_declaration, signed_declaration, documentation, site_visit, other
+- evidence_types: what a company would keep to prove it complies; list from {evidence_types}
 - confidence: number from 0 to 1, how sure you are
 
 Rules: never invent numbers. Use null for anything not stated.
 
-Criterion {code} {section}
+{label} {code} {section}
 Requirement: {requirement}
 Evidence (DoCs): {evidence}
 Full text:
@@ -153,12 +164,35 @@ def value_in_text(value, text):
     words = str(value).split()
     if words and words[0] in NUMBER_WORDS:
         spelled = " ".join([NUMBER_WORDS[words[0]]] + words[1:])
-        return norm(spelled) in t
+        if norm(spelled) in t:
+            return True
+    if words and words[0] == "1" and len(words) > 1:
+        # "1 year" also matches "a year" / "an hour"
+        rest = " ".join(words[1:])
+        return norm("a " + rest) in t or norm("an " + rest) in t
     return False
 
 
+ECO_HINTS = ("scope -> general; warranty, durability, fitness for purpose -> performance; VOC, formaldehyde, "
+             "PM10 -> emissions; wood, fabric, recycled content -> materials; wages, safety, human rights, "
+             "legal compliance -> social")
+LAW_HINTS = ("definitions or who the law applies to -> definitions_scope; when consent is needed, deemed consent, "
+             "withdrawal -> consent; telling people the purpose -> notice; using data only for the stated purpose "
+             "-> purpose_limitation; access, correction, erasure, grievance, nomination -> individual_rights; "
+             "safeguards -> security; reporting breaches -> breach_notification; sending data overseas -> "
+             "cross_border_transfer; deleting data when no longer needed -> retention; data protection officer, "
+             "policies, audits -> accountability; fines, offences, appeals -> enforcement_penalties; the regulator "
+             "or board itself -> regulator_admin")
+
+
 def enrich(rule):
+    is_law = rule["source_doc"] in LAWS
     msg = PROMPT.format(
+        kind="section of a data protection law" if is_law else "criterion of a GECA ecolabel standard",
+        label="Section" if is_law else "Criterion",
+        topics=", ".join(LAW_TOPICS if is_law else ECO_TOPICS),
+        hints=LAW_HINTS if is_law else ECO_HINTS,
+        evidence_types=", ".join(LAW_EVIDENCE if is_law else ECO_EVIDENCE),
         code=rule["code"], section=rule["section"], requirement=rule["requirement_text"],
         evidence=" | ".join(f"{e['id']}: {e['text']}" for e in rule["evidence"]),
         original=rule["original_text"][:6000],
