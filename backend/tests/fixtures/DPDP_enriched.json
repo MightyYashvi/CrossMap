@@ -1,0 +1,169 @@
+[
+ {
+  "rule_id": "DPDP-S6",
+  "source_doc": "DPDP",
+  "code": "S6",
+  "section": "Consent",
+  "page": 5,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "6. (1) The consent given by the Data Principal shall be free, specific, informed, unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose and be limited to such personal data as is necessary for such specified purpose. Illustration. X, an individual, downloads Y, a telemedicine app. Y requests the consent of X for (i) the processing of her personal data for making available telemedicine services, and (ii) accessing her mobile phone contact list, and X signifies her consent to both. Since phone contact list is not necessary for making available telemedicine services, her consent shall be limited to the processing of her personal data for making available telemedicine services. (2) Any part of consent referred in sub-section (1) which constitutes an infringement of the provisions of this Act or the rules made thereunder or any other law for the time being in force shall be invalid to the extent of such infringement. Illustration. X, an individual, buys an insurance policy using the mobile app or website of Y, an insurer. She gives to Y her consent for (i) the processing of her personal data by Y for the purpose of issuing the policy, and (ii) waiving her right to file a complaint to the Data Protection Board of India. Part (ii) of the consent, relating to waiver of her right to file a complaint, shall be invalid. (3) Every request for consent under the provisions of this Act or the rules made thereunder shall be presented to the Data Principal in a clear and plain language, giving her the option to access such request in English or any language specified in the Eighth Schedule to the Constitution and providing the contact details of a Data Protection Officer, where applicable, or of any other person authorised by the Data Fiduciary to respond to any communication from the Data Principal for the purpose of exercise of  her rights under the provisions of this Act. (4) Where consent given by the Data Principal is the basis of processing of personal data, such Data Principal shall have the right to withdraw her consent at any time, with the ease of doing so being comparable to the ease with which such consent was given. (5) The consequences of the withdrawal referred to in sub-section (4) shall be borne by the Data Principal, and such withdrawal shall not affect the legality of processing of the personal data based on consent before its withdrawal. Illustration. X, an individual, is the user of an online shopping app or website operated by Y, an e-commerce service provider. X consents to the processing of her personal data by Y for the purpose of fulfilling her supply order and places an order for supply of a good while making payment for the same. If X withdraws her consent, Y may stop enabling X to use the app or website for placing orders, but may not stop the processing for supply of the goods already ordered and paid for by X. (6) If a Data Principal withdraws her consent to the processing of personal data under sub-section (5), the Data Fiduciary shall, within a reasonable time, cease and cause its Data Processors to cease processing the personal data of such Data Principal unless such processing without her consent is required or authorised under the provisions of this Act or the rules made thereunder or any other law for the time being in force in India. Illustration. X, a telecom service provider, enters into a contract with Y, a Data Processor, for emailing telephone bills to the customers of X. Z, a customer of X, who had earlier given her consent to X for the processing of her personal data for emailing of bills, downloads the mobile app of X and opts to receive bills only on the app. X shall itself cease, and shall cause Y to cease, the processing of the personal data of Z for emailing bills. (7) The Data Principal may give, manage, review or withdraw her consent to the Data Fiduciary through a Consent Manager. (8) The Consent Manager shall be accountable to the Data Principal and shall act on her behalf in such manner and subject to such obligations as may be prescribed. (9) Every Consent Manager shall be registered with the Board in such manner and subject to such technical, operational, financial and other conditions as may be prescribed. (10) Where a consent given by the Data Principal is the basis of processing of personal data and a question arises in this regard in a proceeding, the Data Fiduciary shall be obliged to prove that a notice was given by her to the Data Principal and consent was given by such Data Principal to the Data Fiduciary in accordance with the provisions of this Act and the rules made thereunder.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "6. (1) The consent given by the Data Principal shall be free, specific, informed,\nunconditional and unambiguous with a clear affirmative action, and shall signify an\nagreement to the processing of her personal data for the specified purpose and be limited to\nsuch personal data as is necessary for such specified purpose.\nIllustration.\nX, an individual, downloads Y, a telemedicine app. Y requests the consent of X for (i)\nthe processing of her personal data for making available telemedicine services, and (ii)\naccessing her mobile phone contact list, and X signifies her consent to both. Since phone\ncontact list is not necessary for making available telemedicine services, her consent shall be\nlimited to the processing of her personal data for making available telemedicine services.\n(2) Any part of consent referred in sub-section (1) which constitutes an infringement\nof the provisions of this Act or the rules made thereunder or any other law for the time being\nin force shall be invalid to the extent of such infringement.\nIllustration.\nX, an individual, buys an insurance policy using the mobile app or website of Y, an\ninsurer. She gives to Y her consent for (i) the processing of her personal data by Y for the\npurpose of issuing the policy, and (ii) waiving her right to file a complaint to the Data\nProtection Board of India. Part (ii) of the consent, relating to waiver of her right to file a\ncomplaint, shall be invalid.\n(3) Every request for consent under the provisions of this Act or the rules made\nthereunder shall be presented to the Data Principal in a clear and plain language, giving her\nthe option to access such request in English or any language specified in the Eighth\nSchedule to the Constitution and providing the contact details of a Data Protection Officer,\nwhere applicable, or of any other person authorised by the Data Fiduciary to respond to\nany communication from the Data Principal for the purpose of exercise of  her rights under\nthe provisions of this Act.\n(4) Where consent given by the Data Principal is the basis of processing of personal\ndata, such Data Principal shall have the right to withdraw her consent at any time, with the\nease of doing so being comparable to the ease with which such consent was given.\n(5) The consequences of the withdrawal referred to in sub-section (4) shall be borne\nby the Data Principal, and such withdrawal shall not affect the legality of processing of the\npersonal data based on consent before its withdrawal.\nIllustration.\nX, an individual, is the user of an online shopping app or website operated by Y, an\ne-commerce service provider. X consents to the processing of her personal data by Y for the\npurpose of fulfilling her supply order and places an order for supply of a good while making\npayment for the same. If X withdraws her consent, Y may stop enabling X to use the app or\nwebsite for placing orders, but may not stop the processing for supply of the goods already\nordered and paid for by X.\n(6) If a Data Principal withdraws her consent to the processing of personal data under\nsub-section (5), the Data Fiduciary shall, within a reasonable time, cease and cause its Data\nProcessors to cease processing the personal data of such Data Principal unless such\nprocessing without her consent is required or authorised under the provisions of this Act\nor the rules made thereunder or any other law for the time being in force in India.\nIllustration.\nX, a telecom service provider, enters into a contract with Y, a Data Processor, for\nemailing telephone bills to the customers of X. Z, a customer of X, who had earlier given her\nconsent to X for the processing of her personal data for emailing of bills, downloads the\nmobile app of X and opts to receive bills only on the app. X shall itself cease, and shall\ncause Y to cease, the processing of the personal data of Z for emailing bills.\n(7) The Data Principal may give, manage, review or withdraw her consent to the Data\nFiduciary through a Consent Manager.\n(8) The Consent Manager shall be accountable to the Data Principal and shall act on\nher behalf in such manner and subject to such obligations as may be prescribed.\n(9) Every Consent Manager shall be registered with the Board in such manner and\nsubject to such technical, operational, financial and other conditions as may be prescribed.\n(10) Where a consent given by the Data Principal is the basis of processing of\npersonal data and a question arises in this regard in a proceeding, the Data Fiduciary shall\nbe obliged to prove that a notice was given by her to the Data Principal and consent was\ngiven by such Data Principal to the Data Fiduciary in accordance with the provisions of this\nAct and the rules made thereunder.",
+  "extra": {
+   "summary": "Consent must be freely given, specific, informed, unconditional, unambiguous with a clear affirmative action, limited to data necessary for the purpose, presented in clear plain language with language options, and may be withdrawn at any time with comparable ease, after which the fiduciary must cease processing within a reasonable time.",
+   "topic": "consent",
+   "requirement_type": "other",
+   "limits": [],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "notice_or_form",
+    "consent_records",
+    "records_logs",
+    "officer_appointment",
+    "documentation"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "DPDP-S8",
+  "source_doc": "DPDP",
+  "code": "S8",
+  "section": "General obligations of Data Fiduciary",
+  "page": 7,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "8. (1) A Data Fiduciary shall, irrespective of any agreement to the contrary or failure of a Data Principal to carry out the duties provided under this Act, be responsible for complying with the provisions of this Act and the rules made thereunder in respect of any processing undertaken by it or on its behalf by a Data Processor. (2) A Data Fiduciary may engage, appoint, use or otherwise involve a Data Processor to process personal data on its behalf for any activity related to offering of goods or services to Data Principals only under a valid contract. (3) Where personal data processed by a Data Fiduciary is likely to be— (a) used to make a decision that affects the Data Principal; or (b) disclosed to another Data Fiduciary, the Data Fiduciary processing such personal data shall ensure its completeness, accuracy and consistency. (4) A Data Fiduciary shall implement appropriate technical and organisational measures to ensure effective observance of  the provisions of this Act and the rules made thereunder. (5) A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach. (6) In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed. (7) A Data Fiduciary shall, unless retention is necessary for compliance with any law for the time being in force,— (a) erase personal data, upon the Data Principal withdrawing her consent or as soon as it is reasonable to assume that the specified purpose is no longer being served, whichever is earlier; and (b) cause its Data Processor to erase any personal data that was made available by the Data Fiduciary for processing to such Data Processor. Illustrations. (I) X, an individual, registers herself on an online marketplace operated by Y, an e-commerce service provider. X gives her consent to Y for the processing of her personal data for selling her used car. The online marketplace helps conclude the sale. Y shall no longer retain her personal data. (II) X, an individual, decides to close her savings account with Y, a bank. Y is required by law applicable to banks to maintain the record of the identity of its clients for a period of ten years beyond closing of accounts. Since retention is necessary for compliance with law, Y shall retain X’s personal data for the said period. (8) The purpose referred to in clause (a) of sub-section (7) shall be deemed to no longer be served, if the Data Principal does not–– (a) approach the Data Fiduciary for the performance of the specified purpose; and (b) exercise any of her rights in relation to such processing, for such time period as may be prescribed, and different time periods may be prescribed for different classes of Data Fiduciaries and for different purposes. (9) A Data Fiduciary shall publish, in such manner as may be prescribed, the business contact information of a Data Protection Officer, if applicable, or a person who is able to answer on behalf of the Data Fiduciary, the questions, if any, raised by the Data Principal about the processing of her personal data. (10) A Data Fiduciary shall establish an effective mechanism to redress the grievances of Data Principals. (11) For the purposes of this section, it is hereby clarified that a Data Principal shall be considered as not having approached the Data Fiduciary for the performance of the specified purpose, in any period during which she has not initiated contact with the Data Fiduciary for such performance, in person or by way of communication in electronic or physical form.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "8. (1) A Data Fiduciary shall, irrespective of any agreement to the contrary or failure of\na Data Principal to carry out the duties provided under this Act, be responsible for complying\nwith the provisions of this Act and the rules made thereunder in respect of any processing\nundertaken by it or on its behalf by a Data Processor.\n(2) A Data Fiduciary may engage, appoint, use or otherwise involve a Data Processor\nto process personal data on its behalf for any activity related to offering of goods or\nservices to Data Principals only under a valid contract.\n(3) Where personal data processed by a Data Fiduciary is likely to be—\n(a) used to make a decision that affects the Data Principal; or\n(b) disclosed to another Data Fiduciary,\nthe Data Fiduciary processing such personal data shall ensure its completeness,\naccuracy and consistency.\n(4) A Data Fiduciary shall implement appropriate technical and organisational measures\nto ensure effective observance of  the provisions of this Act and the rules made thereunder.\n(5) A Data Fiduciary shall protect personal data in its possession or under its control,\nincluding in respect of any processing undertaken by it or on its behalf by a Data Processor,\nby taking reasonable security safeguards to prevent personal data breach.\n(6) In the event of a personal data breach, the Data Fiduciary shall give the Board and\neach affected Data Principal, intimation of such breach in such form and manner as may be\nprescribed.\n(7) A Data Fiduciary shall, unless retention is necessary for compliance with any law\nfor the time being in force,—\n(a) erase personal data, upon the Data Principal withdrawing her consent or as\nsoon as it is reasonable to assume that the specified purpose is no longer being\nserved, whichever is earlier; and\n(b) cause its Data Processor to erase any personal data that was made available\nby the Data Fiduciary for processing to such Data Processor.\nIllustrations.\n(I) X, an individual, registers herself on an online marketplace operated by Y, an\ne-commerce service provider. X gives her consent to Y for the processing of her personal\ndata for selling her used car. The online marketplace helps conclude the sale. Y shall no\nlonger retain her personal data.\n(II) X, an individual, decides to close her savings account with Y, a bank. Y is required\nby law applicable to banks to maintain the record of the identity of its clients for a period of\nten years beyond closing of accounts. Since retention is necessary for compliance with law,\nY shall retain X’s personal data for the said period.\n(8) The purpose referred to in clause (a) of sub-section (7) shall be deemed to no\nlonger be served, if the Data Principal does not––\n(a) approach the Data Fiduciary for the performance of the specified purpose;\nand\n(b) exercise any of her rights in relation to such processing,\nfor such time period as may be prescribed, and different time periods may be prescribed for\ndifferent classes of Data Fiduciaries and for different purposes.\n(9) A Data Fiduciary shall publish, in such manner as may be prescribed, the business\ncontact information of a Data Protection Officer, if applicable, or a person who is able to\nanswer on behalf of the Data Fiduciary, the questions, if any, raised by the Data Principal\nabout the processing of her personal data.\n(10) A Data Fiduciary shall establish an effective mechanism to redress the grievances\nof Data Principals.\n(11) For the purposes of this section, it is hereby clarified that a Data Principal shall be\nconsidered as not having approached the Data Fiduciary for the performance of the specified\npurpose, in any period during which she has not initiated contact with the Data Fiduciary\nfor such performance, in person or by way of communication in electronic or physical form.",
+  "extra": {
+   "summary": "A Data Fiduciary must comply with the Act, engage processors only under a valid contract, ensure data accuracy for decisions or disclosures, implement appropriate technical and organisational safeguards, protect data with reasonable security measures, notify the Board and affected principals of breaches, erase personal data when consent is withdrawn or the purpose ends (unless retention is legally required), publish DPO contact information, and provide a mechanism to redress grievances.",
+   "topic": "accountability",
+   "requirement_type": "other",
+   "limits": [
+    {
+     "item": "retention period",
+     "comparator": "=",
+     "value": "ten years",
+     "unit": "years",
+     "value_number": 10.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "policy",
+    "contract",
+    "records_logs",
+    "officer_appointment",
+    "documentation",
+    "consent_records",
+    "notice_or_form"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "DPDP-S9",
+  "source_doc": "DPDP",
+  "code": "S9",
+  "section": "Processing of personal data of children",
+  "page": 8,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "9. (1) The Data Fiduciary shall, before processing any personal data of a child or a person with disability who has a lawful guardian obtain verifiable consent of the parent of such child or the lawful guardian, as the case may be, in such manner as may be prescribed. Explanation.—For the purpose of this sub-section, the expression “consent of the parent” includes the consent of lawful guardian, wherever applicable. (2) A Data Fiduciary shall not undertake such processing of personal data that is likely to cause any detrimental effect on the well-being of a child. (3) A Data Fiduciary shall not undertake tracking or behavioural monitoring of children or targeted advertising directed at children. (4) The provisions of sub-sections (1) and (3) shall not be applicable to processing of personal data of a child by such classes of Data Fiduciaries or for such purposes, and subject to such conditions, as may be prescribed. (5) The Central Government may, if satisfied that a Data Fiduciary has ensured that its processing of personal data of children is done in a manner that is verifiably safe, notify for such processing by such Data Fiduciary the age above which that Data Fiduciary shall be exempt from the applicability of all or any of the obligations under sub-sections (1) and (3) in respect of processing by that Data Fiduciary as the notification may specify.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "9. (1) The Data Fiduciary shall, before processing any personal data of a child or a\nperson with disability who has a lawful guardian obtain verifiable consent of the parent of\nsuch child or the lawful guardian, as the case may be, in such manner as may be prescribed.\nExplanation.—For the purpose of this sub-section, the expression “consent of the\nparent” includes the consent of lawful guardian, wherever applicable.\n(2) A Data Fiduciary shall not undertake such processing of personal data that is\nlikely to cause any detrimental effect on the well-being of a child.\n(3) A Data Fiduciary shall not undertake tracking or behavioural monitoring of children\nor targeted advertising directed at children.\n(4) The provisions of sub-sections (1) and (3) shall not be applicable to processing of\npersonal data of a child by such classes of Data Fiduciaries or for such purposes, and\nsubject to such conditions, as may be prescribed.\n(5) The Central Government may, if satisfied that a Data Fiduciary has ensured that its\nprocessing of personal data of children is done in a manner that is verifiably safe, notify for\nsuch processing by such Data Fiduciary the age above which that Data Fiduciary shall be\nexempt from the applicability of all or any of the obligations under sub-sections (1) and (3)\nin respect of processing by that Data Fiduciary as the notification may specify.",
+  "extra": {
+   "summary": "A data fiduciary must obtain verifiable parental or guardian consent before processing a child’s personal data, must not cause harm, and must not track, monitor behavior, or target advertising at children unless exempted by government notification.",
+   "topic": "children",
+   "requirement_type": "other",
+   "limits": [],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "consent_records",
+    "policy",
+    "documentation"
+   ],
+   "confidence": 0.98
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "DPDP-S16",
+  "source_doc": "DPDP",
+  "code": "S16",
+  "section": "Processing of personal data outside India",
+  "page": 11,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "16. (1) The Central Government may, by notification, restrict the transfer of personal data by a Data Fiduciary for processing to such country or territory outside India as may be so notified. (2) Nothing contained in this section shall restrict the applicability of any law for the time being in force in India that provides for a higher degree of protection for or restriction on transfer of personal data by a Data Fiduciary outside India in relation to any personal data or Data Fiduciary or class thereof.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "16. (1) The Central Government may, by notification, restrict the transfer of personal\ndata by a Data Fiduciary for processing to such country or territory outside India as may be\nso notified.\n(2) Nothing contained in this section shall restrict the applicability of any law for the\ntime being in force in India that provides for a higher degree of protection for or restriction\non transfer of personal data by a Data Fiduciary outside India in relation to any personal\ndata or Data Fiduciary or class thereof.",
+  "extra": {
+   "summary": "The government can prohibit sending personal data abroad to specified countries, and Indian laws with stronger protections still apply.",
+   "topic": "cross_border_transfer",
+   "requirement_type": "other",
+   "limits": [],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "policy",
+    "notice_or_form",
+    "documentation",
+    "records_logs"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "DPDP-S20",
+  "source_doc": "DPDP",
+  "code": "S20",
+  "section": "Salary, allowances payable to and term of office",
+  "page": 12,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "20. (1) The salary, allowances and other terms and conditions of service of the Chairperson and other Members shall be such as may be prescribed, and shall not be varied to their disadvantage after their appointment. (2) The Chairperson and other Members shall hold office for a term of two years and shall be eligible for re-appointment.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "20. (1) The salary, allowances and other terms and conditions of service of the\nChairperson and other Members shall be such as may be prescribed, and shall not be varied\nto their disadvantage after their appointment.\n(2) The Chairperson and other Members shall hold office for a term of two years and\nshall be eligible for re-appointment.",
+  "extra": {
+   "summary": "The Chairperson and other Members must receive prescribed salary and allowances that cannot be reduced after appointment, and they serve a two‑year term with eligibility for re‑appointment.",
+   "topic": "other",
+   "requirement_type": "other",
+   "limits": [
+    {
+     "item": "term of office",
+     "comparator": "=",
+     "value": "two years",
+     "unit": "years",
+     "value_number": 2.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "contract",
+    "documentation"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ }
+]

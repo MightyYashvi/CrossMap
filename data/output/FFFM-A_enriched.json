@@ -1,0 +1,1981 @@
+[
+  {
+    "rule_id": "FFFM-A-GN-1.1",
+    "source_doc": "FFFM-A",
+    "code": "GN-1.1",
+    "section": "SCOPE SCHEDULE",
+    "page": 18,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "This standard is applicable to the following categories of indoor and outdoor furniture, fittings, foams and mattress products: ▪ Office Chairs Commercial contract chairs and seats including computer chairs, stools, school chairs, footrests and variations thereof. ▪ Office Desks and Tables Commercial desks and tables including computer desks, boardroom tables, office coffee tables, free- standing cabinets and shelving units, coat-racks, and variations thereof. ▪ Domestic Chairs Recreational chairs and seats including computer chairs, collapsible/foldable chairs, stools, recliners, couches, sofas, footrests, and variations thereof. ▪ Domestic Desks and Tables Recreational desks and tables including kitchen tables, coffee tables, computer desks, dining tables, bedside tables, free-standing wardrobes, lamp-tables, free-standing cabinets and shelving units, and variations thereof. ▪ Bedroom Furniture Bedroom furniture including bed-frames, bed-bases, free-standing wardrobes, bedside-tables and variations thereof, mattresses; excluding bedding. ▪ Fittings Partitions, window fittings, shelving, and wall furniture. ▪ Recycled furniture Furniture diverted from landfill. Recycled furniture including refurbished furniture may be certified as conforming to this standard provided that any new materials used including cleaning chemicals, coatings, adhesives, foams, and other substances are compliant with the relevant sections of this standard. ▪ Latex and polyurethane foam Exclusions and Notes This standard excludes inflatable mattresses, water beds, and baby cot mattresses. In addition, playground equipment is excluded from this standard. Mattresses for medical applications are covered by this standard but without their PVC or other protective coatings, therefore coatings will be excluded from certification using this standard. This standard applies only to fully finished furniture (i.e., as opposed to “white furniture” which is complete in all respects, with only the upholstering fabric and subsequent fabric treatments or laminate/veneer finish still to be specified and applied). So, fully finished furniture includes the upholstering fabric and subsequent fabric treatments as well as laminate/veneer finish, mattresses and foam. Other environmentally innovative furniture and fittings products that do not fit the above categories may be considered for certification provided the product fulfils the requirements of any relevant sections of this standard. Other categories may be added at a later date.",
+    "evidence": [
+      {
+        "id": "GN-1.1.1",
+        "text": "Detailed description of the product(s) or product range; and explanation of applicability of the product(s) to the scope of this standard."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion GN-1.1: This standard is applicable to the following categories of indoor and outdoor furniture,\nfittings, foams and mattress products:\n▪\nOffice Chairs\nCommercial contract chairs and seats including computer chairs, stools, school chairs, footrests and\nvariations thereof.\n▪\nOffice Desks and Tables\nCommercial desks and tables including computer desks, boardroom tables, office coffee tables, free-\nstanding cabinets and shelving units, coat-racks, and variations thereof.\n▪\nDomestic Chairs\nRecreational chairs and seats including computer chairs, collapsible/foldable chairs, stools, recliners,\ncouches, sofas, footrests, and variations thereof.\n▪\nDomestic Desks and Tables\nRecreational desks and tables including kitchen tables, coffee tables, computer desks, dining tables,\nbedside tables, free-standing wardrobes, lamp-tables, free-standing cabinets and shelving units, and\nvariations thereof.\n▪\nBedroom Furniture\nBedroom furniture including bed-frames, bed-bases, free-standing wardrobes, bedside-tables and\nvariations thereof, mattresses; excluding bedding.\n▪\nFittings\nPartitions, window fittings, shelving, and wall furniture.\n▪\nRecycled furniture\nFurniture diverted from landfill. Recycled furniture including refurbished furniture may be certified as\nconforming to this standard provided that any new materials used including cleaning chemicals,\ncoatings, adhesives, foams, and other substances are compliant with the relevant sections of this\nstandard.\n▪\nLatex and polyurethane foam\nExclusions and Notes\nThis standard excludes inflatable mattresses, water beds, and baby cot mattresses. In addition, playground\nequipment is excluded from this standard.\nMattresses for medical applications are covered by this standard but without their PVC or other protective\ncoatings, therefore coatings will be excluded from certification using this standard.\nThis standard applies only to fully finished furniture (i.e., as opposed to “white furniture” which is\ncomplete in all respects, with only the upholstering fabric and subsequent fabric treatments or\nlaminate/veneer finish still to be specified and applied). So, fully finished furniture includes the\nupholstering fabric and subsequent fabric treatments as well as laminate/veneer finish, mattresses and\nfoam.\nOther environmentally innovative furniture and fittings products that do not fit the above categories may\nbe considered for certification provided the product fulfils the requirements of any relevant sections of\nthis standard. Other categories may be added at a later date.\nDemonstration of Conformance\nDoC GN-1.1.1: Detailed description of the product(s) or product range; and explanation of applicability of\nthe product(s) to the scope of this standard.",
+    "extra": {
+      "summary": "The standard applies to specified categories of indoor and outdoor furniture, fittings, foams and mattress products, with listed exclusions.",
+      "topic": "general",
+      "requirement_type": "documentation",
+      "limits": [],
+      "banned_items": [
+        "inflatable mattresses",
+        "water beds",
+        "baby cot mattresses",
+        "playground equipment",
+        "PVC protective coatings on medical mattresses"
+      ],
+      "applies_to": [
+        "Office Chairs",
+        "Office Desks and Tables",
+        "Domestic Chairs",
+        "Domestic Desks and Tables",
+        "Bedroom Furniture",
+        "Fittings",
+        "Recycled furniture",
+        "Latex and polyurethane foam"
+      ],
+      "evidence_types": [
+        "documentation"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-GN-2.1",
+    "source_doc": "FFFM-A",
+    "code": "GN-2.1",
+    "section": "DEMONSTRATED PERFORMANCE",
+    "page": 19,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The product shall meet or exceed the requirements of the relevant Australian standard (or equivalent International Standard), or the product shall meet the applicable and accepted standard in its target market if it is to be exported. Relevant Australian furniture standards include, but are not limited to: ▪ AS 4442: Office desks; ▪ AS 4443: Office panel systems – workstations; ▪ AS 4438: Height adjustable swivel chairs; ▪ AS 4688: Fixed height chairs; ▪ AS 5079: Filing cabinets; ▪ AS/NZS 4790:2006 Furniture - Storage units - Determination of strength and durability; ▪ AS/NZS 3813:2016 Plastic monobloc chairs Standards Australia; Or, The product shall demonstrate fitness for purpose or market acceptance or quality.",
+    "evidence": [
+      {
+        "id": "GN-2.1.1",
+        "text": "A detailed description of the product as it relates to relevant Australian (or other) Standards. If there is no applicable Australian standard (or international equivalent), or if it is not legally required, this should be clearly stated. (One of the following forms of evidence, is required as a minimum)"
+      },
+      {
+        "id": "GN-2.1.2",
+        "text": "Independent assessment or test reports confirming conformance with the relevant Australian or international safety and/or quality standard, if applicable, or"
+      },
+      {
+        "id": "GN-2.1.3",
+        "text": "Report from an independent organisation (or independent engineer's report) or case studies from existing installations that demonstrate fitness for purpose, market acceptance, suitability or quality."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion GN-2.1: The product shall meet or exceed the requirements of the relevant Australian standard\n(or equivalent International Standard), or the product shall meet the applicable and accepted standard in\nits target market if it is to be exported.\nRelevant Australian furniture standards include, but are not limited to:\n▪ AS 4442: Office desks;\n▪ AS 4443: Office panel systems – workstations;\n▪ AS 4438: Height adjustable swivel chairs;\n▪ AS 4688: Fixed height chairs;\n▪ AS 5079: Filing cabinets;\n▪ AS/NZS 4790:2006 Furniture - Storage units - Determination of strength and durability;\n▪ AS/NZS 3813:2016 Plastic monobloc chairs Standards Australia;\nOr,\nThe product shall demonstrate fitness for purpose or market acceptance or quality.\nDemonstration of Conformance\nDoC GN-2.1.1: A detailed description of the product as it relates to relevant Australian (or other)\nStandards. If there is no applicable Australian standard (or international equivalent), or if it is not legally\nrequired, this should be clearly stated.\n(One of the following forms of evidence, is required as a minimum)\nDoC GN-2.1.2: Independent assessment or test reports confirming conformance with the relevant\nAustralian or international safety and/or quality standard, if applicable, or\nDoC GN-2.1.3: Report from an independent organisation (or independent engineer's report) or case\nstudies from existing installations that demonstrate fitness for purpose, market acceptance, suitability or\nquality.",
+    "extra": {
+      "summary": "The product must meet or exceed the relevant Australian (or equivalent international) standard, or demonstrate fitness for purpose, market acceptance, or quality.",
+      "topic": "performance",
+      "requirement_type": "must_have",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [
+        "office desks",
+        "office panel systems",
+        "height adjustable swivel chairs",
+        "fixed height chairs",
+        "filing cabinets",
+        "storage units",
+        "plastic monobloc chairs"
+      ],
+      "evidence_types": [
+        "documentation",
+        "lab_test",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-GN-2.2",
+    "source_doc": "FFFM-A",
+    "code": "GN-2.2",
+    "section": "WARRANTY",
+    "page": 20,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The manufacturer / applicant shall offer a commercial guarantee of a minimum of seven years on the quality of the product (excluding mattresses) and ten years for mattresses, provided the product is used for its intended purpose. The guarantee shall be valid from the date of delivery to the customer. Note: Low-density foams used in the production of spring mattresses are excepted (i.e., do not need to meet the warranty requirements of seven years) if the whole mattress meets the required warranty period.",
+    "evidence": [
+      {
+        "id": "GN-2.2.1",
+        "text": "Evidence of the warranty offer provided to customers. This can be a guarantee certificate or authorised statement on the company website."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion GN-2.2: The manufacturer / applicant shall offer a commercial guarantee of a minimum of seven\nyears on the quality of the product (excluding mattresses) and ten years for mattresses, provided the\nproduct is used for its intended purpose. The guarantee shall be valid from the date of delivery to the\ncustomer.\nNote: Low-density foams used in the production of spring mattresses are excepted (i.e., do not need to\nmeet the warranty requirements of seven years) if the whole mattress meets the required warranty\nperiod.\nDemonstration of Conformance\nDoC GN-2.2.1: Evidence of the warranty offer provided to customers. This can be a guarantee certificate\nor authorised statement on the company website.",
+    "extra": {
+      "summary": "The manufacturer must provide a commercial guarantee of at least seven years for products (excluding mattresses) and ten years for mattresses, valid from delivery.",
+      "topic": "performance",
+      "requirement_type": "must_have",
+      "limits": [
+        {
+          "item": "minimum warranty period for non‑mattress products",
+          "comparator": ">=",
+          "value": "seven years",
+          "unit": "years",
+          "value_number": 7.0
+        },
+        {
+          "item": "minimum warranty period for mattresses",
+          "comparator": ">=",
+          "value": "ten years",
+          "unit": "years",
+          "value_number": 10.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [
+        "mattresses",
+        "non‑mattress products"
+      ],
+      "evidence_types": [
+        "certificate",
+        "documentation"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-2.1",
+    "source_doc": "FFFM-A",
+    "code": "MS-2.1",
+    "section": "GENERAL HAZARD RESTRICTIONS",
+    "page": 21,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "In order to promote the reduction of pollutant hazards in the manufacture, use, or disposal of products, the following substances (and where appropriate, their compounds) shall not be added to products during manufacture: ▪ Heavy metals: antimony, arsenic, cadmium, chromium, copper, lead, mercury, selenium, tin and nickel; ▪ Halogenated organic substances including halogenated organic solvents (e.g., binding agents); ▪ Elemental chlorine; ▪ Phthalates; ▪ Phenols; and ▪ Potentially explosive chemicals. Exceptions for a specific substance may be permitted only where the applicant can demonstrate that the substance: ▪ is necessary for performance or safety reasons; and ▪ is stored and managed in a manner that prevents environmental pollution during manufacture; and ▪ is chemically bound in a way that will prevent environmental pollution upon disposal by landfill or incineration. The use of any heavy metal coatings or finishes is only permissible in exceptional circumstances where necessary on the grounds of heavy physical wear or in the case of parts that require particularly tight connections. Note: This criterion does not exclude the use of non-coated stainless steel, although it contains chromium. All substances used in the manufacture of the product must also meet Criterion MS-2.4 and Criterion MS- 2.6. Manufacturers that use potentially explosive chemicals must also demonstrate that there is an ISO 14001 Environmental Management System (EMS) in place that requires, at minimum, licensed handlers, and procedures for storage and handling.",
+    "evidence": [
+      {
+        "id": "MS-2.1.1",
+        "text": "A schedule of the constituent chemical substances in g/kg used in the manufacture of the product that are classified as harmful, and relevant SDS (previously MSDS); and"
+      },
+      {
+        "id": "MS-2.1.2",
+        "text": "Copy of documentation clearly outlining how each chemical is used, managed and stored; and"
+      },
+      {
+        "id": "MS-2.1.3",
+        "text": "Where an exception is claimed, a signed declaration from an Executive Director of the applicant company stating that attempts have been undertaken to find alternatives for the substance(s) for which the exception is claimed; and the purpose for which the given substance is necessary; documentation clearly outlining how each chemical is used, managed and stored; and evidence that human exposure or environmental contamination is prevented; and"
+      },
+      {
+        "id": "MS-2.1.4",
+        "text": "If claiming an exception for potentially explosive chemicals, the applicant must also provide details of the ISO 14001 EMS in place."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion MS-2.1: In order to promote the reduction of pollutant hazards in the manufacture, use, or\ndisposal of products, the following substances (and where appropriate, their compounds) shall not be\nadded to products during manufacture:\n▪ Heavy metals: antimony, arsenic, cadmium, chromium, copper, lead, mercury, selenium, tin and\nnickel;\n▪ Halogenated organic substances including halogenated organic solvents (e.g., binding agents);\n▪ Elemental chlorine;\n▪ Phthalates;\n▪ Phenols; and\n▪ Potentially explosive chemicals.\nExceptions for a specific substance may be permitted only where the applicant can demonstrate that the\nsubstance:\n▪ is necessary for performance or safety reasons; and\n▪ is stored and managed in a manner that prevents environmental pollution during manufacture; and\n▪ is chemically bound in a way that will prevent environmental pollution upon disposal by landfill or\nincineration.\nThe use of any heavy metal coatings or finishes is only permissible in exceptional circumstances where\nnecessary on the grounds of heavy physical wear or in the case of parts that require particularly tight\nconnections.\nNote: This criterion does not exclude the use of non-coated stainless steel, although it contains chromium.\nAll substances used in the manufacture of the product must also meet Criterion MS-2.4 and Criterion MS-\n2.6. Manufacturers that use potentially explosive chemicals must also demonstrate that there is an ISO\n14001 Environmental Management System (EMS) in place that requires, at minimum, licensed handlers,\nand procedures for storage and handling.\nDemonstration of Conformance\nDoC MS-2.1.1: A schedule of the constituent chemical substances in g/kg used in the manufacture of the\nproduct that are classified as harmful, and relevant SDS (previously MSDS); and\nDoC MS-2.1.2: Copy of documentation clearly outlining how each chemical is used, managed and stored;\nand\nDoC MS-2.1.3: Where an exception is claimed, a signed declaration from an Executive Director of the\napplicant company stating that attempts have been undertaken to find alternatives for the substance(s)\nfor which the exception is claimed; and the purpose for which the given substance is necessary;\ndocumentation clearly outlining how each chemical is used, managed and stored; and evidence that\nhuman exposure or environmental contamination is prevented; and\nDoC MS-2.1.4: If claiming an exception for potentially explosive chemicals, the applicant must also provide\ndetails of the ISO 14001 EMS in place.",
+    "extra": {
+      "summary": "The criterion bans the addition of specified hazardous substances—including heavy metals, halogenated organics, elemental chlorine, phthalates, phenols, and potentially explosive chemicals—during manufacture, with limited exceptions.",
+      "topic": "general",
+      "requirement_type": "ban",
+      "limits": [],
+      "banned_items": [
+        "antimony",
+        "arsenic",
+        "cadmium",
+        "chromium",
+        "copper",
+        "lead",
+        "mercury",
+        "selenium",
+        "tin",
+        "nickel",
+        "halogenated organic substances",
+        "halogenated organic solvents",
+        "elemental chlorine",
+        "phthalates",
+        "phenols",
+        "potentially explosive chemicals"
+      ],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation",
+        "signed_declaration"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-2.4",
+    "source_doc": "FFFM-A",
+    "code": "MS-2.4",
+    "section": "HAZARDOUS SUBSTANCES IN FINAL PRODUCT FORMULATION",
+    "page": 22,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The following compounds, their functional derivatives or in-situ precursors shall not be added to finished products, their component parts or be used at any stage of the manufacturing process, including as preparatory agents, cleaners or degreasers in the production facility: ▪ Polybrominated diphenyl ethers (PBDE), or short-chain (<13 C) chlorinated organic flame retardants; ▪ Pentachlorophenol (PCP); ▪ Bisphenol A; ▪ Tar oils (benzo (a) pyrene); ▪ Fluoropolymer additives; ▪ Aniline based amines; ▪ Bis(2-ethylhexyl) phthalate (DEHP), Dibutyl phthalate (DBP), Diallyl Phthalate (DAP) or n-butyl benzyl phthalate (BBP); and ▪ Aziridine or polyaziridines. ▪ Per- or poly-fluorinated chemicals (PFCs) ▪ Tetrachloroethylene ▪ Triclosan ▪ Boric Acid ▪ Chrome mordant dyes; Azo dyes (listed in Appendix A); Any dyes classified as carcinogens, mutagens or reproductive toxins; potentially sensitising dyes (listed in the Appendix A)",
+    "evidence": [
+      {
+        "id": "MS-2.4.1",
+        "text": "A schedule of the constituent chemical substances in g/kg used in the manufacture of the product that are classified as harmful, and relevant SDSs; or"
+      },
+      {
+        "id": "MS-2.4.2",
+        "text": "A signed declaration from an Executive Director of the applicant company stating that the above compounds, their functional derivatives or in-situ precursors are not added to finished products, their component parts or be used at any stage of the manufacturing process, including as preparatory agents, cleaners or degreasers in the production facility."
+      }
+    ],
+    "doc_notes": [
+      "Exception conditions for adhesives:",
+      "For an adhesive to be excepted from Criterion MS-2.1, Criterion MS-2.4 and Criterion MS-2.6 it shall:",
+      "a) be certified by the Good Environmental Choice Australia Ecolabel, or the Nordic Swan ecolabel or an",
+      "'alternative and equivalent' label to these nominated labels; or",
+      "b) fulfil the following requirements:",
+      "i. Phthalates, alkylphenol ethoxylates, halogenated solvents, or bioaccumulative preservatives",
+      "shall not be present in the adhesive or used in production (Diisodecyl phthalate (DIDP),",
+      "Diisononyl phthalate (DINP) may be used in the production of industrial adhesives for wood and",
+      "plastic binding applications); and",
+      "ii. The adhesive shall not be capable of exposing users to carcinogenic IARC group 1 or 2A",
+      "substances."
+    ],
+    "original_text": "Criterion MS-2.4: The following compounds, their functional derivatives or in-situ precursors shall not be\nadded to finished products, their component parts or be used at any stage of the manufacturing process,\nincluding as preparatory agents, cleaners or degreasers in the production facility:\n▪ Polybrominated diphenyl ethers (PBDE), or short-chain (<13 C) chlorinated organic flame\nretardants;\n▪ Pentachlorophenol (PCP);\n▪ Bisphenol A;\n▪ Tar oils (benzo (a) pyrene);\n▪ Fluoropolymer additives;\n▪ Aniline based amines;\n▪ Bis(2-ethylhexyl) phthalate (DEHP), Dibutyl phthalate (DBP), Diallyl Phthalate (DAP) or n-butyl\nbenzyl phthalate (BBP); and\n▪ Aziridine or polyaziridines.\n▪ Per- or poly-fluorinated chemicals (PFCs)\n▪ Tetrachloroethylene\n▪ Triclosan\n▪ Boric Acid\n▪ Chrome mordant dyes; Azo dyes (listed in Appendix A); Any dyes classified as carcinogens,\nmutagens or reproductive toxins; potentially sensitising dyes (listed in the Appendix A)\nDemonstration of Conformance\nDoC MS-2.4.1: A schedule of the constituent chemical substances in g/kg used in the manufacture of the\nproduct that are classified as harmful, and relevant SDSs; or\nDoC MS-2.4.2: A signed declaration from an Executive Director of the applicant company stating that the\nabove compounds, their functional derivatives or in-situ precursors are not added to finished products,\ntheir component parts or be used at any stage of the manufacturing process, including as preparatory\nagents, cleaners or degreasers in the production facility.\nException conditions for adhesives:\nFor an adhesive to be excepted from Criterion MS-2.1, Criterion MS-2.4 and Criterion MS-2.6 it shall:\na) be certified by the Good Environmental Choice Australia Ecolabel, or the Nordic Swan ecolabel or an\n'alternative and equivalent' label to these nominated labels; or\nb) fulfil the following requirements:\ni. Phthalates, alkylphenol ethoxylates, halogenated solvents, or bioaccumulative preservatives\nshall not be present in the adhesive or used in production (Diisodecyl phthalate (DIDP),\nDiisononyl phthalate (DINP) may be used in the production of industrial adhesives for wood and\nplastic binding applications); and\nii. The adhesive shall not be capable of exposing users to carcinogenic IARC group 1 or 2A\nsubstances.",
+    "extra": {
+      "summary": "The criterion bans a specified list of hazardous chemicals and related substances from being added to finished products, their components, or used at any stage of manufacturing.",
+      "topic": "chemicals",
+      "requirement_type": "ban",
+      "limits": [],
+      "banned_items": [
+        "Polybrominated diphenyl ethers (PBDE)",
+        "short-chain (<13 C) chlorinated organic flame retardants",
+        "Pentachlorophenol (PCP)",
+        "Bisphenol A",
+        "Tar oils (benzo (a) pyrene)",
+        "Fluoropolymer additives",
+        "Aniline based amines",
+        "Bis(2-ethylhexyl) phthalate (DEHP)",
+        "Dibutyl phthalate (DBP)",
+        "Diallyl Phthalate (DAP)",
+        "n-butyl benzyl phthalate (BBP)",
+        "Aziridine",
+        "polyaziridines",
+        "Per- or poly-fluorinated chemicals (PFCs)",
+        "Tetrachloroethylene",
+        "Triclosan",
+        "Boric Acid",
+        "Chrome mordant dyes",
+        "Azo dyes (listed in Appendix A)",
+        "any dyes classified as carcinogens, mutagens or reproductive toxins",
+        "potentially sensitising dyes (listed in the Appendix A)"
+      ],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation",
+        "signed_declaration"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-2.6",
+    "source_doc": "FFFM-A",
+    "code": "MS-2.6",
+    "section": "PROHIBITED MATERIALS AND SUBSTANCES TO ADDRESS HUMAN AND ENVIRONMENTAL HEALTH RISKS",
+    "page": 23,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "In order to address human and environmental health risks, substances which are classifiable as hazardous according to any of the following categories shall not be added to furniture products or their components or used in the manufacturing process. ▪ Acutely toxic substances including any R26-28 (H330; H310; H300) substances, R50-59 (H400; H401; H402; H410 - H413, H420. Note: R54-58 currently has no H statement equivalents) substances and Occupational Safety and Health Administration (OSHA) highly hazardous chemicals, toxics and reactives https://www.osha.gov/pls/oshaweb/owadisp.show_document?p_id=9761&p_table=standards ▪ Irritants and sensitising agents including R36-38 (H319; H315; H370) and R42-43 (H334; H317) substances ▪ Carcinogens, teratogens and mutagens including: o any R45-49 (H350; H351; H340; H372; H373) substances, o IARC group 1 or 2A substances, o EU consolidated list of C/M/R category 1 or 2 substances ▪ Rotterdam Convention Annex III substances ▪ WHO pesticides 1a and 1b Exceptions for a specific substance may only be granted for safety or performance considerations provided that: ▪ the substance does not pose a health risk to the end user or manufacturing staff; and ▪ the applicant can demonstrate that exposure to the substance is below No Observable Adverse Effect Level or zero if NOAEL is unknown; ▪ the substance cannot enter the environment during the manufacturing process or as a result of use.",
+    "evidence": [
+      {
+        "id": "MS-2.6.1",
+        "text": "A schedule of the constituent chemical substances in g/kg used in the manufacture of the product that are classified as harmful, and relevant SDSs; and"
+      },
+      {
+        "id": "MS-2.6.2",
+        "text": "Where an exception is claimed, the applicant must provide a signed declaration from an Executive Director of the applicant company stating that attempts have been undertaken to find alternatives for the substance(s) for which the exception is claimed; and the purpose for which the given substance is necessary; documentation clearly outlining how each chemical is used, managed and stored; and evidence that human exposure or environmental contamination is prevented."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion MS-2.6: In order to address human and environmental health risks, substances which are\nclassifiable as hazardous according to any of the following categories shall not be added to furniture\nproducts or their components or used in the manufacturing process.\n▪\nAcutely toxic substances including any R26-28 (H330; H310; H300) substances, R50-59 (H400; H401;\nH402; H410 - H413, H420. Note: R54-58 currently has no H statement equivalents) substances and\nOccupational Safety and Health Administration (OSHA) highly hazardous chemicals, toxics and\nreactives\nhttps://www.osha.gov/pls/oshaweb/owadisp.show_document?p_id=9761&p_table=standards\n▪\nIrritants and sensitising agents including R36-38 (H319; H315; H370) and R42-43 (H334; H317)\nsubstances\n▪\nCarcinogens, teratogens and mutagens including:\no any R45-49 (H350; H351; H340; H372; H373) substances,\no IARC group 1 or 2A substances,\no EU consolidated list of C/M/R category 1 or 2 substances\n▪\nRotterdam Convention Annex III substances\n▪\nWHO pesticides 1a and 1b\nExceptions for a specific substance may only be granted for safety or performance considerations provided\nthat:\n▪\nthe substance does not pose a health risk to the end user or manufacturing staff; and\n▪\nthe applicant can demonstrate that exposure to the substance is below No Observable Adverse\nEffect Level or zero if NOAEL is unknown;\n▪\nthe substance cannot enter the environment during the manufacturing process or as a result of\nuse.\nDemonstration of Conformance\nDoC MS-2.6.1: A schedule of the constituent chemical substances in g/kg used in the manufacture of the\nproduct that are classified as harmful, and relevant SDSs; and\nDoC MS-2.6.2: Where an exception is claimed, the applicant must provide a signed declaration from an\nExecutive Director of the applicant company stating that attempts have been undertaken to find\nalternatives for the substance(s) for which the exception is claimed; and the purpose for which the given\nsubstance is necessary; documentation clearly outlining how each chemical is used, managed and stored;\nand evidence that human exposure or environmental contamination is prevented.",
+    "extra": {
+      "summary": "Hazardous substances listed in specified categories must not be added to furniture products, their components, or used in the manufacturing process, except with justified exceptions",
+      "topic": "chemicals",
+      "requirement_type": "ban",
+      "limits": [],
+      "banned_items": [
+        "Acutely toxic substances (R26-28, R50-59)",
+        "OSHA highly hazardous chemicals",
+        "Irritants and sensitising agents (R36-38, R42-43)",
+        "Carcinogens, teratogens and mutagens (R45-49, IARC group 1 or 2A, EU C/M/R category 1 or 2)",
+        "Rotterdam Convention Annex III substances",
+        "WHO pesticides 1a and 1b"
+      ],
+      "applies_to": [
+        "furniture",
+        "components"
+      ],
+      "evidence_types": [
+        "documentation",
+        "signed_declaration"
+      ],
+      "confidence": 0.97
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-2.7",
+    "source_doc": "FFFM-A",
+    "code": "MS-2.7",
+    "section": "PADDING REQUIREMENTS FOR CFC, HCFC, HFC OR METHYLENE CHLORIDE",
+    "page": 24,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "CFC, HCFC, HFC or methylene chloride shall not be used as blowing agents in polyurethane.",
+    "evidence": [
+      {
+        "id": "MS-2.7.1",
+        "text": "Signed declaration describing the expansion process and whether CFC, HCFC, HFC or methylene chloride was used in the expansion process."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion MS-2.7: CFC, HCFC, HFC or methylene chloride shall not be used as blowing agents in\npolyurethane.\nDemonstration of Conformance\nDoC MS-2.7.1: Signed declaration describing the expansion process and whether CFC, HCFC, HFC or\nmethylene chloride was used in the expansion process.",
+    "extra": {
+      "summary": "CFC, HCFC, HFC and methylene chloride must not be used as blowing agents in polyurethane.",
+      "topic": "chemicals",
+      "requirement_type": "ban",
+      "limits": [],
+      "banned_items": [
+        "CFC",
+        "HCFC",
+        "HDF",
+        "methylene chloride"
+      ],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-2.8",
+    "source_doc": "FFFM-A",
+    "code": "MS-2.8",
+    "section": "PADDING REQUIREMENTS FOR ANILINE BASED AMINES IN PADDING MATERIAL",
+    "page": 24,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "Aniline based amines shall not be added to the padding material.",
+    "evidence": [
+      {
+        "id": "MS-2.8.1",
+        "text": "Signed declaration from supplier describing the manufacturing process and whether aniline based amines are used."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion MS-2.8: Aniline based amines shall not be added to the padding material.\nDemonstration of Conformance\nDoC MS-2.8.1: Signed declaration from supplier describing the manufacturing process and whether\naniline based amines are used.",
+    "extra": {
+      "summary": "Aniline based amines shall not be added to the padding material.",
+      "topic": "chemicals",
+      "requirement_type": "ban",
+      "limits": [],
+      "banned_items": [
+        "aniline based amines"
+      ],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-3.3",
+    "source_doc": "FFFM-A",
+    "code": "MS-3.3",
+    "section": "FORMALDEHYDE",
+    "page": 25,
+    "not_applicable": false,
+    "intro": "Products that contain formaldehyde-based additives shall be subject to the following air emission limits for formaldehyde as measured using the Air Chamber, Desiccator or Perforator test methods. Raw timber and natural materials are excepted from this criterion. Compliance to the criteria below can be demonstrated in a number of ways: either by testing the overall emissions of the final product using the Air Chamber, Desiccator or Perforator test methods or by testing the emissions of each component material and calculating the total emissions of the final product based on the quantity of individual components in the respective product. If the latter option is selected, testing should be conducted based on methods outlined in ASTM-D5116 or an equivalent: Small Scale Environment Chamber determination of organic emissions from indoor materials/products.",
+    "requirement_text": "Limit values for formaldehyde emissions for products (excluding mattresses) shall be as follows: a) ≤0.5mg/L emission limit for Plywood, Particle Board and MDF when tested using the desiccator test method. Acceptable test procedures are AS/NZS 2098.11, AS/NZS 4266.16 and JIS A 1460; or b) <0.07 ppm for Plywood, Particle Board and MDF when tested using the chamber test method. Acceptable test procedures are ASTM and E1333. Formaldehyde emissions for mattresses shall be at a level that is “not detectable”.",
+    "evidence": [
+      {
+        "id": "MS-3.3.1",
+        "text": "A copy of test results by a certified laboratory using any of the above Australian and international test procedures as outlined in this criterion; or"
+      },
+      {
+        "id": "MS-3.3.2",
+        "text": "A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the product meets the chemical emissions requirements for UL GREENGUARD Gold Certification; or"
+      },
+      {
+        "id": "MS-3.3.3",
+        "text": "Evidence of existing product equivalency to the WELL Building standard."
+      }
+    ],
+    "doc_notes": [
+      "(Only one of the following DoCs is required)"
+    ],
+    "original_text": "Products that contain formaldehyde-based additives shall be subject to the following air emission limits\nfor formaldehyde as measured using the Air Chamber, Desiccator or Perforator test methods. Raw timber\nand natural materials are excepted from this criterion. Compliance to the criteria below can be\ndemonstrated in a number of ways: either by testing the overall emissions of the final product using the\nAir Chamber, Desiccator or Perforator test methods or by testing the emissions of each component\nmaterial and calculating the total emissions of the final product based on the quantity of individual\ncomponents in the respective product. If the latter option is selected, testing should be conducted based\non methods outlined in ASTM-D5116 or an equivalent: Small Scale Environment Chamber determination\nof organic emissions from indoor materials/products.\nCriterion MS-3.3: Limit values for formaldehyde emissions for products (excluding mattresses) shall be as\nfollows:\na) ≤0.5mg/L emission limit for Plywood, Particle Board and MDF when tested using the desiccator test\nmethod. Acceptable test procedures are AS/NZS 2098.11, AS/NZS 4266.16 and JIS A 1460; or\nb) <0.07 ppm for Plywood, Particle Board and MDF when tested using the chamber test method.\nAcceptable test procedures are ASTM and E1333.\nFormaldehyde emissions for mattresses shall be at a level that is “not detectable”.\nDemonstration of Conformance (Only one of the following DoCs is required)\nDoC MS-3.3.1: A copy of test results by a certified laboratory using any of the above Australian and\ninternational test procedures as outlined in this criterion; or\nDoC MS-3.3.2: A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the\nproduct meets the chemical emissions requirements for UL GREENGUARD Gold Certification; or\nDoC MS-3.3.3: Evidence of existing product equivalency to the WELL Building standard.",
+    "extra": {
+      "summary": "Limit formaldehyde emissions for products (excluding mattresses) to ≤0.5 mg/L (desiccator test) or <0.07 ppm (chamber test) for plywood, particle board and MDF; mattresses must have non‑detectable emissions.",
+      "topic": "chemicals",
+      "requirement_type": "other",
+      "limits": [
+        {
+          "item": "Plywood, Particle Board and MDF",
+          "comparator": "<=",
+          "value": "0.5mg/L",
+          "unit": "mg/L",
+          "value_number": 0.5
+        },
+        {
+          "item": "Plywood, Particle Board and MDF",
+          "comparator": "<",
+          "value": "0.07 ppm",
+          "unit": "ppm",
+          "value_number": 0.07
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [
+        "Plywood",
+        "Particle Board",
+        "MDF",
+        "Mattresses"
+      ],
+      "evidence_types": [
+        "lab_test",
+        "certificate",
+        "documentation"
+      ],
+      "confidence": 0.97
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-3.4",
+    "source_doc": "FFFM-A",
+    "code": "MS-3.4",
+    "section": "TVOC EMISSION LIMITS",
+    "page": 26,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "(This criterion is applicable only to mattresses). TVOC emission limits from the mattress (including adhesives, treatment and finishes) shall not be greater than 0.22mg/m3 when tested to either ASTM5116, ASTM6670 or ISO16000-9.",
+    "evidence": [
+      {
+        "id": "MS-3.4.1",
+        "text": "A copy of the test results from a NATA or ILAC member accredited laboratory showing the TVOC results using either ASTM5116/ASTM6670 or ISO16000-9 and a report from the same or another accredited laboratory showing the calculations for determining the final exposure concentrations from the mattress based on a well-established exposure model/reference case; or"
+      },
+      {
+        "id": "MS-3.4.2",
+        "text": "A copy of the TVOC test results for the mattress showing the exposure concentration and testing method used; or"
+      },
+      {
+        "id": "MS-3.4.3",
+        "text": "A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the product meets the chemical emissions requirements for UL GREENGUARD Certification; or"
+      },
+      {
+        "id": "MS-3.4.4",
+        "text": "Evidence of existing product equivalency to the WELL Building standard"
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion MS-3.4: (This criterion is applicable only to mattresses). TVOC emission limits from the mattress\n(including adhesives, treatment and finishes) shall not be greater than 0.22mg/m3 when tested to either\nASTM5116, ASTM6670 or ISO16000-9.\nDemonstration of Conformance\nDoC MS-3.4.1: A copy of the test results from a NATA or ILAC member accredited laboratory showing the\nTVOC results using either ASTM5116/ASTM6670 or ISO16000-9 and a report from the same or another\naccredited laboratory showing the calculations for determining the final exposure concentrations from the\nmattress based on a well-established exposure model/reference case; or\nDoC MS-3.4.2: A copy of the TVOC test results for the mattress showing the exposure concentration and\ntesting method used; or\nDoC MS-3.4.3: A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the\nproduct meets the chemical emissions requirements for UL GREENGUARD Certification; or\nDoC MS-3.4.4: Evidence of existing product equivalency to the WELL Building standard",
+    "extra": {
+      "summary": "Mattresses must have TVOC emissions not greater than 0.22 mg/m³ when tested to ASTM5116, ASTM6670 or ISO16000‑9.",
+      "topic": "emissions",
+      "requirement_type": "limit",
+      "limits": [
+        {
+          "item": "TVOC",
+          "comparator": "<=",
+          "value": "0.22mg/m3",
+          "unit": "mg/m3",
+          "value_number": 0.22
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [
+        "mattresses"
+      ],
+      "evidence_types": [
+        "lab_test",
+        "certificate",
+        "documentation",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-3.5",
+    "source_doc": "FFFM-A",
+    "code": "MS-3.5",
+    "section": "AIR EMISSIONS VOC",
+    "page": 26,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "Volatile Organic Compounds (VOCs) released by solvents and other substances contribute to lower air quality in buildings. Indoor air quality is vital for occupant health. Thus, limiting the VOC content is essential for good indoor air quality. Products (excluding mattresses) shall not: a) produce a Total VOC (TVOC) emission greater than 0.5 mg/m2/hr, or 0.5 mg/item/hr as applicable (as toluene equivalents) when tested to ASTM D5116-06 or ASTM 6670-01; or b) exceed the limits for individual chemicals stated in Table 1. This excludes formaldehyde emissions - for formaldehyde emissions, refer to Criterion MS-3.4. For applicable test methods see the Demonstration of Conformance section of this criterion. Note: All adhesives present in the final product shall be part of the testing/the tested components. Table 1. VOC Emission Rates. Chemical CAS number Maximum Emission Rate Chemical CAS number Maximum Emission Rate 1 – Methyl – 2 Pyrrolidinone 872-50-4 0.001 mg/m2/hr 2 – Ethylhexanoic Acid 149-57-5 0.05 mg/m2/hr Naphthalene Nonanal 91-20-3 124-19-6 0.005 mg/m2/hr Octanal Styrene 124-13-0 100-42-5 0.005 mg/m2/hr Acetaldehyde 75-07-0 0.01 mg/m2/hr 4 – Phenylcyclohexene 4994-16-5 0.01 mg/m2/hr Benzene 71-43-2 Toluene 108-88-3 Caprolactam 105-60-2 Vinyl Acetate 108-05-4 2-Ethyl-1-Hexanol 104-76-7 Vinyl Cyclohexene 100-40-3 Xylenes 1330-20-7 Samples must be tested within three days (72 hours) of manufacture and immediately after unpacking unless specified otherwise by the sampling protocols in the standards listed below. Samples must be packed for delivery to the lab to minimise off-gassing in accordance with laboratory instructions. If the sample is not tested within three days of manufacture, the accredited laboratory must be notified in order to ensure appropriate treatment of the sample in accordance with the sampling protocol of the relevant ASTM standard requirements.",
+    "evidence": [
+      {
+        "id": "MS-3.5.1",
+        "text": "Test reports on VOC emissions using one of the following test methods showing either the total VOC emission or individual emission rates as outlined in in Table 1. a) ASTM D5116-06 Standard Guide for Small-Scale Environmental Chamber Determination of Volatile Organic Emissions from Indoor Materials/Products; or b) ASTM D6670-01(2007) Standard Practice for Full-Scale Chamber Determination of Volatile Organic Emissions from Indoor Materials/Products."
+      },
+      {
+        "id": "MS-3.5.2",
+        "text": "If not tested within 3 days, a copy of the lab instructions for sample preparation for delivery to the laboratory."
+      },
+      {
+        "id": "MS-3.5.3",
+        "text": "A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the product meets the chemical emissions requirements for UL GREENGUARD Certification; or"
+      },
+      {
+        "id": "MS-3.5.4",
+        "text": "Evidence of existing product equivalency to the WELL Building standard For products requiring both formaldehyde emissions and TVOC emissions test results, a single test report may be suitable provided that the product was tested to ASTM D5116 or ASTM D6670 and the test report shows both the formaldehyde and TVOC results."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion MS-3.5: Volatile Organic Compounds (VOCs) released by solvents and other substances\ncontribute to lower air quality in buildings. Indoor air quality is vital for occupant health. Thus, limiting the\nVOC content is essential for good indoor air quality. Products (excluding mattresses) shall not:\na) produce a Total VOC (TVOC) emission greater than 0.5 mg/m2/hr, or 0.5 mg/item/hr as\napplicable (as toluene equivalents) when tested to ASTM D5116-06 or ASTM 6670-01; or\nb) exceed the limits for individual chemicals stated in Table 1. This excludes formaldehyde\nemissions - for formaldehyde emissions, refer to Criterion MS-3.4. For applicable test methods\nsee the Demonstration of Conformance section of this criterion.\nNote: All adhesives present in the final product shall be part of the testing/the tested components.\nTable 1. VOC Emission Rates.\nChemical\nCAS\nnumber\nMaximum\nEmission\nRate\nChemical\nCAS number\nMaximum\nEmission Rate\n1 – Methyl – 2\nPyrrolidinone\n872-50-4\n0.001 mg/m2/hr\n2 – Ethylhexanoic Acid\n149-57-5\n0.05 mg/m2/hr\nNaphthalene\nNonanal\n91-20-3\n124-19-6\n0.005 mg/m2/hr\nOctanal\nStyrene\n124-13-0\n100-42-5\n0.005 mg/m2/hr\nAcetaldehyde\n75-07-0\n0.01 mg/m2/hr\n4 – Phenylcyclohexene\n4994-16-5\n0.01 mg/m2/hr\nBenzene\n71-43-2\nToluene\n108-88-3\nCaprolactam\n105-60-2\nVinyl Acetate\n108-05-4\n2-Ethyl-1-Hexanol\n104-76-7\nVinyl Cyclohexene\n100-40-3\nXylenes\n1330-20-7\nSamples must be tested within three days (72 hours) of manufacture and immediately after unpacking\nunless specified otherwise by the sampling protocols in the standards listed below. Samples must be\npacked for delivery to the lab to minimise off-gassing in accordance with laboratory instructions. If the\nsample is not tested within three days of manufacture, the accredited laboratory must be notified in order\nto ensure appropriate treatment of the sample in accordance with the sampling protocol of the relevant\nASTM standard requirements.\nDemonstration of Conformance\nDoC MS-3.5.1: Test reports on VOC emissions using one of the following test methods showing either the\ntotal VOC emission or individual emission rates as outlined in in Table 1.\na) ASTM D5116-06 Standard Guide for Small-Scale Environmental Chamber Determination of\nVolatile Organic Emissions from Indoor Materials/Products; or\nb) ASTM D6670-01(2007) Standard Practice for Full-Scale Chamber Determination of Volatile\nOrganic Emissions from Indoor Materials/Products.\nDoC MS-3.5.2: If not tested within 3 days, a copy of the lab instructions for sample preparation for delivery\nto the laboratory.\nDoC MS-3.5.3: A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the\nproduct meets the chemical emissions requirements for UL GREENGUARD Certification; or\nDoC MS-3.5.4: Evidence of existing product equivalency to the WELL Building standard\nFor products requiring both formaldehyde emissions and TVOC emissions test results, a single test report\nmay be suitable provided that the product was tested to ASTM D5116 or ASTM D6670 and the test report\nshows both the formaldehyde and TVOC results.",
+    "extra": {
+      "summary": "Products (excluding mattresses) must not emit total VOCs greater than 0.5 mg/m2/hr (or 0.5 mg/item/hr) and must keep individual chemical emissions below the limits listed in Table 1.",
+      "topic": "emissions",
+      "requirement_type": "limit",
+      "limits": [
+        {
+          "item": "Total VOC (TVOC) emission",
+          "comparator": ">",
+          "value": "0.5 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.5
+        },
+        {
+          "item": "Total VOC (TVOC) emission",
+          "comparator": ">",
+          "value": "0.5 mg/item/hr",
+          "unit": "mg/item/hr",
+          "value_number": 0.5
+        },
+        {
+          "item": "Methyl‑2‑Pyrrolidinone emission",
+          "comparator": ">",
+          "value": "0.001 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.001
+        },
+        {
+          "item": "Ethylhexanoic Acid emission",
+          "comparator": ">",
+          "value": "0.05 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.05
+        },
+        {
+          "item": "Naphthalene emission",
+          "comparator": ">",
+          "value": "0.005 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.005
+        },
+        {
+          "item": "Nonanal emission",
+          "comparator": ">",
+          "value": "0.005 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.005
+        },
+        {
+          "item": "Octanal emission",
+          "comparator": ">",
+          "value": "0.005 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.005
+        },
+        {
+          "item": "Styrene emission",
+          "comparator": ">",
+          "value": "0.005 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.005
+        },
+        {
+          "item": "Acetaldehyde emission",
+          "comparator": ">",
+          "value": "0.01 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.01
+        },
+        {
+          "item": "Phenylcyclohexene emission",
+          "comparator": ">",
+          "value": "0.01 mg/m2/hr",
+          "unit": "mg/m2/hr",
+          "value_number": 0.01
+        },
+        {
+          "item": "Sample testing time",
+          "comparator": "<=",
+          "value": "72 hours",
+          "unit": "hours",
+          "value_number": 72.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "lab_test",
+        "certificate",
+        "documentation",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-3.6",
+    "source_doc": "FFFM-A",
+    "code": "MS-3.6",
+    "section": "AIR EMISSIONS – PARTICULATE MATTER (PM10)",
+    "page": 27,
+    "not_applicable": false,
+    "intro": "PM10 is fine particulate matter that is less than 10 micrometres (0.01 mm) in diameter. Particulate matter from mattresses can be emitted due to the breakdown of the mattress over time, as well as due to the release of trapped dust (and dust mites). Particulate matter in air is one of the contributors to the prevalence of respiratory illnesses such as asthma. PM10 measured in air on a new mattress also provides a baseline for comparing the change in emissions over the life of the mattress.",
+    "requirement_text": "The PM10 limit for mattresses shall be less than 0.02mg/m3. The test should be carried out using a forced air test for sample collection as per AS 3580.9.6, AS 3580.9.7 or AS 3580.9.8 for ambient air measurement or as per AS 2985 (2009) for respirable dust. Sampling should be carried out for a minimum period of 4 hours. There shall be no ACM (asbestos containing material) in the air sample collected. All analysis within Australia should be carried out by a NATA accredited laboratory. For tests carried out overseas reputable equivalent standards for measuring PM10 particles shall be used. All analysis shall be carried out by a reputed laboratory accredited by an ILAC (International Laboratory Accreditation Cooperation) member.",
+    "evidence": [
+      {
+        "id": "MS-3.6.1",
+        "text": "A copy of test results showing measurement of ambient air using the test methods AS 3580.9.6 or AS 3580.9.7 or AS 3580.9.8 and a copy of sample analysis for PM10 particles and ACM; or"
+      },
+      {
+        "id": "MS-3.6.2",
+        "text": "A copy of test results showing measurement of respirable dust using the test method AS 2985 (2009) copy of sample analysis for PM10 particles and ACM; or"
+      },
+      {
+        "id": "MS-3.6.3",
+        "text": "For tests carried out overseas, a copy of test results showing measurement using reputable equivalent standards for measuring PM10 particles and presence of ACM; and,"
+      },
+      {
+        "id": "MS-3.6.4",
+        "text": "Signed declaration from an executive director stating that no ACM is present in the product, its components or packaging."
+      }
+    ],
+    "doc_notes": [
+      "(Any of the following DoCs are required)"
+    ],
+    "original_text": "PM10 is fine particulate matter that is less than 10 micrometres (0.01 mm) in diameter. Particulate matter\nfrom mattresses can be emitted due to the breakdown of the mattress over time, as well as due to the\nrelease of trapped dust (and dust mites). Particulate matter in air is one of the contributors to the\nprevalence of respiratory illnesses such as asthma. PM10 measured in air on a new mattress also provides\na baseline for comparing the change in emissions over the life of the mattress.\nCriterion MS-3.6: The PM10 limit for mattresses shall be less than 0.02mg/m3. The test should be carried\nout using a forced air test for sample collection as per AS 3580.9.6, AS 3580.9.7 or AS 3580.9.8 for ambient\nair measurement or as per AS 2985 (2009) for respirable dust. Sampling should be carried out for a\nminimum period of 4 hours. There shall be no ACM (asbestos containing material) in the air sample\ncollected. All analysis within Australia should be carried out by a NATA accredited laboratory.\nFor tests carried out overseas reputable equivalent standards for measuring PM10 particles shall be used.\nAll analysis shall be carried out by a reputed laboratory accredited by an ILAC (International Laboratory\nAccreditation Cooperation) member.\nDemonstration of Conformance (Any of the following DoCs are required)\nDoC MS-3.6.1: A copy of test results showing measurement of ambient air using the test methods AS\n3580.9.6 or AS 3580.9.7 or AS 3580.9.8 and a copy of sample analysis for PM10 particles and ACM; or\nDoC MS-3.6.2: A copy of test results showing measurement of respirable dust using the test method AS\n2985 (2009) copy of sample analysis for PM10 particles and ACM; or\nDoC MS-3.6.3: For tests carried out overseas, a copy of test results showing measurement using reputable\nequivalent standards for measuring PM10 particles and presence of ACM; and,\nDoC MS-3.6.4: Signed declaration from an executive director stating that no ACM is present in the product,\nits components or packaging.",
+    "extra": {
+      "summary": "Mattresses must emit PM10 at less than 0.02mg/m3, measured by a forced‑air test over at least 4 hours, with no asbestos‑containing material in the sample and analysis by an accredited laboratory.",
+      "topic": "emissions",
+      "requirement_type": "limit",
+      "limits": [
+        {
+          "item": "PM10",
+          "comparator": "<",
+          "value": "0.02mg/m3",
+          "unit": "mg/m3",
+          "value_number": 0.02
+        },
+        {
+          "item": "sampling period",
+          "comparator": ">=",
+          "value": "4 hours",
+          "unit": "hours",
+          "value_number": 4.0
+        }
+      ],
+      "banned_items": [
+        "asbestos containing material"
+      ],
+      "applies_to": [
+        "mattresses"
+      ],
+      "evidence_types": [
+        "lab_test",
+        "signed_declaration",
+        "documentation"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-3.7",
+    "source_doc": "FFFM-A",
+    "code": "MS-3.7",
+    "section": "LATEX OR FOAM LIMITS",
+    "page": 28,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "Latex or foam shall not contain concentrations of 1,3-butadiene greater than 1 ppm (1 mg/kg).",
+    "evidence": [
+      {
+        "id": "MS-3.7.1",
+        "text": "Signed declaration that no latex or foam is used in the product; or"
+      },
+      {
+        "id": "MS-3.7.2",
+        "text": "Signed declaration of non-use of 1,3-butadiene from an Executive Officer of the company that produces the latex or foam; or"
+      },
+      {
+        "id": "MS-3.7.3",
+        "text": "Report on a test carried out in accordance with the following procedure: A sample of the cured product shall be ground and weighed before being analysed. Sampling by use of a headspace sampler. Analysis by means of gas chromatography, detection by use of a flame ionization detector; or"
+      },
+      {
+        "id": "MS-3.7.4",
+        "text": "VOC test showing a specific line item for butadiene as zero, or a total “alkenes” line item as less than 0.05 mg/m²hr, or less than 0.05 mg/m³ using any reputable standard VOC test method."
+      }
+    ],
+    "doc_notes": [
+      "(Only one of the following DoCs is required)"
+    ],
+    "original_text": "Criterion MS-3.7: Latex or foam shall not contain concentrations of 1,3-butadiene greater than 1 ppm (1\nmg/kg).\nDemonstration of Conformance (Only one of the following DoCs is required)\nDoC MS-3.7.1: Signed declaration that no latex or foam is used in the product; or\nDoC MS-3.7.2: Signed declaration of non-use of 1,3-butadiene from an Executive Officer of the company\nthat produces the latex or foam; or\nDoC MS-3.7.3: Report on a test carried out in accordance with the following procedure: A sample of the\ncured product shall be ground and weighed before being analysed. Sampling by use of a headspace\nsampler. Analysis by means of gas chromatography, detection by use of a flame ionization detector; or\nDoC MS-3.7.4: VOC test showing a specific line item for butadiene as zero, or a total “alkenes” line item\nas less than 0.05 mg/m²hr, or less than 0.05 mg/m³ using any reputable standard VOC test method.",
+    "extra": {
+      "summary": "Latex or foam must not contain 1,3-butadiene at concentrations exceeding 1 ppm (1 mg/kg).",
+      "topic": "chemicals",
+      "requirement_type": "other",
+      "limits": [
+        {
+          "item": "1,3-butadiene",
+          "comparator": ">",
+          "value": "1 ppm",
+          "unit": "ppm",
+          "value_number": 1.0
+        },
+        {
+          "item": "1,3-butadiene",
+          "comparator": ">",
+          "value": "1 mg/kg",
+          "unit": "mg/kg",
+          "value_number": 1.0
+        },
+        {
+          "item": "alkenes",
+          "comparator": "<",
+          "value": "0.05 mg/m²hr",
+          "unit": "mg/m²hr",
+          "value_number": 0.05
+        },
+        {
+          "item": "alkenes",
+          "comparator": "<",
+          "value": "0.05 mg/m³",
+          "unit": "mg/m³",
+          "value_number": 0.05
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration",
+        "lab_test",
+        "documentation"
+      ],
+      "confidence": 0.97
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-3.8",
+    "source_doc": "FFFM-A",
+    "code": "MS-3.8",
+    "section": "PADDING REQUIREMENTS FOR LATEX AND FOAM",
+    "page": 28,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "Latex (including also latex for rubberisation of e.g. coconut fibre) or foam shall not contain concentrations of 1, 3 butadiene greater than 1 ppm (1 mg/kg).",
+    "evidence": [
+      {
+        "id": "MS-3.8.1",
+        "text": "Signed declaration that no latex or foam is used in the product; or"
+      },
+      {
+        "id": "MS-3.8.2",
+        "text": "Signed declaration of non-use of 1, 3-butadiene from an Executive Officer of the company that produces the latex or foam; or"
+      },
+      {
+        "id": "MS-3.8.3",
+        "text": "Report on the concentration of 1, 3-butadiene using a test carried out in accordance with the following procedure: A sample of the cured product shall be ground and weighed before being analysed. Sampling by use of a headspace sampler. Analysis by means of gas chromatography, detection by use of a flame ionization detector; or"
+      },
+      {
+        "id": "MS-3.8.4",
+        "text": "VOC test showing a specific line item for butadiene as less than or equal to 0.02 ppm or 0.044 mg/m3, or alternatively a total “alkenes” line item as less than 0.05 mg/m2hr, or less than 0.05 mg/m3 using any reputable standard VOC test method."
+      }
+    ],
+    "doc_notes": [
+      "(Only one of the following DoC is required)"
+    ],
+    "original_text": "Criterion MS-3.8: Latex (including also latex for rubberisation of e.g. coconut fibre) or foam shall not\ncontain concentrations of 1, 3 butadiene greater than 1 ppm (1 mg/kg).\nDemonstration of Conformance\n(Only one of the following DoC is required)\nDoC MS-3.8.1: Signed declaration that no latex or foam is used in the product; or\nDoC MS-3.8.2: Signed declaration of non-use of 1, 3-butadiene from an Executive Officer of the company\nthat produces the latex or foam; or\nDoC MS-3.8.3: Report on the concentration of 1, 3-butadiene using a test carried out in accordance with\nthe following procedure: A sample of the cured product shall be ground and weighed before being\nanalysed. Sampling by use of a headspace sampler. Analysis by means of gas chromatography, detection\nby use of a flame ionization detector; or\nDoC MS-3.8.4: VOC test showing a specific line item for butadiene as less than or equal to 0.02 ppm or\n0.044 mg/m3, or alternatively a total “alkenes” line item as less than 0.05 mg/m2hr, or less than 0.05\nmg/m3 using any reputable standard VOC test method.",
+    "extra": {
+      "summary": "Latex or foam must not contain 1,3-butadiene concentrations greater than 1 ppm (1 mg/kg).",
+      "topic": "emissions",
+      "requirement_type": "limit",
+      "limits": [
+        {
+          "item": "1,3-butadiene concentration in latex or foam",
+          "comparator": ">",
+          "value": "1",
+          "unit": "ppm",
+          "value_number": 1.0
+        },
+        {
+          "item": "1,3-butadiene concentration in latex or foam",
+          "comparator": ">",
+          "value": "1",
+          "unit": "mg/kg",
+          "value_number": 1.0
+        },
+        {
+          "item": "butadiene concentration (VOC test)",
+          "comparator": "<=",
+          "value": "0.02",
+          "unit": "ppm",
+          "value_number": 0.02
+        },
+        {
+          "item": "butadiene concentration (VOC test)",
+          "comparator": "<=",
+          "value": "0.044",
+          "unit": "mg/m3",
+          "value_number": 0.044
+        },
+        {
+          "item": "total alkenes (VOC test)",
+          "comparator": "<",
+          "value": "0.05",
+          "unit": "mg/m2hr",
+          "value_number": 0.05
+        },
+        {
+          "item": "total alkenes (VOC test)",
+          "comparator": "<",
+          "value": "0.05",
+          "unit": "mg/m3",
+          "value_number": 0.05
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration",
+        "documentation",
+        "lab_test"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-MS-3.9",
+    "source_doc": "FFFM-A",
+    "code": "MS-3.9",
+    "section": "WATER DISCHARGE TREATMENT AND REDUCTION FOR LATEX, FOAM OR RUBBER PRODUCTION",
+    "page": 29,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The total discharges to water from the production of latex, foam or rubber shall be treated and decreased by 90% (measured as COD or TOC) in on-site or external sewage treatment works prior to being discharged to the receiving environment.",
+    "evidence": [
+      {
+        "id": "MS-3.9.1",
+        "text": "Copy of the Environmental Management System or similar showing testing requirements; testing frequency must be weekly, and the final calculation must be the annual mean; or"
+      },
+      {
+        "id": "MS-3.9.2",
+        "text": "Sampling for COD or TOC analysis shall take place after the operation of any on-site wastewater treatment."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion MS-3.9: The total discharges to water from the production of latex, foam or rubber shall be\ntreated and decreased by 90% (measured as COD or TOC) in on-site or external sewage treatment works\nprior to being discharged to the receiving environment.\nDemonstration of Conformance\nDoC MS-3.9.1: Copy of the Environmental Management System or similar showing testing requirements;\ntesting frequency must be weekly, and the final calculation must be the annual mean; or\nDoC MS-3.9.2: Sampling for COD or TOC analysis shall take place after the operation of any on-site\nwastewater treatment.",
+    "extra": {
+      "summary": "The total water discharges from latex, foam or rubber production must be treated and reduced by 90% (measured as COD or TOC) before discharge.",
+      "topic": "emissions",
+      "requirement_type": "limit",
+      "limits": [
+        {
+          "item": "discharge reduction",
+          "comparator": ">=",
+          "value": "90%",
+          "unit": "%",
+          "value_number": 90.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [
+        "latex",
+        "foam",
+        "rubber"
+      ],
+      "evidence_types": [
+        "documentation",
+        "lab_test"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-HS-1.1",
+    "source_doc": "FFFM-A",
+    "code": "HS-1.1",
+    "section": "WORKPLACE HEALTH AND SAFETY",
+    "page": 30,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "A manufacturer / applicant company shall demonstrate compliance to the following requirements as taken from the ILO Conventions: a) Convention 155 – Occupational Safety and Health and its accompanying Recommendation No. 164; b) Convention 161 – Occupational Health Services and its accompanying Recommendation No. 171. And general compliance with applicable State or Territory Legislation concerning Occupational, Health and Safety (OHS) / Work Health and Safety (WHS) and/or the Commonwealth Safety, Rehabilitation and Compensation Act 1988, where applicable. Where a manufacturer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that apply. Where a producer/applicant company has been found guilty of a breach of relevant legislation within the last 2 years, there shall be evidence of corrective action.",
+    "evidence": [
+      {
+        "id": "HS-1.1.1",
+        "text": "Signed declaration from an Executive Officer of the organisation stating compliance to workplace legislation and government orders, as well as declaration of any breaches of legislation and the date of the breach. Applicants shall list all applicable legislation in, or as an attachment to, this declaration;"
+      },
+      {
+        "id": "HS-1.1.2",
+        "text": "Copy of the company Occupational / Workplace H&S policy and procedures;"
+      },
+      {
+        "id": "HS-1.1.3",
+        "text": "Copy of employee induction records, training records, meeting records and risk assessments; or current ISO 45001:2018 (or former OHSAS 18001), AS/NZS 4801 or equivalent certification; or third-party certification stating compliance to Work Health and Safety Act 2011 and the Work Health and Safety Regulation 2011 or equivalent jurisdiction specific legislation; and"
+      },
+      {
+        "id": "HS-1.1.4",
+        "text": "Evidence of corrective action following a breach of legislation, if applicable; and"
+      },
+      {
+        "id": "HS-1.1.5",
+        "text": "WHS incidents register."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion HS-1.1: A manufacturer / applicant company shall demonstrate compliance to the following\nrequirements as taken from the ILO Conventions:\na) Convention 155 – Occupational Safety and Health and its accompanying Recommendation No.\n164;\nb) Convention 161 – Occupational Health Services and its accompanying Recommendation No. 171.\nAnd general compliance with applicable State or Territory Legislation concerning Occupational, Health and\nSafety (OHS) / Work Health and Safety (WHS) and/or the Commonwealth Safety, Rehabilitation and\nCompensation Act 1988, where applicable. Where a manufacturer is from an overseas jurisdiction, it is\nthat jurisdiction’s equivalent regulations that apply. Where a producer/applicant company has been found\nguilty of a breach of relevant legislation within the last 2 years, there shall be evidence of corrective action.\nDemonstration of Conformance\nDoC HS-1.1.1: Signed declaration from an Executive Officer of the organisation stating compliance to\nworkplace legislation and government orders, as well as declaration of any breaches of legislation and the\ndate of the breach. Applicants shall list all applicable legislation in, or as an attachment to, this declaration;\nDoC HS-1.1.2: Copy of the company Occupational / Workplace H&S policy and procedures;\nDoC HS-1.1.3: Copy of employee induction records, training records, meeting records and risk\nassessments; or current ISO 45001:2018 (or former OHSAS 18001), AS/NZS 4801 or equivalent\ncertification; or third-party certification stating compliance to Work Health and Safety Act 2011 and the\nWork Health and Safety Regulation 2011 or equivalent jurisdiction specific legislation; and\nDoC HS-1.1.4: Evidence of corrective action following a breach of legislation, if applicable; and\nDoC HS-1.1.5: WHS incidents register.",
+    "extra": {
+      "summary": "The manufacturer must demonstrate compliance with ILO Conventions 155 and 161, applicable occupational health and safety legislation, and provide evidence of corrective action if a breach occurred within the last 2 years.",
+      "topic": "social",
+      "requirement_type": "documentation",
+      "limits": [
+        {
+          "item": "breach of relevant legislation",
+          "comparator": "<=",
+          "value": "2 years",
+          "unit": "years",
+          "value_number": 2.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration",
+        "documentation",
+        "certificate",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-HS-2.1",
+    "source_doc": "FFFM-A",
+    "code": "HS-2.1",
+    "section": "MINIMUM ENTITLEMENTS INCLUDING WAGES",
+    "page": 31,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "All employees and contractors must receive at least the applicable minimum wage including penalty rates, allowances and superannuation and be provided with all other minimum entitlements including in relation to hours, leave and termination. All employees shall be covered by a Federal or State award, a certified industrial agreement or registered agreement as determined by the Australian Government Workplace Authority or a State or Territory Workplace Relations Agency, or an agreement that complies with Fair Work Act 2009 section 61 – National Employment Standards. A manufacturer/applicant company shall demonstrate compliance to the following requirements as taken from the ILO Convention: Convention 100 – Equal Remuneration Convention. Where a producer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that apply. Where a producer/applicant company or a third party has identified a breach of applicable legislation, including underpayment of wages within the last two years, there shall be evidence of corrective action.",
+    "evidence": [
+      {
+        "id": "HS-2.1.1",
+        "text": "Signed declaration from an Executive Officer of the organisation confirming compliance with all minimum entitlements including wages; and"
+      },
+      {
+        "id": "HS-2.1.2",
+        "text": "List of applicable awards, certified industrial agreements or registered agreements and the number of workers to which they apply, and number of workers not covered by such; and"
+      },
+      {
+        "id": "HS-2.1.3",
+        "text": "Text or template of a typical workplace agreement offered to employees of the company; and sample payslips; and"
+      },
+      {
+        "id": "HS-2.1.4",
+        "text": "Evidence of corrective action following identification of a breach of legislation, if applicable."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion HS-2.1: All employees and contractors must receive at least the applicable minimum wage\nincluding penalty rates, allowances and superannuation and be provided with all other minimum\nentitlements including in relation to hours, leave and termination. All employees shall be covered by a\nFederal or State award, a certified industrial agreement or registered agreement as determined by the\nAustralian Government Workplace Authority or a State or Territory Workplace Relations Agency, or an\nagreement that complies with Fair Work Act 2009 section 61 – National Employment Standards. A\nmanufacturer/applicant company shall demonstrate compliance to the following requirements as taken\nfrom the ILO Convention: Convention 100 – Equal Remuneration Convention.\nWhere a producer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that apply.\nWhere a producer/applicant company or a third party has identified a breach of applicable legislation,\nincluding underpayment of wages within the last two years, there shall be evidence of corrective action.\nDemonstration of Conformance\nDoC HS-2.1.1: Signed declaration from an Executive Officer of the organisation confirming compliance\nwith all minimum entitlements including wages; and\nDoC HS-2.1.2: List of applicable awards, certified industrial agreements or registered agreements and the\nnumber of workers to which they apply, and number of workers not covered by such; and\nDoC HS-2.1.3: Text or template of a typical workplace agreement offered to employees of the company;\nand sample payslips; and\nDoC HS-2.1.4: Evidence of corrective action following identification of a breach of legislation, if applicable.",
+    "extra": {
+      "summary": "All employees and contractors must receive at least the applicable minimum wage and all other minimum entitlements and be covered by appropriate awards or agreements.",
+      "topic": "social",
+      "requirement_type": "must_have",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration",
+        "documentation"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-HS-2.2",
+    "source_doc": "FFFM-A",
+    "code": "HS-2.2",
+    "section": "EQUAL OPPORTUNITY",
+    "page": 31,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The manufacturer / applicant company shall demonstrate general compliance with the requirements of the Racial Discrimination Act 1975, Sex Discrimination Act 1984, Disability Discrimination Act 1992, Equal Opportunity for Women in the Workplace Act 1999, and complementary State Legislation. The manufacturer cannot be in the list of 'named' or non-compliant employers under the Workplace Gender Equality Act 2012. Where a manufacturer /applicant company is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that apply. Where a manufacturer has been found guilty of a breach of relevant legislation within the last two years, there shall be evidence of corrective action.",
+    "evidence": [
+      {
+        "id": "HS-2.2.1",
+        "text": "Signed declaration from an Executive Officer of the organisation stating compliance with above legislation;"
+      },
+      {
+        "id": "HS-2.2.2",
+        "text": "Copy of relevant company policies and procedures;"
+      },
+      {
+        "id": "HS-2.2.3",
+        "text": "Evidence of corrective action following a breach of legislation, if applicable; and"
+      },
+      {
+        "id": "HS-2.2.4",
+        "text": "The assessor will verify that the company does not appear on the following list: Non- compliant list | WGEA."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion HS-2.2: The manufacturer / applicant company shall demonstrate general compliance with the\nrequirements of the Racial Discrimination Act 1975, Sex Discrimination Act 1984, Disability Discrimination\nAct 1992, Equal Opportunity for Women in the Workplace Act 1999, and complementary State Legislation.\nThe manufacturer cannot be in the list of 'named' or non-compliant employers under the Workplace\nGender Equality Act 2012. Where a manufacturer /applicant company is from an overseas jurisdiction, it\nis that jurisdiction’s equivalent regulations that apply. Where a manufacturer has been found guilty of a\nbreach of relevant legislation within the last two years, there shall be evidence of corrective action.\nDemonstration of Conformance\nDoC HS-2.2.1: Signed declaration from an Executive Officer of the organisation stating compliance with\nabove legislation;\nDoC HS-2.2.2: Copy of relevant company policies and procedures;\nDoC HS-2.2.3: Evidence of corrective action following a breach of legislation, if applicable; and\nDoC HS-2.2.4: The assessor will verify that the company does not appear on the following list: Non-\ncompliant list | WGEA.",
+    "extra": {
+      "summary": "The manufacturer must demonstrate compliance with anti-discrimination legislation and not be listed as a non‑compliant employer, providing evidence of corrective action if a breach occurred in the past two years.",
+      "topic": "social",
+      "requirement_type": "must_have",
+      "limits": [],
+      "banned_items": [
+        "non‑compliant employers under the Workplace Gender Equality Act 2012"
+      ],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration",
+        "documentation",
+        "site_visit"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-HS-2.3",
+    "source_doc": "FFFM-A",
+    "code": "HS-2.3",
+    "section": "LAWFUL CONDUCT",
+    "page": 32,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The manufacturer / applicant company shall not have been convicted of any breach of criminal law, any breach of the Competition and Consumer Act 2010 or the Corporations Act 2001, including prosecution or de-listing by the Australian Stock Exchange (ASX or international equivalent). Where a manufacturer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that apply. Where a producer has been found guilty of a breach of relevant legislation within the last two years, there must be evidence of corrective action.",
+    "evidence": [
+      {
+        "id": "HS-2.3.1",
+        "text": "Signed declaration from an Executive Officer of the organisation stating compliance with above legislation; and"
+      },
+      {
+        "id": "HS-2.3.2",
+        "text": "Evidence of corrective action following a guilty verdict, if applicable."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion HS-2.3: The manufacturer / applicant company shall not have been convicted of any breach of\ncriminal law, any breach of the Competition and Consumer Act 2010 or the Corporations Act 2001,\nincluding prosecution or de-listing by the Australian Stock Exchange (ASX or international equivalent).\nWhere a manufacturer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that\napply. Where a producer has been found guilty of a breach of relevant legislation within the last two years,\nthere must be evidence of corrective action.\nDemonstration of Conformance\nDoC HS-2.3.1: Signed declaration from an Executive Officer of the organisation stating compliance with\nabove legislation; and\nDoC HS-2.3.2: Evidence of corrective action following a guilty verdict, if applicable.",
+    "extra": {
+      "summary": "The manufacturer must not have been convicted of criminal law breaches, Competition and Consumer Act 2010 or Corporations Act 2001 violations, and must provide evidence of corrective action if guilty within the last two years.",
+      "topic": "social",
+      "requirement_type": "must_have",
+      "limits": [
+        {
+          "item": "guilty verdict",
+          "comparator": "<=",
+          "value": "2",
+          "unit": "years",
+          "value_number": 2.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration",
+        "documentation"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-HS-2.4",
+    "source_doc": "FFFM-A",
+    "code": "HS-2.4",
+    "section": "MODERN SLAVERY",
+    "page": 32,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The applicant company shall promote the elimination of Modern Slavery through collaboration with their supply chain, in accordance with the Australian Commonwealth Modern Slavery Act 2018 or NSW Modern Slavery Act 2018 and the following requirements as taken from the ILO Conventions: a) Conventions 29 and 105 – Elimination of Forced and Compulsory Labour; and b) Convention 182 – Worst Forms of Child Labour Where an applicant has found instances of modern slavery in their business operations and or supply chains in the past two years, there shall be evidence of corrective action. This criterion shall be valid for applicant companies of any size and is not restricted to any annual revenue threshold.",
+    "evidence": [
+      {
+        "id": "HS-2.4.1",
+        "text": "A copy of the published Modern Slavery Statement from within the previous 12 months. The Modern Slavery Statement shall comply with the seven mandatory criteria of the Act as below: a) Identify the reporting entity b) Describe reporting entity’s structure, operations and supply chains c) Describe the risks of modern slavery practices in the operations and supply chains of the reporting entity and any entities it owns or controls d) Describe the actions taken by the reporting entity and any entities it owns or controls to assess and address these risks, including due diligence and remediation processes e) Describe how the reporting entity assesses the effectiveness of these actions f) Describe the process of consultation with any entities the reporting entity owns or controls g) In addition to the modern slavery report, some supporting documents may be asked to be cited at the main site of manufacturing during the on-site assessment: If a copy of the Modern Slavery Statement is unable to be presented, a rationale will be required. Also, in cases where supportive documentation is unavailable at the time of certification, a grace period of three years or one certification period may be granted (no more than one certification period will be given). The documents may include but not limited to the following documentation to support the modern slavery report: h) Employment records i) List of contractors j) Leave entitlements policy k) Any relevant Human Resources policy l) Payslips/ wage scales/ remuneration policy m) Minimum age of employment policy n) Any other relevant information Where an organisation has not previously reported on the Australian Commonwealth Modern Slavery Act 2018 or NSW Modern Slavery Act 2018 and does not meet the reporting threshold of the NSW or Commonwealth legislation, the organisation shall publish a Modern Slavery Statement within three years of certification on a voluntary basis. A grace period of up to one cycle of certification may be granted depending on the company’s reporting period. For more information about modern slavery and the Modern Slavery Act 2018., please see News and Resources (modernslaveryregister.gov.au)."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion HS-2.4: The applicant company shall promote the elimination of Modern Slavery through\ncollaboration with their supply chain, in accordance with the Australian Commonwealth Modern Slavery\nAct 2018 or NSW Modern Slavery Act 2018 and the following requirements as taken from the ILO\nConventions:\na) Conventions 29 and 105 – Elimination of Forced and Compulsory Labour; and\nb) Convention 182 – Worst Forms of Child Labour\nWhere an applicant has found instances of modern slavery in their business operations and or supply\nchains in the past two years, there shall be evidence of corrective action.\nThis criterion shall be valid for applicant companies of any size and is not restricted to any annual revenue\nthreshold.\nDemonstration of Conformance\nDoC HS-2.4.1: A copy of the published Modern Slavery Statement from within the previous 12 months.\nThe Modern Slavery Statement shall comply with the seven mandatory criteria of the Act as below:\na) Identify the reporting entity\nb) Describe reporting entity’s structure, operations and supply chains\nc) Describe the risks of modern slavery practices in the operations and supply chains of the reporting\nentity and any entities it owns or controls\nd) Describe the actions taken by the reporting entity and any entities it owns or controls to assess\nand address these risks, including due diligence and remediation processes\ne) Describe how the reporting entity assesses the effectiveness of these actions\nf) Describe the process of consultation with any entities the reporting entity owns or controls\ng) In addition to the modern slavery report, some supporting documents may be asked to be cited\nat the main site of manufacturing during the on-site assessment:\nIf a copy of the Modern Slavery Statement is unable to be presented, a rationale will be required. Also, in\ncases where supportive documentation is unavailable at the time of certification, a grace period of three\nyears or one certification period may be granted (no more than one certification period will be given).\nThe documents may include but not limited to the following documentation to support the modern slavery\nreport:\nh) Employment records\ni)\nList of contractors\nj)\nLeave entitlements policy\nk) Any relevant Human Resources policy\nl)\nPayslips/ wage scales/ remuneration policy\nm) Minimum age of employment policy\nn) Any other relevant information\nWhere an organisation has not previously reported on the Australian Commonwealth Modern Slavery Act\n2018 or NSW Modern Slavery Act 2018 and does not meet the reporting threshold of the NSW or\nCommonwealth legislation, the organisation shall publish a Modern Slavery Statement within three years\nof certification on a voluntary basis. A grace period of up to one cycle of certification may be granted\ndepending on the company’s reporting period.\nFor more information about modern slavery and the Modern Slavery Act 2018., please see News and\nResources (modernslaveryregister.gov.au).",
+    "extra": {
+      "summary": "The company must publish a Modern Slavery Statement and provide supporting documentation, demonstrating actions to eliminate modern slavery in its operations and supply chain.",
+      "topic": "social",
+      "requirement_type": "documentation",
+      "limits": [
+        {
+          "item": "Modern Slavery Statement publication date",
+          "comparator": "<=",
+          "value": "12 months",
+          "unit": "months",
+          "value_number": 12.0
+        },
+        {
+          "item": "Instances of modern slavery considered",
+          "comparator": "<=",
+          "value": "2 years",
+          "unit": "years",
+          "value_number": 2.0
+        },
+        {
+          "item": "Grace period for publishing statement",
+          "comparator": "<=",
+          "value": "3 years",
+          "unit": "years",
+          "value_number": 3.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-HS-2.5",
+    "source_doc": "FFFM-A",
+    "code": "HS-2.5",
+    "section": "HUMAN RIGHTS INCLUDING LABOUR RIGHTS",
+    "page": 33,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The manufacturer / applicant company shall respect internationally recognised human rights, including labour rights, including the rights set out in: ▪ Universal Declaration of Human Rights ▪ International Covenant on Civil and Political Rights ▪ International Covenant on Economic, Social and Cultural Rights ▪ ILO Declaration on Fundamental Principles and Rights at Work (No child/forced/bonded labour (ILO 29 and 105), Minimum age convention (ILO 138), Worst forms of child labour (ILO 182), Health and safety procedures and training (155, 161 and 171), Right of freedom of association (ILO 87 and 98), Non-discrimination (ILO 100 and 111), Discipline/harassment and grievance procedures, Fair working hours and compensation, Anti-corruption and bribery) The applicant company shall also take steps to ensure human rights are respected in its supply chain. Where an applicant has been found to breach this criterion in the past two years, there must be evidence of corrective action.",
+    "evidence": [
+      {
+        "id": "HS-2.5.1",
+        "text": "The manufacturer / applicant company shall provide evidence of its commitments to human rights including labour rights (e.g., policies, published reports containing disclosure in relation to human rights (e.g., sustainability report) commitments to international initiatives, such as the UN Global Compact); and"
+      },
+      {
+        "id": "HS-2.5.2",
+        "text": "The manufacturer/applicant shall provide a map of at least one tier of its supply chain; and"
+      },
+      {
+        "id": "HS-2.5.3",
+        "text": "Evidence of implementation of a Supplier ‘Code of Conduct’; Code of conduct to include Human and Labour Rights, Health and Safety of workers; and"
+      },
+      {
+        "id": "HS-2.5.4",
+        "text": "Evidence of assessment of suppliers in relation to human rights and recommendations for improvements in their supply chain; and"
+      },
+      {
+        "id": "HS-2.5.5",
+        "text": "Evidence of ISO20400 implementation; or • Evidence of valid SA8000® Standard, or other equivalent certification; or • Evidence of being a signatory to the UN Global Compact; or • SEDEX membership; or • GRI 400 Report (Global Report Initiative); and If any of DoC HS-2.5.5: cannot be provided, manufacturer/ applicant shall provide:"
+      },
+      {
+        "id": "HS-2.5.6",
+        "text": "Evidence of commitment to achieve SA 8000 certification within one year; or"
+      },
+      {
+        "id": "HS-2.5.7",
+        "text": "Evidence of becoming a signatory to the UN Global Compact within six months; and"
+      },
+      {
+        "id": "HS-2.5.8",
+        "text": "Evidence of corrective action, if applicable. GECA acknowledges that this is an emerging area of compliance and conformance. Therefore, alternative certifications, standards, ethical membership organisations or compliance reporting may be recognised as demonstration of conformance where an exception is granted by the GECA Board."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion HS-2.5: The manufacturer / applicant company shall respect internationally recognised human\nrights, including labour rights, including the rights set out in:\n▪ Universal Declaration of Human Rights\n▪ International Covenant on Civil and Political Rights\n▪ International Covenant on Economic, Social and Cultural Rights\n▪ ILO Declaration on Fundamental Principles and Rights at Work\n(No child/forced/bonded labour (ILO 29 and 105), Minimum age convention (ILO 138), Worst forms of\nchild labour (ILO 182), Health and safety procedures and training (155, 161 and 171), Right of freedom of\nassociation (ILO 87 and 98), Non-discrimination (ILO 100 and 111), Discipline/harassment and grievance\nprocedures, Fair working hours and compensation, Anti-corruption and bribery)\nThe applicant company shall also take steps to ensure human rights are respected in its supply chain.\nWhere an applicant has been found to breach this criterion in the past two years, there must be evidence\nof corrective action.\nDemonstration of Conformance\nDoC HS-2.5.1:  The manufacturer / applicant company shall provide evidence of its commitments to\nhuman rights including labour rights (e.g., policies, published reports containing disclosure in relation to\nhuman rights (e.g., sustainability report) commitments to international initiatives, such as the UN Global\nCompact); and\nDoC HS-2.5.2: The manufacturer/applicant shall provide a map of at least one tier of its supply chain; and\nDoC HS-2.5.3: Evidence of implementation of a Supplier ‘Code of Conduct’; Code of conduct to include\nHuman and Labour Rights, Health and Safety of workers; and\nDoC HS-2.5.4:  Evidence of assessment of suppliers in relation to human rights and recommendations for\nimprovements in their supply chain; and\nDoC HS-2.5.5: Evidence of ISO20400 implementation; or\n• Evidence of valid SA8000® Standard, or other equivalent certification; or\n• Evidence of being a signatory to the UN Global Compact; or\n• SEDEX membership; or\n• GRI 400 Report (Global Report Initiative); and\nIf any of DoC HS-2.5.5: cannot be provided, manufacturer/ applicant shall provide:\nDoC HS-2.5.6: Evidence of commitment to achieve SA 8000 certification within one year; or\nDoC HS-2.5.7: Evidence of becoming a signatory to the UN Global Compact within six months;\nand\nDoC HS-2.5.8: Evidence of corrective action, if applicable.\nGECA acknowledges that this is an emerging area of compliance and conformance. Therefore, alternative\ncertifications, standards, ethical membership organisations or compliance reporting may be recognised as\ndemonstration of conformance where an exception is granted by the GECA Board.",
+    "extra": {
+      "summary": "The manufacturer must respect internationally recognised human rights and labour rights and demonstrate this through policies, supply‑chain mapping, codes of conduct, assessments and relevant certifications or commitments.",
+      "topic": "social",
+      "requirement_type": "must_have",
+      "limits": [
+        {
+          "item": "SA 8000 certification commitment timeframe",
+          "comparator": "<=",
+          "value": "one year",
+          "unit": "year",
+          "value_number": 1.0
+        },
+        {
+          "item": "UN Global Compact signatory timeframe",
+          "comparator": "<=",
+          "value": "six months",
+          "unit": "months",
+          "value_number": 6.0
+        },
+        {
+          "item": "breach assessment period",
+          "comparator": "<=",
+          "value": "two years",
+          "unit": "years",
+          "value_number": 2.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "certificate",
+        "documentation",
+        "supplier_declaration",
+        "signed_declaration"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-1.1",
+    "source_doc": "FFFM-A",
+    "code": "EV-1.1",
+    "section": "GENERAL ENVIRONMENTAL LEGISLATION",
+    "page": 35,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The producer of the product and applicant company shall as per law comply with relevant environmental legislation and government orders at the Local, State, and Commonwealth levels (if these have been issued). Where a producer is from an overseas jurisdiction, it is that jurisdiction’s environmental regulations that apply. Where the producer has been found guilty of a breach of any environmental legislation or permit(s) within the last two years, there must be evidence of corrective action.",
+    "evidence": [
+      {
+        "id": "EV-1.1.1",
+        "text": "Signed declaration from an Executive Officer of the organisation stating compliance with applicable environmental legislation and government orders;"
+      },
+      {
+        "id": "EV-1.1.2",
+        "text": "Signed declaration disclosing any breaches of environmental legislation or permits and the date of the breach. Applicant shall:"
+      },
+      {
+        "id": "EV-1.1.3",
+        "text": "Provide a Legal Register listing applicable environmental legislation (including applicable Regulations under that legislation) in, or as an attachment to the above two declarations (DoC EV-1.1.2: and DoC EV-1.1.3:). The Legal Register shall: ▪ For each applicable Act and Regulation listed, state whether the manufacturer and applicant company comply; or have a certified ISO 14001, Eco-Management and Audit Scheme (EMAS) or equivalent environmental management system in place; and; ▪ List relevant permits granted by the EPA or an equivalent national, state or local body."
+      },
+      {
+        "id": "EV-1.1.4",
+        "text": "Evidence of corrective action following identification of a breach of environmental legislation, if applicable."
+      }
+    ],
+    "doc_notes": [
+      "Note: In this criterion, 'Regulation' means an entire regulatory instrument (for example, the",
+      "Environmentally Hazardous Chemicals Regulation 2008) and not the individual sections, provisions or",
+      "clauses of a regulatory instrument."
+    ],
+    "original_text": "Criterion EV-1.1.1: The producer of the product and applicant company shall as per law comply with\nrelevant environmental legislation and government orders at the Local, State, and Commonwealth levels\n(if these have been issued). Where a producer is from an overseas jurisdiction, it is that jurisdiction’s\nenvironmental regulations that apply. Where the producer has been found guilty of a breach of any\nenvironmental legislation or permit(s) within the last two years, there must be evidence of corrective\naction.\nDemonstration of Conformance\nDoC EV-1.1.1: Signed declaration from an Executive Officer of the organisation stating compliance with\napplicable environmental legislation and government orders;\nDoC EV-1.1.2: Signed declaration disclosing any breaches of environmental legislation or permits and the\ndate of the breach. Applicant shall:\nDoC EV-1.1.3: Provide a Legal Register listing applicable environmental legislation (including applicable\nRegulations under that legislation) in, or as an attachment to the above two declarations (DoC EV-1.1.2:\nand DoC EV-1.1.3:). The Legal Register shall:\n▪ For each applicable Act and Regulation listed, state whether the manufacturer and applicant\ncompany comply; or have a certified ISO 14001, Eco-Management and Audit Scheme (EMAS) or\nequivalent environmental management system in place; and;\n▪ List relevant permits granted by the EPA or an equivalent national, state or local body.\nDoC EV-1.1.4: Evidence of corrective action following identification of a breach of environmental\nlegislation, if applicable.\nNote: In this criterion, 'Regulation' means an entire regulatory instrument (for example, the\nEnvironmentally Hazardous Chemicals Regulation 2008) and not the individual sections, provisions or\nclauses of a regulatory instrument.",
+    "extra": {
+      "summary": "The producer and applicant must comply with all applicable environmental legislation and government orders, and provide evidence of compliance and corrective action if any breach occurred within the last two years.",
+      "topic": "general",
+      "requirement_type": "other",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "signed_declaration",
+        "documentation"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-3.1.1",
+    "source_doc": "FFFM-A",
+    "code": "EV-3.1.1",
+    "section": "TIMBER AND OTHER NATURAL MATERIALS",
+    "page": 36,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "Fibre including plantation wood fibre, cellulose fibre, return fibre (i.e., post-consumer and pre-consumer fibre), cotton fibre, crop residue or other waste fibre, shall be sourced from any combination of FSC or PEFC certified fibre. Fibre sources that are not certified under a recognised certification scheme as being sustainably managed may be used but shall not originate from the following controversial sources: CONTROVERSIAL SOURCES a. Illegal harvesting Illegally harvested wood and natural materials are harvested, traded or transported in a way that is in breach of applicable national regulations. Such regulations can, for example, address CITES species, money laundering, corruption and bribery, and other relevant national regulations. b. Genetically modified organisms Wood and natural materials from genetically modified organisms have been induced by various means to include genetic structural changes (for a definition of genetically modified, please refer to the European Union Directive 2001/18/EC, on the deliberate release of genetically modified organisms in the environment. Traditional breeding programs do not constitute genetic modification. c. Recently established plantations impacting primary ecosystems The plantation or agricultural land use must have been established prior to 2000 and not have impacted primary ecosystems at the time of establishment. Establishment includes the logging or destruction of primary forest followed by the establishment of the plantation. d. Uncertified high Conservation Value Communities High Conservation Value Communities are those that possess one or more of the following attributes: ▪ Communities containing globally, regionally or nationally significant concentrations of biodiversity value (e.g., endemism, endangered species, refugia); and/or large landscape-level communities, contained within, or containing the management unit, where viable populations of most if not all naturally occurring species exist in natural patterns of distribution and abundance. ▪ Communities that are in [constitute] or contain rare, threatened or endangered ecosystems. ▪ Communities fundamental to meeting basic needs of locally indigenous human populations (e.g., subsistence, health) and/or critical to these people’s traditional cultural identity (areas of cultural, ecological, economic or religious significance identified in cooperation with such local communities). For materials sourced from within Australia, please refer to the following: The EPBC Act List of Threatened Fauna at http://www.environment.gov.au/cgi-bin/sprat/public/publicthreatenedlist.pl?wanted=fauna The EPBC Act List of Threatened Flora at: http://www.environment.gov.au/cgi-bin/sprat/public/publicthreatenedlist.pl?wanted=flora The EPBC Act List of Threatened Ecological Communities: http://www.environment.gov.au/cgi-bin/sprat/public/publiclookupcommunities.pl The Australian Heritage Database (for listings of areas of cultural significance) at: http://www.environment.gov.au/cgi-bin/ahdb/search.pl For materials sourced from outside Australia, please refer to credible lists detailing threatened species, threatened communities and areas of cultural significance in the respective countries e.g. IUCN Red List of Threatened Species. Note: Fabrics and leather are addressed in Criterion EV-3.1.3.",
+    "evidence": [
+      {
+        "id": "EV-3.1.1.1",
+        "text": "Design specification or schedule for materials and components used to make the product; and"
+      },
+      {
+        "id": "EV-3.1.1.2",
+        "text": "Chain of Custody evidence for timber and natural materials including receipts showing the origin of materials. Evidence must include Latin names and English common names, geographic origin and the supplier. GECA or its approved assessor/s may demand further documentation if deemed necessary; and"
+      },
+      {
+        "id": "EV-3.1.1.3",
+        "text": "Total amount of certified wood and/or certified wood fibre used in the applicant furniture annually; and"
+      },
+      {
+        "id": "EV-3.1.1.4",
+        "text": "Copy of certificate(s) signed by the certification authority; and"
+      },
+      {
+        "id": "EV-3.1.1.5",
+        "text": "Signed declaration and short description of the system used to ensure the wood or natural fibre is sourced from traceable sources on an ongoing basis."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-3.1.1: Fibre including plantation wood fibre, cellulose fibre, return fibre (i.e., post-consumer\nand pre-consumer fibre), cotton fibre, crop residue or other waste fibre, shall be sourced from any\ncombination of FSC or PEFC certified fibre. Fibre sources that are not certified under a recognised\ncertification scheme as being sustainably managed may be used but shall not originate from the following\ncontroversial sources:\nCONTROVERSIAL SOURCES\na.\nIllegal harvesting\nIllegally harvested wood and natural materials are harvested, traded or transported in a way that is in\nbreach of applicable national regulations. Such regulations can, for example, address CITES species, money\nlaundering, corruption and bribery, and other relevant national regulations.\nb.\nGenetically modified organisms\nWood and natural materials from genetically modified organisms have been induced by various means to\ninclude genetic structural changes (for a definition of genetically modified, please refer to the European\nUnion Directive 2001/18/EC, on the deliberate release of genetically modified organisms in the\nenvironment.\nTraditional breeding programs do not constitute genetic modification.\nc.\nRecently established plantations impacting primary ecosystems\nThe plantation or agricultural land use must have been established prior to 2000 and not have impacted\nprimary ecosystems at the time of establishment. Establishment includes the logging or destruction of\nprimary forest followed by the establishment of the plantation.\nd.\nUncertified high Conservation Value Communities\nHigh Conservation Value Communities are those that possess one or more of the following attributes:\n▪ Communities containing globally, regionally or nationally significant concentrations of biodiversity\nvalue (e.g., endemism, endangered species, refugia); and/or large landscape-level communities,\ncontained within, or containing the management unit, where viable populations of most if not all\nnaturally occurring species exist in natural patterns of distribution and abundance.\n▪ Communities that are in [constitute] or contain rare, threatened or endangered ecosystems.\n▪ Communities fundamental to meeting basic needs of locally indigenous human populations (e.g.,\nsubsistence, health) and/or critical to these people’s traditional cultural identity (areas of cultural,\necological, economic or religious significance identified in cooperation with such local communities).\nFor materials sourced from within Australia, please refer to the following:\nThe EPBC Act List of Threatened Fauna at\nhttp://www.environment.gov.au/cgi-bin/sprat/public/publicthreatenedlist.pl?wanted=fauna\nThe EPBC Act List of Threatened Flora at:\nhttp://www.environment.gov.au/cgi-bin/sprat/public/publicthreatenedlist.pl?wanted=flora\nThe EPBC Act List of Threatened Ecological Communities:\nhttp://www.environment.gov.au/cgi-bin/sprat/public/publiclookupcommunities.pl\nThe Australian Heritage Database (for listings of areas of cultural significance) at:\nhttp://www.environment.gov.au/cgi-bin/ahdb/search.pl\nFor materials sourced from outside Australia, please refer to credible lists detailing threatened species,\nthreatened communities and areas of cultural significance in the respective countries e.g. IUCN Red List\nof Threatened Species.\nNote: Fabrics and leather are addressed in Criterion EV-3.1.3.\nDemonstration of Conformance\nDoC EV-3.1.1.1: Design specification or schedule for materials and components used to make the product;\nand\nDoC EV-3.1.1.2: Chain of Custody evidence for timber and natural materials including receipts showing\nthe origin of materials. Evidence must include Latin names and English common names, geographic origin\nand the supplier. GECA or its approved assessor/s may demand further documentation if deemed\nnecessary; and\nDoC EV-3.1.1.3: Total amount of certified wood and/or certified wood fibre used in the applicant furniture\nannually; and\nDoC EV-3.1.1.4: Copy of certificate(s) signed by the certification authority; and\nDoC EV-3.1.1.5: Signed declaration and short description of the system used to ensure the wood or\nnatural fibre is sourced from traceable sources on an ongoing basis.",
+    "extra": {
+      "summary": "Fibre must be sourced from FSC or PEFC certified sources, and any non‑certified fibre may not come from illegal harvesting, genetically modified organisms, plantations established after 2000 that impact primary ecosystems, or uncertified high Conservation Value Communities.",
+      "topic": "materials",
+      "requirement_type": "must_have",
+      "limits": [],
+      "banned_items": [
+        "Illegal harvesting",
+        "Genetically modified organisms",
+        "Recently established plantations impacting primary ecosystems",
+        "Uncertified high Conservation Value Communities"
+      ],
+      "applies_to": [
+        "furniture"
+      ],
+      "evidence_types": [
+        "documentation",
+        "certificate",
+        "signed_declaration"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-3.1.2",
+    "source_doc": "FFFM-A",
+    "code": "EV-3.1.2",
+    "section": "WOOD TREATMENT",
+    "page": 37,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "Wood, including engineered wood products and natural materials used in furniture products shall not be treated or impregnated with fungicides and insecticides that are listed as IARC 2B. Refer to: https://monographs.iarc.who.int/ . Note: IARC 1 and IARC 2A substances are addressed under the Materials and Substances Safety section of this standard.",
+    "evidence": [
+      {
+        "id": "EV-3.1.2.1",
+        "text": "Signed documentation from the applicant stating that any pesticides used are not classified by the IARC as Group 1, 2A, or 2B. The documentation must show the type of wood, origin, certification if applicable and supplier, and include a schedule of all agents used (including CAS numbers and names) to treat wood and other natural materials. If the applicant does not perform the treatment as part of the manufacturing process, this statement should come from the supplier of the pre-treated timber."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-3.1.2: Wood, including engineered wood products and natural materials used in furniture\nproducts shall not be treated or impregnated with fungicides and insecticides that are listed as IARC 2B.\nRefer to: https://monographs.iarc.who.int/ . Note: IARC 1 and IARC 2A substances are addressed under\nthe Materials and Substances Safety section of this standard.\nDemonstration of Conformance\nDoC EV-3.1.2.1: Signed documentation from the applicant stating that any pesticides used are not\nclassified by the IARC as Group 1, 2A, or 2B. The documentation must show the type of wood, origin,\ncertification if applicable and supplier, and include a schedule of all agents used (including CAS numbers\nand names) to treat wood and other natural materials. If the applicant does not perform the treatment\nas part of the manufacturing process, this statement should come from the supplier of the pre-treated\ntimber.",
+    "extra": {
+      "summary": "Wood used in furniture must not be treated or impregnated with fungicides and insecticides that are classified as IARC Group 2B.",
+      "topic": "chemicals",
+      "requirement_type": "other",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [
+        "furniture"
+      ],
+      "evidence_types": [
+        "signed_declaration",
+        "documentation"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-3.1.3",
+    "source_doc": "FFFM-A",
+    "code": "EV-3.1.3",
+    "section": "FABRICS",
+    "page": 38,
+    "not_applicable": false,
+    "intro": "This requirement is included to recognise the environmental impacts involved in textile manufacture and reward textile manufacturers that have already taken positive steps towards reducing their environmental loads.",
+    "requirement_text": "Fabric shall: a) Be certified by the GECA ecolabel, the Environmental Choice New Zealand ecolabel, EU Flower ecolabel or the Nordic Swan ecolabel (or an 'alternative and equivalent' label to these nominated labels); or b) Satisfy the requirements of the Excluded materials and substances section of this standard.",
+    "evidence": [
+      {
+        "id": "EV-3.1.3.1",
+        "text": "Visual inspection of the product to confirm no fabrics are used or clear inclusion of this in relevant documents such as bill of materials or technical specifications; or"
+      },
+      {
+        "id": "EV-3.1.3.2",
+        "text": "A copy of the Ecolabel licence from the supplier for each fabric product used (note: where an 'alternative and equivalent' ecolabel is nominated, the licence will be accepted if deemed equivalent based on the criteria of the standard and the procedures of the standards setting body and at the assessor’s discretion); or"
+      },
+      {
+        "id": "EV-3.1.3.3",
+        "text": "Where fabrics are not certified by an ecolabel, the applicant can demonstrate that the fabric satisfies the requirements of the current GECA Textiles standard or the Hazardous Materials section of this standard, by providing a report completed by a GECA approved assessor that demonstrates conformance against the standard; or"
+      },
+      {
+        "id": "EV-3.1.3.4",
+        "text": "A schedule of all materials and substances used and where applicable the SDS, chemical names or CAS numbers and/or signed declaration of non-use to establish compliance with the Hazardous Materials section of this standard."
+      },
+      {
+        "id": "EV-3.1.3.5",
+        "text": "The applicant/manufacturer also needs to have processes in place to ensure on-going compliance with this criterion (see Evidence of conformance section for details)."
+      }
+    ],
+    "doc_notes": [
+      "(Only one of the following DoCs is required)"
+    ],
+    "original_text": "This requirement is included to recognise the environmental impacts involved in textile manufacture and\nreward textile manufacturers that have already taken positive steps towards reducing their environmental\nloads.\nCriterion EV-3.1.3: Fabric shall:\na) Be certified by the GECA ecolabel, the Environmental Choice New Zealand ecolabel, EU Flower\necolabel or the Nordic Swan ecolabel (or an 'alternative and equivalent' label to these\nnominated labels); or\nb) Satisfy the requirements of the Excluded materials and substances section of this standard.\nDemonstration of Conformance (Only one of the following DoCs is required)\nDoC EV-3.1.3.1: Visual inspection of the product to confirm no fabrics are used or clear inclusion of this in\nrelevant documents such as bill of materials or technical specifications; or\nDoC EV-3.1.3.2: A copy of the Ecolabel licence from the supplier for each fabric product used (note: where\nan 'alternative and equivalent' ecolabel is nominated, the licence will be accepted if deemed equivalent\nbased on the criteria of the standard and the procedures of the standards setting body and at the\nassessor’s discretion); or\nDoC EV-3.1.3.3: Where fabrics are not certified by an ecolabel, the applicant can demonstrate that the\nfabric satisfies the requirements of the current GECA Textiles standard or the Hazardous Materials section\nof this standard, by providing a report completed by a GECA approved assessor that demonstrates\nconformance against the standard; or\nDoC EV-3.1.3.4: A schedule of all materials and substances used and where applicable the SDS, chemical\nnames or CAS numbers and/or signed declaration of non-use to establish compliance with the Hazardous\nMaterials section of this standard.\nDoC EV-3.1.3.5: The applicant/manufacturer also needs to have processes in place to ensure on-going\ncompliance with this criterion (see Evidence of conformance section for details).",
+    "extra": {
+      "summary": "Fabrics must be certified by a recognised ecolabel or meet the excluded materials and substances requirements of the standard",
+      "topic": "materials",
+      "requirement_type": "other",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "site_visit",
+        "certificate",
+        "documentation",
+        "signed_declaration"
+      ],
+      "confidence": 0.97
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-3.1.4",
+    "source_doc": "FFFM-A",
+    "code": "EV-3.1.4",
+    "section": "SPRINGS AND WIRES (IN MATRESSES)",
+    "page": 38,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The following criterion applies if wire and springs contribute to more than 5% of the total weight of the mattress. If degreasing and/or cleaning of wire and/or springs is carried out with organic solvents, use shall be made of a closed cleaning/degreasing system.",
+    "evidence": [
+      {
+        "id": "EV-3.1.4.1",
+        "text": "Declaration from the manufacturer of wire and/or springs."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-3.1.4: The following criterion applies if wire and springs contribute to more than 5% of the\ntotal weight of the mattress. If degreasing and/or cleaning of wire and/or springs is carried out with organic\nsolvents, use shall be made of a closed cleaning/degreasing system.\nDemonstration of Conformance\nDoC EV-3.1.4.1: Declaration from the manufacturer of wire and/or springs.",
+    "extra": {
+      "summary": "If wire and springs make up more than 5% of the mattress weight and are cleaned with organic solvents, a closed cleaning/degreasing system must be used.",
+      "topic": "other",
+      "requirement_type": "process",
+      "limits": [
+        {
+          "item": "wire and springs contribution",
+          "comparator": ">",
+          "value": "5%",
+          "unit": "%",
+          "value_number": 5.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [
+        "mattress"
+      ],
+      "evidence_types": [
+        "supplier_declaration"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-3.4",
+    "source_doc": "FFFM-A",
+    "code": "EV-3.4",
+    "section": "MATERIAL EFFICIENCY",
+    "page": 39,
+    "not_applicable": false,
+    "intro": "Overconsumption of resources and generation of waste can have a significant impact on the environment. Reducing resource use and reuse and recycling of resources and waste materials promotes resource conservation and addresses the negative impacts of materials extraction and sourcing. There are opportunities to employ these strategies throughout a product's lifecycle - during design, manufacture, use and end of life stages. Examples of some measures include: ▪ Dematerialisation. ▪ Using rapidly renewable resources. ▪ Using materials/components with recycled content. ▪ Minimising practices that degrade or destroy natural habitats. ▪ Reducing waste generated during the manufacturing process and putting waste materials back into the manufacturing process.",
+    "requirement_text": "The product (excluding coatings, upholstering textiles, and adhesives used for product assembly) shall meet the requirements of at least one of the following material efficiency measures: a) At least 80% of the product or component by volume comprises rapidly renewable materials (i.e., natural materials for which mature harvest can occur on a 10-year cycle or lesser (e.g., bamboo, cork, natural rubber, wool and strawboard). b) At least 50% of the product by weight comprises recycled material content (in one or more materials/components). c) 100% of any petrochemical-derived materials (e.g., acrylic fibre, synthetic foam, synthetic rubber, plastics, polystyrene, polypropylene) must be manufactured under an EMS. d) 100% of the product is made with non-petrochemical materials (e.g., metal, glass, timber and natural fibres). e) 90% of the product by weight is comprised of non-petrochemical origin materials sourced under a reputable certified scheme such as fibre sourced from plantation wood fibre with chain of custody evidence or FSC or PEFC certified forest (i.e., applies to any forest-based products covered by FSC or PEFC, e.g., timber, rubber and cork). Manufacturers must also collect data on material in a format that facilitates optimisation of production processes as follows: a) Material flows including material input/yield ratios for each key manufacturing process per operating hour; b) Material wastage and pre-consumer reuse rates; c) Percentage post-consumer and pre-consumer recycled content in raw material by material type; and d) Percentage of the end product that is recyclable.",
+    "evidence": [
+      {
+        "id": "EV-3.4.1",
+        "text": "Product specification details (i.e., materials covered in the material efficiency measures mentioned above in the criterion); and"
+      },
+      {
+        "id": "EV-3.4.2",
+        "text": "For products claiming recycled material content, chain of custody evidence and contractor receipts showing volumes purchased; and"
+      },
+      {
+        "id": "EV-3.4.3",
+        "text": "For petrochemicals, a copy of documentation regarding the EMS or an ISO 14001 certificate; and"
+      },
+      {
+        "id": "EV-3.4.4",
+        "text": "A copy of data collected for the optimisation of production processes. This may be included in the engineer’s report."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Overconsumption of resources and generation of waste can have a significant impact on the environment.\nReducing resource use and reuse and recycling of resources and waste materials promotes resource\nconservation and addresses the negative impacts of materials extraction and sourcing. There are\nopportunities to employ these strategies throughout a product's lifecycle - during design, manufacture,\nuse and end of life stages. Examples of some measures include:\n▪ Dematerialisation.\n▪ Using rapidly renewable resources.\n▪ Using materials/components with recycled content.\n▪ Minimising practices that degrade or destroy natural habitats.\n▪ Reducing waste generated during the manufacturing process and putting waste materials back into\nthe manufacturing process.\nCriterion EV-3.4: The product (excluding coatings, upholstering textiles, and adhesives used for product\nassembly) shall meet the requirements of at least one of the following material efficiency measures:\na) At least 80% of the product or component by volume comprises rapidly renewable materials (i.e.,\nnatural materials for which mature harvest can occur on a 10-year cycle or lesser (e.g., bamboo, cork,\nnatural rubber, wool and strawboard).\nb) At least 50% of the product by weight comprises recycled material content (in one or more\nmaterials/components).\nc) 100% of any petrochemical-derived materials (e.g., acrylic fibre, synthetic foam, synthetic rubber,\nplastics, polystyrene, polypropylene) must be manufactured under an EMS.\nd) 100% of the product is made with non-petrochemical materials (e.g., metal, glass, timber and natural\nfibres).\ne) 90% of the product by weight is comprised of non-petrochemical origin materials sourced under a\nreputable certified scheme such as fibre sourced from plantation wood fibre with chain of custody\nevidence or FSC or PEFC certified forest (i.e., applies to any forest-based products covered by FSC or\nPEFC, e.g., timber, rubber and cork).\nManufacturers must also collect data on material in a format that facilitates optimisation of production\nprocesses as follows:\na) Material flows including material input/yield ratios for each key manufacturing process per operating\nhour;\nb) Material wastage and pre-consumer reuse rates;\nc) Percentage post-consumer and pre-consumer recycled content in raw material by material type; and\nd) Percentage of the end product that is recyclable.\nDemonstration of Conformance:\nDoC EV-3.4.1: Product specification details (i.e., materials covered in the material efficiency measures\nmentioned above in the criterion); and\nDoC EV-3.4.2: For products claiming recycled material content, chain of custody evidence and contractor\nreceipts showing volumes purchased; and\nDoC EV-3.4.3: For petrochemicals, a copy of documentation regarding the EMS or an ISO 14001 certificate;\nand\nDoC EV-3.4.4: A copy of data collected for the optimisation of production processes. This may be included\nin the engineer’s report.",
+    "extra": {
+      "summary": "The product (excluding coatings, upholstering textiles, and adhesives) must satisfy at least one material efficiency measure such as a minimum percentage of rapidly renewable, recycled, non‑petrochemical, or certified materials, or 100% petrochemical under an EMS, and provide data on material flows.",
+      "topic": "materials",
+      "requirement_type": "must_have",
+      "limits": [
+        {
+          "item": "rapidly renewable materials by volume",
+          "comparator": ">=",
+          "value": "80%",
+          "unit": "%",
+          "value_number": 80.0
+        },
+        {
+          "item": "recycled material content by weight",
+          "comparator": ">=",
+          "value": "50%",
+          "unit": "%",
+          "value_number": 50.0
+        },
+        {
+          "item": "petrochemical-derived materials under EMS",
+          "comparator": "=",
+          "value": "100%",
+          "unit": "%",
+          "value_number": 100.0
+        },
+        {
+          "item": "non-petrochemical materials",
+          "comparator": "=",
+          "value": "100%",
+          "unit": "%",
+          "value_number": 100.0
+        },
+        {
+          "item": "non-petrochemical origin materials from certified scheme by weight",
+          "comparator": ">=",
+          "value": "90%",
+          "unit": "%",
+          "value_number": 90.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation",
+        "certificate",
+        "supplier_declaration"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-4.1",
+    "source_doc": "FFFM-A",
+    "code": "EV-4.1",
+    "section": "PRODUCT INFORMATION",
+    "page": 40,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The manufacturer shall provide written information to the consumer, clearly stating: ▪ The intended use of the product; ▪ Instructions for correct use and storage to maximise the product lifetime; ▪ Maintenance instructions, including cleaning instructions, if required. Maintenance instructions shall not specify the use of any chemical or coating limited by any part of this standard; and ▪ Recycling instructions for the product end-of-life.",
+    "evidence": [
+      {
+        "id": "EV-4.1.1",
+        "text": "Copy of documentation to be supplied with the product clearly stating the required information."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-4.1: The manufacturer shall provide written information to the consumer, clearly stating:\n▪ The intended use of the product;\n▪ Instructions for correct use and storage to maximise the product lifetime;\n▪ Maintenance instructions, including cleaning instructions, if required. Maintenance instructions shall\nnot specify the use of any chemical or coating limited by any part of this standard; and\n▪ Recycling instructions for the product end-of-life.\nDemonstration of Conformance\nDoC EV-4.1.1: Copy of documentation to be supplied with the product clearly stating the required\ninformation.",
+    "extra": {
+      "summary": "The manufacturer must provide written consumer information covering intended use, usage and storage instructions, maintenance (without specifying prohibited chemicals), and recycling instructions.",
+      "topic": "general",
+      "requirement_type": "documentation",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-4.2",
+    "source_doc": "FFFM-A",
+    "code": "EV-4.2",
+    "section": "SEPARABILITY",
+    "page": 40,
+    "not_applicable": false,
+    "intro": "Products that are difficult to separate into recyclable parts at end-of-product life are significantly more likely to contribute to landfill, even if the component materials are recyclable. Products designed to be separable into recyclable parts ensure that the end-user or disposer does not face unnecessary barriers to “doing the right thing” at the end of the product’s useful life, thus minimising the chances of some potentially significant environmental loads.",
+    "requirement_text": "The product shall be separable into recyclable or reusable units. Products shall be easily disassembled without the use of specialist tools. Component parts shall be easily identifiable for separation. At their discretion, assessor/s may require that instructions for the disassembly method are provided with the furniture at the point of sale where the method for disassembly is not immediately evident; and The product shall not contain inseparable bonds between material types that cannot be processed together in the same recycling stream.",
+    "evidence": [
+      {
+        "id": "EV-4.2.1",
+        "text": "Where the product is comprised of more than two material types, instructions showing how disassembly can be achieved with commonly available tools; or"
+      },
+      {
+        "id": "EV-4.2.2",
+        "text": "Engineer's report or disassembly demonstration. A demonstration may be performed as part of the site- visit or provided on a DVD with an application."
+      },
+      {
+        "id": "EV-4.2.3",
+        "text": "Mandatory: Details of materials used in the product. This will be established in DoC MS- 2.6.1."
+      }
+    ],
+    "doc_notes": [
+      "(Only two of the following DoCs are required)"
+    ],
+    "original_text": "Products that are difficult to separate into recyclable parts at end-of-product life are significantly more\nlikely to contribute to landfill, even if the component materials are recyclable. Products designed to be\nseparable into recyclable parts ensure that the end-user or disposer does not face unnecessary barriers to\n“doing the right thing” at the end of the product’s useful life, thus minimising the chances of some\npotentially significant environmental loads.\nCriterion EV-4.2: The product shall be separable into recyclable or reusable units. Products shall be easily\ndisassembled without the use of specialist tools. Component parts shall be easily identifiable for\nseparation. At their discretion, assessor/s may require that instructions for the disassembly method are\nprovided with the furniture at the point of sale where the method for disassembly is not immediately\nevident; and\nThe product shall not contain inseparable bonds between material types that cannot be processed\ntogether in the same recycling stream.\nDemonstration of Conformance (Only two of the following DoCs are required)\nDoC EV-4.2.1: Where the product is comprised of more than two material types, instructions showing how\ndisassembly can be achieved with commonly available tools; or\nDoC EV-4.2.2: Engineer's report or disassembly demonstration. A demonstration may be performed as\npart of the site- visit or provided on a DVD with an application.\nDoC EV-4.2.3: Mandatory: Details of materials used in the product. This will be established in DoC MS-\n2.6.1.",
+    "extra": {
+      "summary": "The product must be easily disassembled into recyclable or reusable units without specialist tools, with identifiable components and no inseparable bonds between material types.",
+      "topic": "performance",
+      "requirement_type": "must_have",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [
+        "furniture"
+      ],
+      "evidence_types": [
+        "documentation",
+        "site_visit",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-4.3",
+    "source_doc": "FFFM-A",
+    "code": "EV-4.3",
+    "section": "REPLACEMENT PARTS",
+    "page": 41,
+    "not_applicable": false,
+    "intro": "Ensuring the availability of replacement parts is a simple way of allowing end-users to extend the useful life of an existing product, thus reducing the need for early replacement and minimising the associated environmental impacts of disposal and new production.",
+    "requirement_text": "For those parts of a product that are subject to wear (e.g., hinges, locks, table leaves), functionally compatible replacements shall be guaranteed for a period of at least seven years. The manufacturer shall make individual replacement parts available to end-users.",
+    "evidence": [
+      {
+        "id": "EV-4.3.1",
+        "text": "Evidence that the end-user is made aware of the availability of replacement parts. This may be part of the care instructions, user manual, or other information physically provided with the product, and/or is made available on the company website; and"
+      },
+      {
+        "id": "EV-4.3.2",
+        "text": "Signed declaration by an Executive Officer of the producer confirming a commitment to the provision of replacement parts."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Ensuring the availability of replacement parts is a simple way of allowing end-users to extend the useful\nlife of an existing product, thus reducing the need for early replacement and minimising the associated\nenvironmental impacts of disposal and new production.\nCriterion EV-4.3: For those parts of a product that are subject to wear (e.g., hinges, locks, table leaves),\nfunctionally compatible replacements shall be guaranteed for a period of at least seven years. The\nmanufacturer shall make individual replacement parts available to end-users.\nDemonstration of Conformance\nDoC EV-4.3.1: Evidence that the end-user is made aware of the availability of replacement parts. This may\nbe part of the care instructions, user manual, or other information physically provided with the product,\nand/or is made available on the company website; and\nDoC EV-4.3.2: Signed declaration by an Executive Officer of the producer confirming a commitment to the\nprovision of replacement parts.",
+    "extra": {
+      "summary": "Replacement parts for wear components must be functionally compatible and guaranteed for at least seven years, with availability to end‑users.",
+      "topic": "performance",
+      "requirement_type": "must_have",
+      "limits": [
+        {
+          "item": "replacement parts guarantee period",
+          "comparator": ">=",
+          "value": "seven years",
+          "unit": "years",
+          "value_number": 7.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation",
+        "signed_declaration"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-4.4",
+    "source_doc": "FFFM-A",
+    "code": "EV-4.4",
+    "section": "PRODUCT STEWARDSHIP",
+    "page": 41,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The applicant shall: ▪ accept their product without additional cost (excluding transportation costs) for further recycling in a specialist recycling facility; or ▪ have arrangements with a recycler to accept the product. A local recycler is preferable where possible; or ▪ have an established product stewardship program. Products collected under the scheme shall not be disposed of in landfill or by incineration; or ▪ have contractual arrangements with a third party who can recycle or refurbish the item. Contractual arrangements with the third party should nominate the estimated volume of product to be processed annually. Note: For mattress recycling, there are several mattress recycling enterprises available, see Home - Business Recycling. Overall, the applicant shall demonstrate that the necessary arrangements are in place to deliver on the product stewardship program's claims. Details relating to the above product stewardship program requirements and contact details for the programme operator(s) shall also be made publicly available from the official company website and/or in product information supplied at the point of sale.",
+    "evidence": [
+      {
+        "id": "EV-4.4.1",
+        "text": "Copy of instructions outlining the take-back service including the costs, contact details of the take-back service, relevant website documentation; and"
+      },
+      {
+        "id": "EV-4.4.2",
+        "text": "Copy of contractual agreements existing between the applicant(s) with either of the following: third party suppliers, transport companies, charities, second-hand retailers or refurbishment companies."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-4.4: The applicant shall:\n▪ accept their product without additional cost (excluding transportation costs) for further recycling in\na specialist recycling facility; or\n▪ have arrangements with a recycler to accept the product. A local recycler is preferable where\npossible; or\n▪ have an established product stewardship program. Products collected under the scheme shall not\nbe disposed of in landfill or by incineration; or\n▪ have contractual arrangements with a third party who can recycle or refurbish the item. Contractual\narrangements with the third party should nominate the estimated volume of product to be\nprocessed annually.\nNote: For mattress recycling, there are several mattress recycling enterprises available, see Home -\nBusiness Recycling.\nOverall, the applicant shall demonstrate that the necessary arrangements are in place to deliver on the\nproduct stewardship program's claims. Details relating to the above product stewardship program\nrequirements and contact details for the programme operator(s) shall also be made publicly available from\nthe official company website and/or in product information supplied at the point of sale.\nDemonstration of Conformance\nDoC EV-4.4.1: Copy of instructions outlining the take-back service including the costs, contact details of\nthe take-back service, relevant website documentation; and\nDoC EV-4.4.2: Copy of contractual agreements existing between the applicant(s) with either of the\nfollowing: third party suppliers, transport companies, charities, second-hand retailers or refurbishment\ncompanies.",
+    "extra": {
+      "summary": "The applicant must provide a cost‑free take‑back or recycling arrangement (or stewardship program) ensuring products are collected and recycled or refurbished, not disposed of in landfill or incinerated, with public information and, if using a third‑party, an estimated annual processing volume.",
+      "topic": "end_of_life",
+      "requirement_type": "other",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation"
+      ],
+      "confidence": 0.97
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-4.5",
+    "source_doc": "FFFM-A",
+    "code": "EV-4.5",
+    "section": "RECYCLABILITY",
+    "page": 42,
+    "not_applicable": false,
+    "intro": "The criteria in this section are intended to ensure that the product(s) is designed with the post-consumer phase in mind. Together with the section for Separability/Design for Disassembly there is an increased chance that recycling will happen at the end of a product's useful life.",
+    "requirement_text": "Products and components shall not be impregnated, labelled, coated or otherwise treated in a manner which would prevent post-consumer recycling. In relation to the use of glass in a product, all glass must be recyclable in local council recycling systems or by a specialist recycling facility as nominated in the Product Stewardship criterion. If the glass cannot be recycled in local council recycling systems, the applicant must include notification to this effect in the product information to avoid contamination or glass that is recyclable in these systems.",
+    "evidence": [
+      {
+        "id": "EV-4.5.1",
+        "text": "A detailed description of each coating or treatment applied to the product or component, or declaration of non-use; and"
+      },
+      {
+        "id": "EV-4.5.2",
+        "text": "Explanation of how each coating affects the recyclability of the product or component; and"
+      },
+      {
+        "id": "EV-4.5.3",
+        "text": "A description of the end-of-life options for the coated or treated components (e.g., “this coated component may be recycled at <facility name>”) with written confirmation from a recycler able to accept the component."
+      },
+      {
+        "id": "EV-4.5.4",
+        "text": "If glass is used in the product, the applicant must provide a specification of the type of glass used and details of any tints, colourings or coatings; and"
+      },
+      {
+        "id": "EV-4.5.5",
+        "text": "A copy of receipts or arrangements for the recycling of glass in either a local council facility or specialist facility; and"
+      },
+      {
+        "id": "EV-4.5.6",
+        "text": "A copy of the information provided with the product."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "The criteria in this section are intended to ensure that the product(s) is designed with the post-consumer\nphase in mind. Together with the section for Separability/Design for Disassembly there is an increased\nchance that recycling will happen at the end of a product's useful life.\nCriterion EV-4.5: Products and components shall not be impregnated, labelled, coated or otherwise\ntreated in a manner which would prevent post-consumer recycling.\nIn relation to the use of glass in a product, all glass must be recyclable in local council recycling systems or\nby a specialist recycling facility as nominated in the Product Stewardship criterion. If the glass cannot be\nrecycled in local council recycling systems, the applicant must include notification to this effect in the\nproduct information to avoid contamination or glass that is recyclable in these systems.\nDemonstration of Conformance\nDoC EV-4.5.1: A detailed description of each coating or treatment applied to the product or component,\nor declaration of non-use; and\nDoC EV-4.5.2: Explanation of how each coating affects the recyclability of the product or component; and\nDoC EV-4.5.3: A description of the end-of-life options for the coated or treated components (e.g., “this\ncoated component may be recycled at <facility name>”) with written confirmation from a recycler able to\naccept the component.\nDoC EV-4.5.4: If glass is used in the product, the applicant must provide a specification of the type of glass\nused and details of any tints, colourings or coatings; and\nDoC EV-4.5.5: A copy of receipts or arrangements for the recycling of glass in either a local council facility\nor specialist facility; and\nDoC EV-4.5.6: A copy of the information provided with the product.",
+    "extra": {
+      "summary": "Products and components must not be impregnated, labelled, coated or otherwise treated in a way that prevents post‑consumer recycling, and any glass used must be recyclable in local council or specialist facilities.",
+      "topic": "end_of_life",
+      "requirement_type": "must_have",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation"
+      ],
+      "confidence": 0.97
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-4.6",
+    "source_doc": "FFFM-A",
+    "code": "EV-4.6",
+    "section": "PLASTIC PARTS WEIGHING GREATER THAN 50 G",
+    "page": 42,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "All plastic parts weighing greater than 50 g shall be marked/ stamped/embossed with an appropriate resin identification code promulgated by the Plastics and Chemical Industry Association or in compliance with ISO 11469. An exception may be allowed for product(s) where the circumstances of the manufacturing process or the size and shape of the product restrict the use of the plastics resin identification code on the product. Excepted products need to be accompanied by appropriate information describing disposal methods for the product(s), including the relevant resin identification code. This must be provided at the time of sale of the product to encourage further recycling.",
+    "evidence": [
+      {
+        "id": "EV-4.6.1",
+        "text": "Visual assessment from a product sample or during a site visit; or"
+      },
+      {
+        "id": "EV-4.6.2",
+        "text": "Direct and clear inclusion of this requirement in DoC EV-4.5.2 in the engineer's report or demonstration."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-4.6: All plastic parts weighing greater than 50 g shall be marked/ stamped/embossed with an\nappropriate resin identification code promulgated by the Plastics and Chemical Industry Association or in\ncompliance with ISO 11469.\nAn exception may be allowed for product(s) where the circumstances of the manufacturing process or the\nsize and shape of the product restrict the use of the plastics resin identification code on the product.\nExcepted products need to be accompanied by appropriate information describing disposal methods for\nthe product(s), including the relevant resin identification code. This must be provided at the time of sale of\nthe product to encourage further recycling.\nDemonstration of Conformance\nDoC EV-4.6.1: Visual assessment from a product sample or during a site visit; or\nDoC EV-4.6.2: Direct and clear inclusion of this requirement in DoC EV-4.5.2 in the engineer's report or\ndemonstration.",
+    "extra": {
+      "summary": "All plastic parts weighing greater than 50 g must be marked, stamped, or embossed with an appropriate resin identification code.",
+      "topic": "materials",
+      "requirement_type": "must_have",
+      "limits": [
+        {
+          "item": "plastic parts weight",
+          "comparator": ">",
+          "value": "50 g",
+          "unit": "g",
+          "value_number": 50.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "site_visit",
+        "documentation"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-6.1",
+    "source_doc": "FFFM-A",
+    "code": "EV-6.1",
+    "section": "PACKAGING REQUIREMENTS",
+    "page": 44,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "All packaging shall either be comprised of 100% recycled material or be readily recyclable, compostable or contain no coatings, impregnated chemicals or otherwise that would prevent recycling or composting. Packaging shall comply with at least one of the following: a) Each material constituting >20% by weight of the total primary and secondary packaging used, shall contain at least 50% recycled content by weight; b) Each material constituting >20% by weight of the total primary and secondary packaging used, shall be derived from plant-based materials (e.g. bio-derived plastics); or c) Each separable item constituting >20% by weight of the total primary and secondary packaging, shall be recyclable in Australia. This may be demonstrated using the Australian Packaging Covenant’s Packaging Recyclability Evaluation Portal (PREP) d) Paper and cardboard packaging shall be either certified under a recognised forest certification scheme (e.g., FSC or PEFC) or contain at least 70% recycled content by weight. Materials used for the transport of products (tertiary packaging) and whose disposal is not the end consumer's responsibility may be excepted from the above requirements if they are re-used by the applicant or are recyclable in specialist recycling facilities.",
+    "evidence": [
+      {
+        "id": "EV-6.1.1",
+        "text": "Details of materials used as packaging, including information on the input of recycled and virgin materials reported by weight if applicable. The recycled content can be averaged over a 12-month period to find the amount or range of recycled content; and/or"
+      },
+      {
+        "id": "EV-6.1.2",
+        "text": "Evidence of recyclability or copy of PREP Assessment Report; and/or"
+      },
+      {
+        "id": "EV-6.1.3",
+        "text": "Evidence of certification under relevant forest certification scheme; and/or"
+      },
+      {
+        "id": "EV-6.1.4",
+        "text": "Details of re-use programs for transport materials within the applicant company."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-6.1: All packaging shall either be comprised of 100% recycled material or be readily\nrecyclable, compostable or contain no coatings, impregnated chemicals or otherwise that would prevent\nrecycling or composting. Packaging shall comply with at least one of the following:\na) Each material constituting >20% by weight of the total primary and secondary packaging used, shall\ncontain at least 50% recycled content by weight;\nb) Each material constituting >20% by weight of the total primary and secondary packaging used, shall\nbe derived from plant-based materials (e.g. bio-derived plastics); or\nc) Each separable item constituting >20% by weight of the total primary and secondary packaging, shall\nbe recyclable in Australia. This may be demonstrated using the Australian Packaging Covenant’s\nPackaging Recyclability Evaluation Portal (PREP)\nd) Paper and cardboard packaging shall be either certified under a recognised forest certification scheme\n(e.g., FSC or PEFC) or contain at least 70% recycled content by weight.\nMaterials used for the transport of products (tertiary packaging) and whose disposal is not the end\nconsumer's responsibility may be excepted from the above requirements if they are re-used by the\napplicant or are recyclable in specialist recycling facilities.\nDemonstration of Conformance\nDoC EV-6.1.1: Details of materials used as packaging, including information on the input of recycled and\nvirgin materials reported by weight if applicable. The recycled content can be averaged over a 12-month\nperiod to find the amount or range of recycled content; and/or\nDoC EV-6.1.2: Evidence of recyclability or copy of PREP Assessment Report; and/or\nDoC EV-6.1.3: Evidence of certification under relevant forest certification scheme; and/or\nDoC EV-6.1.4: Details of re-use programs for transport materials within the applicant company.",
+    "extra": {
+      "summary": "Packaging must be 100% recycled or readily recyclable/compostable and meet at least one of several recycled‑content, plant‑based, recyclability or forest‑certified criteria.",
+      "topic": "packaging",
+      "requirement_type": "limit",
+      "limits": [
+        {
+          "item": "material proportion",
+          "comparator": ">",
+          "value": "20%",
+          "unit": "% by weight",
+          "value_number": 20.0
+        },
+        {
+          "item": "recycled content",
+          "comparator": ">=",
+          "value": "50%",
+          "unit": "% by weight",
+          "value_number": 50.0
+        },
+        {
+          "item": "recycled content",
+          "comparator": ">=",
+          "value": "70%",
+          "unit": "% by weight",
+          "value_number": 70.0
+        }
+      ],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation",
+        "certificate",
+        "other"
+      ],
+      "confidence": 0.97
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-6.2",
+    "source_doc": "FFFM-A",
+    "code": "EV-6.2",
+    "section": "HALOGENATED PLASTICS",
+    "page": 44,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "Packaging must not be halogenated.",
+    "evidence": [
+      {
+        "id": "EV-6.2.1",
+        "text": "Information regarding composition of packaging materials including chemical names, CAS numbers, technical data sheets or SDS where applicable; and site inspection of final product packaging."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-6.2: Packaging must not be halogenated.\nDemonstration of Conformance\nDoC EV-6.2.1: Information regarding composition of packaging materials including chemical names, CAS\nnumbers, technical data sheets or SDS where applicable; and site inspection of final product packaging.",
+    "extra": {
+      "summary": "Packaging must not be halogenated.",
+      "topic": "materials",
+      "requirement_type": "ban",
+      "limits": [],
+      "banned_items": [
+        "halogenated plastics"
+      ],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation",
+        "site_visit"
+      ],
+      "confidence": 0.99
+    },
+    "flags": [],
+    "needs_review": false
+  },
+  {
+    "rule_id": "FFFM-A-EV-7.1",
+    "source_doc": "FFFM-A",
+    "code": "EV-7.1",
+    "section": "PUBLIC CLAIMS",
+    "page": 45,
+    "not_applicable": false,
+    "intro": "",
+    "requirement_text": "The applicant’s public claims regarding the product’s environmental performance beyond this standard’s scope (other than GECA certified content) shall be independently verified as compliant with ISO 14021: Environmental Labels and Declarations – ‘Self-Declared Environmental Claims' (Type II Environmental Labelling) requirements. Also refer to the GECA Scheme Rules for the Use of the Good Environmental Choice Australia Mark.",
+    "evidence": [
+      {
+        "id": "EV-7.1.1",
+        "text": "Report or statement from the applicant listing all public environmental claims regarding the product by the applicant, demonstrating compliance to ISO14021; and"
+      },
+      {
+        "id": "EV-7.1.2",
+        "text": "A signed declaration from an Executive Director of the applicant company stating that any environmental claims made by the company regarding the product in the future will be verified using ISO 14021 and/or the GECA certification."
+      }
+    ],
+    "doc_notes": [],
+    "original_text": "Criterion EV-7.1: The applicant’s public claims regarding the product’s environmental performance\nbeyond this standard’s scope (other than GECA certified content) shall be independently verified as\ncompliant with ISO 14021: Environmental Labels and Declarations – ‘Self-Declared Environmental Claims'\n(Type II Environmental Labelling) requirements. Also refer to the GECA Scheme Rules for the Use of the\nGood Environmental Choice Australia Mark.\nDemonstration of Conformance\nDoC EV-7.1.1: Report or statement from the applicant listing all public environmental claims regarding the\nproduct by the applicant, demonstrating compliance to ISO14021; and\nDoC EV-7.1.2: A signed declaration from an Executive Director of the applicant company stating that any\nenvironmental claims made by the company regarding the product in the future will be verified using ISO\n14021 and/or the GECA certification.",
+    "extra": {
+      "summary": "Public environmental claims about the product beyond the standard’s scope must be independently verified against ISO 14021 requirements.",
+      "topic": "general",
+      "requirement_type": "other",
+      "limits": [],
+      "banned_items": [],
+      "applies_to": [],
+      "evidence_types": [
+        "documentation",
+        "signed_declaration"
+      ],
+      "confidence": 0.98
+    },
+    "flags": [],
+    "needs_review": false
+  }
+]

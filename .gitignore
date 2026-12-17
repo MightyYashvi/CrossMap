@@ -1,9 +1,14 @@
 .env
 venv/
+.venv/
 __pycache__/
 node_modules/
 .DS_Store
 data/raw/
-data/output/
-schema_example.json
+# pipeline scratch files stay local; the rule files, matches and column suggestions are
+# committed so the deployed backend (and teammates) can read them
+data/output/*
+!data/output/*_enriched.json
+!data/output/matches.json
+!data/output/suggested_columns_*.json
 schema_example.json
