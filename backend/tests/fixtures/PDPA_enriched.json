@@ -1,0 +1,117 @@
+[
+ {
+  "rule_id": "PDPA-S5",
+  "source_doc": "PDPA",
+  "code": "S5",
+  "section": "Personal Data Protection Commission",
+  "page": 15,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "5.—(1)  The Info-communications Media Development Authority is designated as the Personal Data Protection Commission. (2)  The Personal Data Protection Commission is responsible for the administration of this Act.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "5.—(1)  The Info-communications Media Development Authority is designated as the\nPersonal Data Protection Commission.\n(2)  The Personal Data Protection Commission is responsible for the administration of\nthis Act.",
+  "extra": {
+   "summary": "The Info-communications Media Development Authority is designated as the Personal Data Protection Commission, which is responsible for administering the Act.",
+   "topic": "regulator_admin",
+   "requirement_type": "other",
+   "limits": [],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "documentation"
+   ],
+   "confidence": 0.98
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "PDPA-S13",
+  "source_doc": "PDPA",
+  "code": "S13",
+  "section": "Consent required",
+  "page": 19,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "13.  An organisation must not, on or after 2 July 2014, collect, use or disclose personal data about an individual unless — (a) the individual gives, or is deemed to have given, his or her consent under this Act to the collection, use or disclosure, as the case may be; or (b) the collection, use or disclosure (as the case may be) without the individual’s consent is required or authorised under this Act or any other written law.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "13.  An organisation must not, on or after 2 July 2014, collect, use or disclose personal\ndata about an individual unless —\n(a)\nthe individual gives, or is deemed to have given, his or her consent under\nthis Act to the collection, use or disclosure, as the case may be; or\n(b)\nthe collection, use or disclosure (as the case may be) without the\nindividual’s consent is required or authorised under this Act or any other\nwritten law.",
+  "extra": {
+   "summary": "An organisation must not collect, use or disclose personal data about an individual after 2 July 2014 unless the individual gives consent (or is deemed to have given consent) or the activity is required or authorised by law.",
+   "topic": "consent",
+   "requirement_type": "other",
+   "limits": [],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "policy",
+    "consent_records",
+    "documentation"
+   ],
+   "confidence": 0.98
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "PDPA-S24",
+  "source_doc": "PDPA",
+  "code": "S24",
+  "section": "Protection of personal data",
+  "page": 30,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "24.  An organisation must protect personal data in its possession or under its control by making reasonable security arrangements to prevent — (a) unauthorised access, collection, use, disclosure, copying, modification or disposal, or similar risks; and (b) the loss of any storage medium or device on which personal data is stored.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "24.  An organisation must protect personal data in its possession or under its control\nby making reasonable security arrangements to prevent —\n(a)\nunauthorised access, collection, use, disclosure, copying, modification or\ndisposal, or similar risks; and\n(b)\nthe loss of any storage medium or device on which personal data is stored.",
+  "extra": {
+   "summary": "Organizations must implement reasonable security arrangements to prevent unauthorized access, collection, use, disclosure, copying, modification, disposal, or loss of personal data and its storage media.",
+   "topic": "security",
+   "requirement_type": "other",
+   "limits": [],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "policy",
+    "records_logs",
+    "documentation"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "PDPA-S26",
+  "source_doc": "PDPA",
+  "code": "S26",
+  "section": "Transfer of personal data outside Singapore",
+  "page": 30,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "26.—(1)  An organisation must not transfer any personal data to a country or territory outside Singapore except in accordance with requirements prescribed under this Act to ensure that organisations provide a standard of protection to personal data so transferred that is comparable to the protection under this Act. (2)  The Commission may, on the application of any organisation, by written notice exempt the organisation from any requirement prescribed pursuant to subsection (1) in respect of any transfer of personal data by that organisation. (3)  An exemption under subsection (2) — (a) may be granted subject to such conditions as the Commission may specify in writing; and (b) need not be published in the Gazette and may be revoked at any time by the Commission. (4)  The Commission may at any time add to, vary or revoke any condition imposed under this section.",
+  "evidence": [],
+  "doc_notes": [],
+  "original_text": "26.—(1)  An organisation must not transfer any personal data to a country or territory\noutside Singapore except in accordance with requirements prescribed under this Act to\nensure that organisations provide a standard of protection to personal data so transferred\nthat is comparable to the protection under this Act.\n(2)  The Commission may, on the application of any organisation, by written notice\nexempt the organisation from any requirement prescribed pursuant to subsection (1) in\nrespect of any transfer of personal data by that organisation.\n(3)  An exemption under subsection (2) —\n(a)\nmay be granted subject to such conditions as the Commission may specify\nin writing; and\n(b)\nneed not be published in the Gazette and may be revoked at any time by\nthe Commission.\n(4)  The Commission may at any time add to, vary or revoke any condition imposed\nunder this section.",
+  "extra": {
+   "summary": "An organisation may not transfer personal data outside Singapore unless it meets the Act’s protection requirements, though the Commission can grant written exemptions with conditions.",
+   "topic": "cross_border_transfer",
+   "requirement_type": "other",
+   "limits": [],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "policy",
+    "notice_or_form",
+    "documentation",
+    "records_logs"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ }
+]

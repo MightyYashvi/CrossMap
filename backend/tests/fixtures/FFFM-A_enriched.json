@@ -1,0 +1,200 @@
+[
+ {
+  "rule_id": "FFFM-A-GN-2.2",
+  "source_doc": "FFFM-A",
+  "code": "GN-2.2",
+  "section": "WARRANTY",
+  "page": 20,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "The manufacturer / applicant shall offer a commercial guarantee of a minimum of seven years on the quality of the product (excluding mattresses) and ten years for mattresses, provided the product is used for its intended purpose. The guarantee shall be valid from the date of delivery to the customer. Note: Low-density foams used in the production of spring mattresses are excepted (i.e., do not need to meet the warranty requirements of seven years) if the whole mattress meets the required warranty period.",
+  "evidence": [
+   {
+    "id": "GN-2.2.1",
+    "text": "Evidence of the warranty offer provided to customers. This can be a guarantee certificate or authorised statement on the company website."
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "Criterion GN-2.2: The manufacturer / applicant shall offer a commercial guarantee of a minimum of seven\nyears on the quality of the product (excluding mattresses) and ten years for mattresses, provided the\nproduct is used for its intended purpose. The guarantee shall be valid from the date of delivery to the\ncustomer.\nNote: Low-density foams used in the production of spring mattresses are excepted (i.e., do not need to\nmeet the warranty requirements of seven years) if the whole mattress meets the required warranty\nperiod.\nDemonstration of Conformance\nDoC GN-2.2.1: Evidence of the warranty offer provided to customers. This can be a guarantee certificate\nor authorised statement on the company website.",
+  "extra": {
+   "summary": "The manufacturer must provide a commercial guarantee of at least seven years for products (excluding mattresses) and ten years for mattresses, valid from delivery.",
+   "topic": "performance",
+   "requirement_type": "must_have",
+   "limits": [
+    {
+     "item": "minimum warranty period for non‑mattress products",
+     "comparator": ">=",
+     "value": "seven years",
+     "unit": "years",
+     "value_number": 7.0
+    },
+    {
+     "item": "minimum warranty period for mattresses",
+     "comparator": ">=",
+     "value": "ten years",
+     "unit": "years",
+     "value_number": 10.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [
+    "mattresses",
+    "non‑mattress products"
+   ],
+   "evidence_types": [
+    "certificate",
+    "documentation"
+   ],
+   "confidence": 0.99
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "FFFM-A-MS-3.4",
+  "source_doc": "FFFM-A",
+  "code": "MS-3.4",
+  "section": "TVOC EMISSION LIMITS",
+  "page": 26,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "(This criterion is applicable only to mattresses). TVOC emission limits from the mattress (including adhesives, treatment and finishes) shall not be greater than 0.22mg/m3 when tested to either ASTM5116, ASTM6670 or ISO16000-9.",
+  "evidence": [
+   {
+    "id": "MS-3.4.1",
+    "text": "A copy of the test results from a NATA or ILAC member accredited laboratory showing the TVOC results using either ASTM5116/ASTM6670 or ISO16000-9 and a report from the same or another accredited laboratory showing the calculations for determining the final exposure concentrations from the mattress based on a well-established exposure model/reference case; or"
+   },
+   {
+    "id": "MS-3.4.2",
+    "text": "A copy of the TVOC test results for the mattress showing the exposure concentration and testing method used; or"
+   },
+   {
+    "id": "MS-3.4.3",
+    "text": "A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the product meets the chemical emissions requirements for UL GREENGUARD Certification; or"
+   },
+   {
+    "id": "MS-3.4.4",
+    "text": "Evidence of existing product equivalency to the WELL Building standard"
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "Criterion MS-3.4: (This criterion is applicable only to mattresses). TVOC emission limits from the mattress\n(including adhesives, treatment and finishes) shall not be greater than 0.22mg/m3 when tested to either\nASTM5116, ASTM6670 or ISO16000-9.\nDemonstration of Conformance\nDoC MS-3.4.1: A copy of the test results from a NATA or ILAC member accredited laboratory showing the\nTVOC results using either ASTM5116/ASTM6670 or ISO16000-9 and a report from the same or another\naccredited laboratory showing the calculations for determining the final exposure concentrations from the\nmattress based on a well-established exposure model/reference case; or\nDoC MS-3.4.2: A copy of the TVOC test results for the mattress showing the exposure concentration and\ntesting method used; or\nDoC MS-3.4.3: A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the\nproduct meets the chemical emissions requirements for UL GREENGUARD Certification; or\nDoC MS-3.4.4: Evidence of existing product equivalency to the WELL Building standard",
+  "extra": {
+   "summary": "Mattresses must have TVOC emissions not greater than 0.22 mg/m³ when tested to ASTM5116, ASTM6670 or ISO16000‑9.",
+   "topic": "emissions",
+   "requirement_type": "limit",
+   "limits": [
+    {
+     "item": "TVOC",
+     "comparator": "<=",
+     "value": "0.22mg/m3",
+     "unit": "mg/m3",
+     "value_number": 0.22
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [
+    "mattresses"
+   ],
+   "evidence_types": [
+    "lab_test",
+    "certificate",
+    "documentation",
+    "other"
+   ],
+   "confidence": 0.99
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "FFFM-A-HS-2.3",
+  "source_doc": "FFFM-A",
+  "code": "HS-2.3",
+  "section": "LAWFUL CONDUCT",
+  "page": 32,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "The manufacturer / applicant company shall not have been convicted of any breach of criminal law, any breach of the Competition and Consumer Act 2010 or the Corporations Act 2001, including prosecution or de-listing by the Australian Stock Exchange (ASX or international equivalent). Where a manufacturer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that apply. Where a producer has been found guilty of a breach of relevant legislation within the last two years, there must be evidence of corrective action.",
+  "evidence": [
+   {
+    "id": "HS-2.3.1",
+    "text": "Signed declaration from an Executive Officer of the organisation stating compliance with above legislation; and"
+   },
+   {
+    "id": "HS-2.3.2",
+    "text": "Evidence of corrective action following a guilty verdict, if applicable."
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "Criterion HS-2.3: The manufacturer / applicant company shall not have been convicted of any breach of\ncriminal law, any breach of the Competition and Consumer Act 2010 or the Corporations Act 2001,\nincluding prosecution or de-listing by the Australian Stock Exchange (ASX or international equivalent).\nWhere a manufacturer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that\napply. Where a producer has been found guilty of a breach of relevant legislation within the last two years,\nthere must be evidence of corrective action.\nDemonstration of Conformance\nDoC HS-2.3.1: Signed declaration from an Executive Officer of the organisation stating compliance with\nabove legislation; and\nDoC HS-2.3.2: Evidence of corrective action following a guilty verdict, if applicable.",
+  "extra": {
+   "summary": "The manufacturer must not have been convicted of criminal law breaches, Competition and Consumer Act 2010 or Corporations Act 2001 violations, and must provide evidence of corrective action if guilty within the last two years.",
+   "topic": "social",
+   "requirement_type": "must_have",
+   "limits": [
+    {
+     "item": "guilty verdict",
+     "comparator": "<=",
+     "value": "2",
+     "unit": "years",
+     "value_number": 2.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "signed_declaration",
+    "documentation"
+   ],
+   "confidence": 0.99
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "FFFM-A-EV-4.6",
+  "source_doc": "FFFM-A",
+  "code": "EV-4.6",
+  "section": "PLASTIC PARTS WEIGHING GREATER THAN 50 G",
+  "page": 42,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "All plastic parts weighing greater than 50 g shall be marked/ stamped/embossed with an appropriate resin identification code promulgated by the Plastics and Chemical Industry Association or in compliance with ISO 11469. An exception may be allowed for product(s) where the circumstances of the manufacturing process or the size and shape of the product restrict the use of the plastics resin identification code on the product. Excepted products need to be accompanied by appropriate information describing disposal methods for the product(s), including the relevant resin identification code. This must be provided at the time of sale of the product to encourage further recycling.",
+  "evidence": [
+   {
+    "id": "EV-4.6.1",
+    "text": "Visual assessment from a product sample or during a site visit; or"
+   },
+   {
+    "id": "EV-4.6.2",
+    "text": "Direct and clear inclusion of this requirement in DoC EV-4.5.2 in the engineer's report or demonstration."
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "Criterion EV-4.6: All plastic parts weighing greater than 50 g shall be marked/ stamped/embossed with an\nappropriate resin identification code promulgated by the Plastics and Chemical Industry Association or in\ncompliance with ISO 11469.\nAn exception may be allowed for product(s) where the circumstances of the manufacturing process or the\nsize and shape of the product restrict the use of the plastics resin identification code on the product.\nExcepted products need to be accompanied by appropriate information describing disposal methods for\nthe product(s), including the relevant resin identification code. This must be provided at the time of sale of\nthe product to encourage further recycling.\nDemonstration of Conformance\nDoC EV-4.6.1: Visual assessment from a product sample or during a site visit; or\nDoC EV-4.6.2: Direct and clear inclusion of this requirement in DoC EV-4.5.2 in the engineer's report or\ndemonstration.",
+  "extra": {
+   "summary": "All plastic parts weighing greater than 50 g must be marked, stamped, or embossed with an appropriate resin identification code.",
+   "topic": "materials",
+   "requirement_type": "must_have",
+   "limits": [
+    {
+     "item": "plastic parts weight",
+     "comparator": ">",
+     "value": "50 g",
+     "unit": "g",
+     "value_number": 50.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "site_visit",
+    "documentation"
+   ],
+   "confidence": 0.99
+  },
+  "flags": [],
+  "needs_review": false
+ }
+]

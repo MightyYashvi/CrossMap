@@ -1,0 +1,142 @@
+[
+ {
+  "rule_id": "IM-GN-2.2",
+  "source_doc": "IM",
+  "code": "GN-2.2",
+  "section": "WARRANTY",
+  "page": 19,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "The manufacturer/applicant shall offer a commercial guarantee of a minimum of five years on the quality of the product, provided the product is used for its intended purpose. The guarantee shall be valid from the date of delivery to the customer.",
+  "evidence": [
+   {
+    "id": "GN-2.2.1",
+    "text": "Evidence of the warranty offer provided to customers. This can be a certificate of guarantee or authorised statement on the company website. Infant Mattress Standard (Gen 3.0) Page 20 of 56"
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "Criterion GN-2.2: The manufacturer/applicant shall offer a commercial guarantee of a minimum of five\nyears on the quality of the product, provided the product is used for its intended purpose. The guarantee\nshall be valid from the date of delivery to the customer.\nDemonstration of Conformance\nDoC GN-2.2.1: Evidence of the warranty offer provided to customers. This can be a certificate of guarantee\nor authorised statement on the company website.\nInfant Mattress Standard (Gen 3.0) Page 20 of 56",
+  "extra": {
+   "summary": "The manufacturer must provide a commercial guarantee of at least five years on product quality, valid from delivery.",
+   "topic": "performance",
+   "requirement_type": "other",
+   "limits": [
+    {
+     "item": "guarantee period",
+     "comparator": ">=",
+     "value": "five years",
+     "unit": "years",
+     "value_number": 5.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "certificate",
+    "supplier_declaration"
+   ],
+   "confidence": 0.98
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "IM-MS-3.5",
+  "source_doc": "IM",
+  "code": "MS-3.5",
+  "section": "TVOC EMISSION LIMITS",
+  "page": 28,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "The Total Volatile Organic Compound (TVOC) content released from an infant mattress product (including adhesives, treatment and finishes) shall not be greater than 0.22 mg/m3 when tested to either ASTM5116, ASTM6670 or ISO16000-9.",
+  "evidence": [
+   {
+    "id": "MS-3.5.1",
+    "text": "A copy of the test results from a NATA or ILAC member accredited laboratory showing the TVOC results using either ASTM5116/ASTM6670 or ISO16000-9 and a report from the same or another accredited laboratory showing the calculations for determining the final exposure concentrations from the mattress based on a well-established exposure model/reference case"
+   },
+   {
+    "id": "MS-3.5.2",
+    "text": "A copy of the TVOC test results for the mattress showing the exposure concentration and testing method used; or"
+   },
+   {
+    "id": "MS-3.5.3",
+    "text": "A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the product meets the chemical emissions requirements for UL GREENGUARD Certification."
+   }
+  ],
+  "doc_notes": [
+   "Infant Mattress Standard (Gen 3.0) Page 29 of 56"
+  ],
+  "original_text": "Criterion MS-3.5: The Total Volatile Organic Compound (TVOC) content released from an infant mattress\nproduct (including adhesives, treatment and finishes) shall not be greater than 0.22 mg/m3 when tested\nto either ASTM5116, ASTM6670 or ISO16000-9.\nDemonstration of Conformance\nInfant Mattress Standard (Gen 3.0) Page 29 of 56\nDoC MS-3.5.1: A copy of the test results from a NATA or ILAC member accredited laboratory showing the\nTVOC results using either ASTM5116/ASTM6670 or ISO16000-9 and a report from the same or another\naccredited laboratory showing the calculations for determining the final exposure concentrations from the\nmattress based on a well-established exposure model/reference case\nDoC MS-3.5.2: A copy of the TVOC test results for the mattress showing the exposure concentration and\ntesting method used; or\nDoC MS-3.5.3: A copy of a valid Certificate of Compliance (GREENGUARD Gold certificate), stating that the\nproduct meets the chemical emissions requirements for UL GREENGUARD Certification.",
+  "extra": {
+   "summary": "The TVOC content released from an infant mattress (including adhesives, treatment and finishes) must not exceed 0.22 mg/m3 when tested to ASTM5116, ASTM6670 or ISO16000-9.",
+   "topic": "emissions",
+   "requirement_type": "other",
+   "limits": [
+    {
+     "item": "TVOC content",
+     "comparator": "<=",
+     "value": "0.22 mg/m3",
+     "unit": "mg/m3",
+     "value_number": 0.22
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [
+    "infant mattress"
+   ],
+   "evidence_types": [
+    "lab_test",
+    "certificate",
+    "documentation"
+   ],
+   "confidence": 0.98
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "IM-EV-6.5",
+  "source_doc": "IM",
+  "code": "EV-6.5",
+  "section": "RECYCLING INFORMATION",
+  "page": 44,
+  "not_applicable": false,
+  "intro": "The criteria in this section are intended to ensure that the product is designed with the post-consumer phase in mind. Together with the section for Separability/Design for Disassembly there is an increased chance that recycling will happen at the end of a product's useful life.",
+  "requirement_text": "All plastic parts weighing greater than 50g shall be marked/ stamped/embossed with an appropriate resin identification code promulgated by the Plastics and Chemical Industry Association or in compliance with ISO 11469. An exception may be allowed for products where the circumstances of the manufacturing process or the size and shape of the product restrict the use of the plastics resin identification code on the product. Excepted products need to be accompanied by appropriate information describing disposal methods for the product(s), including the relevant resin identification code. This must be provided at the time of sale of the product to encourage further recycling.",
+  "evidence": [
+   {
+    "id": "EV-6.5.1",
+    "text": "Visual assessment from a product sample or during a site visit; or"
+   },
+   {
+    "id": "EV-6.5.2",
+    "text": "Direct and clear inclusion of this requirement in DoC EV-4.7.2 in the engineer's report or demonstration."
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "The criteria in this section are intended to ensure that the product is designed with the post-consumer\nphase in mind. Together with the section for Separability/Design for Disassembly there is an increased\nchance that recycling will happen at the end of a product's useful life.\nCriterion EV-6.5: All plastic parts weighing greater than 50g shall be marked/ stamped/embossed with an\nappropriate resin identification code promulgated by the Plastics and Chemical Industry Association or in\ncompliance with ISO 11469.\nAn exception may be allowed for products where the circumstances of the manufacturing process or the\nsize and shape of the product restrict the use of the plastics resin identification code on the product.\nExcepted products need to be accompanied by appropriate information describing disposal methods for\nthe product(s), including the relevant resin identification code. This must be provided at the time of sale\nof the product to encourage further recycling.\nDemonstration of Conformance\nDoC EV-6.5.1: Visual assessment from a product sample or during a site visit; or\nDoC EV-6.5.2: Direct and clear inclusion of this requirement in DoC EV-4.7.2 in the engineer's report or\ndemonstration.",
+  "extra": {
+   "summary": "All plastic parts weighing more than 50 g must be marked, stamped or embossed with an appropriate resin identification code, or, if an exception applies, must be accompanied by disposal information at the time of sale.",
+   "topic": "general",
+   "requirement_type": "other",
+   "limits": [
+    {
+     "item": "plastic part weight",
+     "comparator": ">",
+     "value": "50g",
+     "unit": "g",
+     "value_number": 50.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "site_visit",
+    "documentation"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ }
+]

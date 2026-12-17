@@ -1,0 +1,135 @@
+[
+ {
+  "rule_id": "FF-B-GN-2.2",
+  "source_doc": "FF-B",
+  "code": "GN-2.2",
+  "section": "WARRANTY",
+  "page": 19,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "The manufacturer / applicant shall offer a commercial guarantee of a minimum of five years on the quality of the product, provided the product is used for its intended purpose. The guarantee shall be valid from the date of delivery to the customer.",
+  "evidence": [
+   {
+    "id": "GN-2.2.1",
+    "text": "Evidence of the warranty offer provided to customers. This can be a guarantee certificate or authorised statement on the company website. Furniture and Fittings Level B Standard (Gen 3.0) Page 20 of 50"
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "Criterion GN-2.2: The manufacturer / applicant shall offer a commercial guarantee of a minimum of five\nyears on the quality of the product, provided the product is used for its intended purpose. The guarantee\nshall be valid from the date of delivery to the customer.\nDemonstration of Conformance\nDoC GN-2.2.1: Evidence of the warranty offer provided to customers. This can be a guarantee certificate\nor authorised statement on the company website.\nFurniture and Fittings Level B Standard (Gen 3.0) Page 20 of 50",
+  "extra": {
+   "summary": "The manufacturer must provide a commercial guarantee of at least five years on product quality, valid from the delivery date when used as intended.",
+   "topic": "performance",
+   "requirement_type": "must_have",
+   "limits": [
+    {
+     "item": "guarantee period",
+     "comparator": ">=",
+     "value": "five years",
+     "unit": "years",
+     "value_number": 5.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [
+    "Furniture and Fittings"
+   ],
+   "evidence_types": [
+    "certificate",
+    "documentation"
+   ],
+   "confidence": 0.99
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "FF-B-HS-2.3",
+  "source_doc": "FF-B",
+  "code": "HS-2.3",
+  "section": "LAWFUL CONDUCT",
+  "page": 28,
+  "not_applicable": false,
+  "intro": "",
+  "requirement_text": "The manufacturer/applicant company shall not have been convicted of any breach of criminal law, any breach of the Competition and Consumer Act 2010 or the Corporations Act 2001, including prosecution or de-listing by the Australian Stock Exchange (ASX) or international equivalent. Where a manufacturer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that apply. Where a producer has been found guilty of a breach of relevant legislation within the last two years, there must be evidence of corrective action.",
+  "evidence": [
+   {
+    "id": "HS-2.3.1",
+    "text": "Signed declaration from an Executive Officer of the organisation stating compliance with the above legislation; and"
+   },
+   {
+    "id": "HS-2.3.2",
+    "text": "Evidence of corrective action following a guilty verdict, if applicable."
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "Criterion HS-2.3: The manufacturer/applicant company shall not have been convicted of any breach of\ncriminal law, any breach of the Competition and Consumer Act 2010 or the Corporations Act 2001,\nincluding prosecution or de-listing by the Australian Stock Exchange (ASX) or international equivalent.\nWhere a manufacturer is from an overseas jurisdiction, it is that jurisdiction’s equivalent regulations that\napply. Where a producer has been found guilty of a breach of relevant legislation within the last two years,\nthere must be evidence of corrective action.\nDemonstration of Conformance\nDoC HS-2.3.1: Signed declaration from an Executive Officer of the organisation stating compliance with\nthe above legislation; and\nDoC HS-2.3.2: Evidence of corrective action following a guilty verdict, if applicable.",
+  "extra": {
+   "summary": "The manufacturer must not have been convicted of criminal, competition or corporate law breaches, and if convicted within the last two years must provide evidence of corrective action.",
+   "topic": "social",
+   "requirement_type": "must_have",
+   "limits": [
+    {
+     "item": "time since conviction",
+     "comparator": "<=",
+     "value": "2 years",
+     "unit": "years",
+     "value_number": 2.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "signed_declaration",
+    "documentation"
+   ],
+   "confidence": 0.99
+  },
+  "flags": [],
+  "needs_review": false
+ },
+ {
+  "rule_id": "FF-B-EV-6.5",
+  "source_doc": "FF-B",
+  "code": "EV-6.5",
+  "section": "RECYCLING INFORMATION",
+  "page": 39,
+  "not_applicable": false,
+  "intro": "The criteria in this section are intended to ensure that the product is designed with the post-consumer phase in mind. Together with the section for Separability/Design for Disassembly there is an increased chance that recycling will happen at the end of a product's useful life.",
+  "requirement_text": "All plastic parts weighing greater than 100 g shall be marked/ stamped/embossed with an appropriate resin identification code promulgated by the Plastics and Chemical Industry Association (now known as Chemistry Australia) or in compliance with ISO 11 469. An exception may be allowed for products where the circumstances of the manufacturing process or the size and shape of the product restrict the use of the plastics resin identification code on the product. Excepted products need to be accompanied by appropriate information describing disposal methods for the product(s), including the relevant resin identification code. This must be provided at the time of sale of the product to encourage further recycling.",
+  "evidence": [
+   {
+    "id": "EV-6.5.1",
+    "text": "Visual assessment from a product sample or during a site visit; or"
+   },
+   {
+    "id": "EV-6.5.2",
+    "text": "Direct and clear inclusion of this requirement in DoC EV-4.5.2 in the engineer's report or demonstration."
+   }
+  ],
+  "doc_notes": [],
+  "original_text": "The criteria in this section are intended to ensure that the product is designed with the post-consumer\nphase in mind. Together with the section for Separability/Design for Disassembly there is an increased\nchance that recycling will happen at the end of a product's useful life.\nCriterion EV-6.5: All plastic parts weighing greater than 100 g shall be marked/ stamped/embossed with\nan appropriate resin identification code promulgated by the Plastics and Chemical Industry Association\n(now known as Chemistry Australia) or in compliance with ISO 11 469.\nAn exception may be allowed for products where the circumstances of the manufacturing process or the\nsize and shape of the product restrict the use of the plastics resin identification code on the product.\nExcepted products need to be accompanied by appropriate information describing disposal methods for\nthe product(s), including the relevant resin identification code. This must be provided at the time of sale\nof the product to encourage further recycling.\nDemonstration of Conformance\nDoC EV-6.5.1: Visual assessment from a product sample or during a site visit; or\nDoC EV-6.5.2: Direct and clear inclusion of this requirement in DoC EV-4.5.2 in the engineer's report or\ndemonstration.",
+  "extra": {
+   "summary": "All plastic parts weighing greater than 100 g must be marked, stamped, or embossed with an appropriate resin identification code, unless an exception applies, in which case disposal information including the code must be provided at sale.",
+   "topic": "end_of_life",
+   "requirement_type": "other",
+   "limits": [
+    {
+     "item": "plastic part weight",
+     "comparator": ">",
+     "value": "100",
+     "unit": "g",
+     "value_number": 100.0
+    }
+   ],
+   "banned_items": [],
+   "applies_to": [],
+   "evidence_types": [
+    "site_visit",
+    "documentation"
+   ],
+   "confidence": 0.97
+  },
+  "flags": [],
+  "needs_review": false
+ }
+]
