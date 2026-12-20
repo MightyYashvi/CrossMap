@@ -1,0 +1,61 @@
+/*
+ * Theme: paper. Warm paper and ink, one deep-green accent (CrossMap's first look).
+ * Opt in with <html class="theme-paper">. This file is also the worked example of adding a theme:
+ * one block, every semantic token, imported in globals.css. Nothing else had to change.
+ */
+.theme-paper {
+  /* backgrounds */
+  --canvas: light-dark(#f8f6f1, #161512);
+  --surface: light-dark(#fdfcf9, #1e1c18);
+  --sunken: light-dark(#f0ece3, #27241f);
+  --selected: light-dark(#e6eee8, #1f2d25);
+
+  /* text */
+  --fg: light-dark(#26221c, #ece7dd);
+  --fg-muted: light-dark(#5c574d, #aaa396);
+
+  /* lines */
+  --line: light-dark(#ddd7cb, #36322b);
+  --line-strong: light-dark(#8a8374, #7a7363);
+
+  /* actions */
+  --primary: light-dark(#2f5d48, #8cc5a3);
+  --primary-hover: light-dark(#264d3b, #a3d3b6);
+  --on-primary: light-dark(#ffffff, #10231a);
+  --focus: light-dark(#3f7d5c, #8cc5a3);
+  --highlight: light-dark(#9a3b5c, #e58aa9);
+
+  /* status: positive = equivalent, caution = stricter, critical = conflicting, neutral = not covered */
+  --positive: light-dark(#3f7d5c, #5fa37d);
+  --positive-soft: light-dark(#e9f2ec, #1c2c23);
+  --positive-fg: light-dark(#22513b, #a6d8b8);
+  --positive-line: light-dark(#bcd5c4, #34523f);
+
+  --caution: light-dark(#b77a1c, #d09a3c);
+  --caution-soft: light-dark(#faf0dc, #30250f);
+  --caution-fg: light-dark(#6b4108, #ecc47a);
+  --caution-line: light-dark(#e6cd9c, #5d4619);
+
+  --critical: light-dark(#b5483b, #d26a5a);
+  --critical-soft: light-dark(#f8e9e6, #34201c);
+  --critical-fg: light-dark(#8a2f25, #f0a99c);
+  --critical-line: light-dark(#e5c2bb, #5f352d);
+
+  --neutral: light-dark(#8d8676, #8d8676);
+  --neutral-soft: light-dark(#efece6, #2a2722);
+  --neutral-fg: light-dark(#504b42, #cfc8ba);
+  --neutral-line: light-dark(#d6d0c4, #47423b);
+
+  --info: light-dark(#4f6f99, #6f8fbf);
+  --info-soft: light-dark(#e9eef5, #1d2533);
+  --info-fg: light-dark(#2f4a6d, #a9c1e3);
+  --info-line: light-dark(#c6d2e2, #354360);
+
+  /* one colour per rulebook: FFFM-A, FF-B, IM, PDPA, DPDP */
+  --doc-1: light-dark(#2f5d50, #2f6655);
+  --doc-2: light-dark(#3d5a80, #42628c);
+  --doc-3: light-dark(#6b4f7a, #735683);
+  --doc-4: light-dark(#9a3b32, #a3433a);
+  --doc-5: light-dark(#94541a, #94541a);
+  --on-doc: light-dark(#ffffff, #ffffff);
+}

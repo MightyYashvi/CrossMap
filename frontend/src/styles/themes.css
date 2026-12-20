@@ -1,0 +1,104 @@
+/*
+ * CrossMap theming
+ * =================
+ *
+ * Three layers. Components only ever use layer 3 (through Tailwind classes such as bg-canvas, text-fg-muted).
+ *
+ * 1. MODE (light / dark): chosen by the CSS `color-scheme` property, never by JavaScript.
+ *      <html>                      dark (the default look)
+ *      <html class="mode-light">   always light
+ *      <html class="mode-system">  follows the operating system (prefers-color-scheme)
+ *    Every token below is written once as light-dark(<light>, <dark>), and the browser picks the value
+ *    for the active color-scheme. So the first paint is already in the right mode, with no script.
+ *
+ * 2. THEME (the palette): a block that assigns every semantic token.
+ *      :root, .theme-midnight   the default theme (below): near-black, soft violet
+ *      .theme-paper             warm paper and ink (theme-paper.css)
+ *    To add a theme: copy a theme block into a new file (src/styles/theme-<name>.css), rename it
+ *    (.theme-<name>), change the values, import the file in globals.css, and put class="theme-<name>" on <html>. Nothing else changes:
+ *    components never see palette values. Run `npm run check:contrast` to check the new pairs.
+ *
+ * 3. SEMANTIC TOKENS: the contract every theme must fill. Named by role, not by colour:
+ *      canvas, surface, sunken, selected   backgrounds (page, cards, wells, selected rows)
+ *      fg, fg-muted                        text
+ *      line, line-strong                   hairlines (decorative) / control borders (3:1)
+ *      primary, primary-hover, on-primary  main actions and links
+ *      focus                               keyboard focus ring
+ *      highlight                           the rare second accent (the AI judge's name)
+ *      positive | caution | critical | neutral | info
+ *        -soft (bg), -fg (text on -soft), -line (border on -soft), (solid: dots, bars, rules)
+ *      doc-1 … doc-5, on-doc               one colour per rulebook, and the text on it
+ *
+ * Contrast: every text/background pairing meets WCAG AA (4.5:1) and every control boundary meets 3:1,
+ * in both modes. scripts/check-contrast.mjs reads this file and checks them; run it after any change.
+ */
+
+:root {
+  color-scheme: dark; /* dark by default; the toggle can pick light or follow the OS */
+}
+:root.mode-light {
+  color-scheme: light;
+}
+:root.mode-system {
+  color-scheme: light dark;
+}
+
+/* ------------------------------------------------------------- theme: midnight (default) --- */
+/* Near-black canvas, charcoal cards, one soft violet accent. Light mode is cool white with the same violet. */
+:root,
+.theme-midnight {
+  /* backgrounds */
+  --canvas: light-dark(#f7f7f8, #0a0b0e);
+  --surface: light-dark(#ffffff, #17181c);
+  --sunken: light-dark(#f0f0f3, #1f2026);
+  --selected: light-dark(#efecfe, #2a2647);
+
+  /* text */
+  --fg: light-dark(#18181c, #ececf1);
+  --fg-muted: light-dark(#5d5e69, #9c9da9);
+
+  /* lines */
+  --line: light-dark(#e4e4ea, #26272d);
+  --line-strong: light-dark(#8a8b96, #6c6e7b);
+
+  /* actions */
+  --primary: light-dark(#6650e0, #a99bff);
+  --primary-hover: light-dark(#5640cc, #bdb2ff);
+  --on-primary: light-dark(#ffffff, #15112e);
+  --focus: light-dark(#6650e0, #a99bff);
+  --highlight: light-dark(#c2367a, #f472b6);
+
+  /* status: positive = equivalent, caution = stricter, critical = conflicting, neutral = not covered */
+  --positive: light-dark(#2f9e6e, #4cc38a);
+  --positive-soft: light-dark(#e8f6ef, #12261d);
+  --positive-fg: light-dark(#1d6b49, #8ce0b4);
+  --positive-line: light-dark(#b9e2cd, #24513b);
+
+  --caution: light-dark(#b7791f, #e3a63d);
+  --caution-soft: light-dark(#fbf1de, #2a2110);
+  --caution-fg: light-dark(#7a4d0b, #f2c879);
+  --caution-line: light-dark(#ecd3a2, #574219);
+
+  --critical: light-dark(#d9532c, #f2784b);
+  --critical-soft: light-dark(#fdece6, #2e1712);
+  --critical-fg: light-dark(#a6361a, #ffa587);
+  --critical-line: light-dark(#f3c4b5, #633022);
+
+  --neutral: light-dark(#8b8c96, #7d7f8a);
+  --neutral-soft: light-dark(#f0f0f3, #1f2026);
+  --neutral-fg: light-dark(#4f505a, #c3c4cd);
+  --neutral-line: light-dark(#d9d9e0, #383a43);
+
+  --info: light-dark(#3f6fd6, #6b9bff);
+  --info-soft: light-dark(#eaf0fd, #141d33);
+  --info-fg: light-dark(#2851a8, #a8c3ff);
+  --info-line: light-dark(#c3d3f6, #2a3d6b);
+
+  /* one colour per rulebook: FFFM-A, FF-B, IM, PDPA, DPDP */
+  --doc-1: light-dark(#2f6f5e, #2f6f5e);
+  --doc-2: light-dark(#3b5fb0, #3b5fb0);
+  --doc-3: light-dark(#6a4fc4, #6a4fc4);
+  --doc-4: light-dark(#b0413e, #b0413e);
+  --doc-5: light-dark(#9a5a12, #9a5a12);
+  --on-doc: light-dark(#ffffff, #ffffff);
+}

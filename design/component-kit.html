@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossMap — UI Component Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/*
+  CrossMap UI Component Kit
+  Editorial Minimalism x Data-Dense Pro. Precise, calm, engineered.
+
+  Rules this sheet keeps:
+  - depth from borders and background shifts only: no box-shadow anywhere (the focus ring is an outline)
+  - accent (--accent) only on primary buttons, focus rings and active navigation
+  - no icon library: CSS shapes and mono glyphs
+  - every state is rendered side by side; .is-hover / .is-focus / .is-active classes freeze a state
+    so it can be seen without interacting, and the real :hover / :focus-visible rules match them
+  - base unit 4px: every space is a multiple of --u
+*/
+:root {
+  --bg: #0d1013;
+  --surface: #14181d;
+  --surface-2: #1a1f25;      /* hover / raised surface: a background shift, not a shadow */
+  --surface-3: #20262d;
+  --border: #262c33;
+  --border-strong: #3a424c;  /* hovered borders, control edges */
+  --fg: #e9edf1;
+  --muted: #7d8590;
+  --accent: #5b8cff;
+  --on-accent: #0d1013;      /* dark text on periwinkle: 6:1 (white would be 3.2:1) */
+  --success: #3fb950;
+  --warning: #d29922;
+  --danger: #f85149;
+
+  --font-ui: "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --r-control: 6px;
+  --r-card: 10px;
+  --u: 4px;
+  --ring: 2px solid var(--accent);
+  --ring-offset: 2px;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--bg); color-scheme: dark; }
+body {
+  margin: 0;
+  font: 400 14px/1.5 var(--font-ui);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgb(91 140 255 / 0.3); }
+
+/* ---------------------------------------------------------------- page frame --- */
+.sheet { max-width: 1200px; margin: 0 auto; padding: calc(var(--u) * 16) calc(var(--u) * 10) calc(var(--u) * 24); }
+.sheet-head { display: flex; justify-content: space-between; align-items: end; gap: calc(var(--u) * 6);
+  padding-bottom: calc(var(--u) * 8); border-bottom: 1px solid var(--border); }
+.sheet-head h1 { margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+.sheet-head p { margin: calc(var(--u) * 2) 0 0; color: var(--muted); max-width: 560px; }
+.tokens { display: grid; grid-template-columns: repeat(5, auto); gap: calc(var(--u) * 2) calc(var(--u) * 5);
+  font: 12px/1.4 var(--font-mono); color: var(--muted); }
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: calc(var(--u) * 1.5);
+  vertical-align: -1px; border: 1px solid var(--border-strong); }
+
+section.group { padding-top: calc(var(--u) * 12); }
+.group-head { display: flex; align-items: baseline; gap: calc(var(--u) * 3); margin-bottom: calc(var(--u) * 5); }
+.group-head .num { font: 12px var(--font-mono); color: var(--muted); }
+.group-head h2 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
+.group-head p { margin: 0; color: var(--muted); font-size: 13px; }
+
+.panel { border: 1px solid var(--border); border-radius: var(--r-card); background: var(--surface); padding: calc(var(--u) * 6); }
+
+/* a state caption: small mono text above each specimen */
+.cap { display: block; font: 11px/1 var(--font-mono); color: var(--muted); margin-bottom: calc(var(--u) * 2.5);
+  letter-spacing: 0.02em; }
+
+/* --------------------------------------------------------------- 1. buttons --- */
+.btn-grid { display: grid; grid-template-columns: 96px repeat(5, 1fr); gap: calc(var(--u) * 4) calc(var(--u) * 4);
+  align-items: center; }
+.btn-grid .row-label { font: 12px var(--font-mono); color: var(--muted); }
+.btn-grid .col-label { font: 11px var(--font-mono); color: var(--muted); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: calc(var(--u) * 2);
+  height: 36px; padding: 0 calc(var(--u) * 4);
+  border: 1px solid transparent; border-radius: var(--r-control);
+  font: 500 14px/1 var(--font-ui); white-space: nowrap; cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+  outline: none;
+}
+.btn:focus-visible, .btn.is-focus { outline: var(--ring); outline-offset: var(--ring-offset); }
+.btn:disabled, .btn.is-disabled { cursor: not-allowed; }
+
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover:not(:disabled), .btn-primary.is-hover { background: #7aa2ff; }
+.btn-primary:disabled { background: #2a3550; color: #7c8bad; }
+
+.btn-secondary { background: var(--surface-2); border-color: var(--border-strong); color: var(--fg); }
+.btn-secondary:hover:not(:disabled), .btn-secondary.is-hover { background: var(--surface-3); border-color: #4f5965; }
+.btn-secondary:disabled { background: var(--surface); border-color: var(--border); color: #555d67; }
+
+.btn-ghost { background: transparent; color: var(--fg); }
+.btn-ghost:hover:not(:disabled), .btn-ghost.is-hover { background: var(--surface-2); }
+.btn-ghost:disabled { color: #555d67; }
+
+.btn-danger { background: transparent; border-color: rgb(248 81 73 / 0.5); color: var(--danger); }
+.btn-danger:hover:not(:disabled), .btn-danger.is-hover { background: rgb(248 81 73 / 0.1); border-color: var(--danger); }
+.btn-danger:disabled { border-color: rgb(248 81 73 / 0.2); color: rgb(248 81 73 / 0.4); }
+
+/* loading: the label stays (so the width doesn't jump), a CSS ring spins before it */
+.btn.is-loading { cursor: progress; }
+.spinner { width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent;
+  animation: spin 700ms linear infinite; flex: none; opacity: 0.85; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------------------------------------------------------------- 2. inputs --- */
+.field-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 6); }
+.field-row + .field-row { margin-top: calc(var(--u) * 8); padding-top: calc(var(--u) * 8); border-top: 1px solid var(--border); }
+.field label { display: block; font-weight: 500; font-size: 13px; margin-bottom: calc(var(--u) * 1.5); }
+.field .help { margin-top: calc(var(--u) * 1.5); font-size: 12px; color: var(--muted); }
+.field .err { margin-top: calc(var(--u) * 1.5); font-size: 12px; color: var(--danger); display: flex; gap: calc(var(--u) * 1.5); }
+.field .err::before { content: "!"; font: 11px/16px var(--font-mono); width: 16px; height: 16px; flex: none; text-align: center;
+  border: 1px solid var(--danger); border-radius: 50%; }
+
+.control {
+  width: 100%; height: 36px; padding: 0 calc(var(--u) * 3);
+  background: var(--bg); color: var(--fg);
+  border: 1px solid var(--border-strong); border-radius: var(--r-control);
+  font: 400 14px var(--font-ui); outline: none;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+.control::placeholder { color: var(--muted); }
+.control:hover:not(:disabled):not(:focus) { border-color: #4f5965; }
+.control:focus-visible, .control.is-focus { border-color: var(--accent); outline: var(--ring); outline-offset: var(--ring-offset); }
+.control.is-error { border-color: var(--danger); }
+.control.is-error:focus-visible { outline-color: var(--danger); }
+.control:disabled { background: var(--surface); border-color: var(--border); color: #555d67; cursor: not-allowed; }
+.control:disabled::placeholder { color: #4a5059; }
+textarea.control { height: 88px; padding: calc(var(--u) * 2.5) calc(var(--u) * 3); resize: vertical; line-height: 1.5; }
+
+/* select: native element, custom chevron drawn with two CSS gradients */
+select.control {
+  appearance: none; padding-right: calc(var(--u) * 9); cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 17px) 16px, calc(100% - 12px) 16px;
+  background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+}
+select.control:disabled { cursor: not-allowed; }
+
+/* ----------------------------------------------------------------- 3. cards --- */
+.card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 4); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-card); padding: calc(var(--u) * 5); }
+.card h3 { margin: 0; font-size: 15px; font-weight: 600; }
+.card p { margin: calc(var(--u) * 2) 0 0; color: var(--muted); font-size: 13px; }
+.card .meta { margin-top: calc(var(--u) * 4); padding-top: calc(var(--u) * 3); border-top: 1px solid var(--border);
+  font: 12px var(--font-mono); color: var(--muted); display: flex; justify-content: space-between; }
+
+a.card { display: block; color: inherit; text-decoration: none; outline: none;
+  transition: border-color 140ms ease, background-color 140ms ease, transform 140ms ease; }
+a.card:hover, a.card.is-hover { border-color: #4f5965; background: var(--surface-2); transform: translateY(-2px); }
+a.card:focus-visible, a.card.is-focus { outline: var(--ring); outline-offset: var(--ring-offset); }
+a.card .go { font: 13px var(--font-mono); color: var(--muted); transition: transform 140ms ease, color 140ms ease; }
+a.card:hover .go, a.card.is-hover .go { color: var(--fg); transform: translateX(2px); }
+
+.stat .label { font-size: 13px; color: var(--muted); }
+.stat .value { margin-top: calc(var(--u) * 2); font: 400 36px/1 var(--font-mono); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.stat .delta { margin-top: calc(var(--u) * 3); font: 12px var(--font-mono); color: var(--muted); }
+.stat .delta b { font-weight: 400; color: var(--success); }
+
+/* ------------------------------------------------------------ 4. navigation --- */
+.nav-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: calc(var(--u) * 4); }
+.tabs { display: flex; gap: calc(var(--u) * 6); border-bottom: 1px solid var(--border); }
+.tab {
+  position: relative; padding: calc(var(--u) * 3) 0; margin-bottom: -1px;
+  background: none; border: 0; border-bottom: 2px solid transparent;
+  font: 500 14px var(--font-ui); color: var(--muted); cursor: pointer; outline: none;
+  transition: color 120ms ease, border-color 120ms ease;
+}
+.tab:hover, .tab.is-hover { color: var(--fg); border-bottom-color: var(--border-strong); }
+.tab[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); }
+.tab:focus-visible, .tab.is-focus { outline: var(--ring); outline-offset: var(--ring-offset); border-radius: 2px; }
+.tab .count { font: 11px var(--font-mono); color: var(--muted); margin-left: calc(var(--u) * 1.5); }
+.tab-body { padding-top: calc(var(--u) * 5); color: var(--muted); font-size: 13px; }
+
+.side { width: 100%; }
+.side-title { font: 11px var(--font-mono); color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase;
+  padding: 0 calc(var(--u) * 3); margin-bottom: calc(var(--u) * 2); }
+.side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.side a {
+  display: flex; align-items: center; gap: calc(var(--u) * 2.5);
+  height: 32px; padding: 0 calc(var(--u) * 3);
+  border-radius: var(--r-control); color: var(--muted); text-decoration: none; font-weight: 500;
+  outline: none; position: relative;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.side a:hover, .side a.is-hover { background: var(--surface-2); color: var(--fg); }
+.side a:focus-visible, .side a.is-focus { outline: var(--ring); outline-offset: var(--ring-offset); }
+/* the only left-rule on the sheet */
+.side a[aria-current="page"] { background: var(--surface-2); color: var(--fg); }
+.side a[aria-current="page"]::before { content: ""; position: absolute; left: 0; top: 6px; bottom: 6px; width: 2px;
+  border-radius: 2px; background: var(--accent); }
+.side .glyph { font: 12px var(--font-mono); width: 14px; text-align: center; color: inherit; opacity: 0.8; }
+.side .n { margin-left: auto; font: 11px var(--font-mono); color: var(--muted); }
+
+/* --------------------------------------------------------------- 5. feedback --- */
+.fb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--u) * 4); }
+.toast {
+  display: flex; align-items: flex-start; gap: calc(var(--u) * 3);
+  background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--r-card);
+  padding: calc(var(--u) * 3.5) calc(var(--u) * 4); max-width: 420px;
+}
+.toast .mark { width: 18px; height: 18px; flex: none; border-radius: 50%; display: grid; place-items: center;
+  font: 11px/1 var(--font-mono); margin-top: 1px; }
+.toast.ok .mark { border: 1px solid var(--success); color: var(--success); }
+.toast.bad .mark { border: 1px solid var(--danger); color: var(--danger); }
+.toast .t { font-weight: 600; font-size: 14px; }
+.toast .d { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.toast .x { margin-left: auto; background: none; border: 0; color: var(--muted); font: 14px/1 var(--font-mono);
+  width: 24px; height: 24px; border-radius: var(--r-control); cursor: pointer; outline: none; }
+.toast .x:hover { background: var(--surface-3); color: var(--fg); }
+.toast .x:focus-visible { outline: var(--ring); outline-offset: var(--ring-offset); }
+
+.banner {
+  display: flex; align-items: center; gap: calc(var(--u) * 3);
+  border: 1px solid rgb(210 153 34 / 0.45); background: rgb(210 153 34 / 0.08);
+  border-radius: var(--r-card); padding: calc(var(--u) * 3) calc(var(--u) * 4); font-size: 13px;
+}
+.banner .tri { width: 0; height: 0; border-left: 7px solid transparent; border-right: 7px solid transparent;
+  border-bottom: 12px solid var(--warning); flex: none; }
+.banner strong { color: var(--warning); font-weight: 600; }
+.banner .act { margin-left: auto; }
+
+.empty { border: 1px dashed var(--border-strong); border-radius: var(--r-card); padding: calc(var(--u) * 10) calc(var(--u) * 6);
+  text-align: center; }
+.empty .shape { width: 40px; height: 40px; margin: 0 auto calc(var(--u) * 4); border: 1px solid var(--border-strong);
+  border-radius: 8px; position: relative; }
+.empty .shape::after { content: ""; position: absolute; inset: 10px; border: 1px solid var(--border-strong); border-radius: 3px; transform: translate(6px, 6px); background: var(--surface); }
+.empty h3 { margin: 0; font-size: 15px; font-weight: 600; }
+.empty p { margin: calc(var(--u) * 1.5) 0 calc(var(--u) * 5); color: var(--muted); font-size: 13px; }
+
+/* ------------------------------------------------------------------- 6. data --- */
+.table-wrap { border: 1px solid var(--border); border-radius: var(--r-card); overflow: hidden; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+thead th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px;
+  padding: calc(var(--u) * 2.5) calc(var(--u) * 4); background: var(--surface); border-bottom: 1px solid var(--border); white-space: nowrap; }
+tbody td { padding: calc(var(--u) * 3) calc(var(--u) * 4); border-bottom: 1px solid var(--border); vertical-align: middle; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr { transition: background-color 100ms ease; }
+tbody tr:nth-child(even) { background: rgb(255 255 255 / 0.015); }
+tbody tr:hover, tbody tr.is-hover { background: var(--surface-2); }
+.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+thead th.num { font-family: var(--font-ui); }
+.code { font: 12px var(--font-mono); color: var(--muted); }
+.status { display: inline-flex; align-items: center; gap: calc(var(--u) * 2); white-space: nowrap; }
+.status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.status.ok { color: var(--success); }
+.status.warn { color: var(--warning); }
+.status.bad { color: var(--danger); }
+.status.idle { color: var(--muted); }
+.status span { color: var(--fg); }
+.row-link { color: var(--fg); text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px;
+  border-radius: 2px; outline: none; }
+.row-link:hover { text-decoration-color: var(--fg); }
+.row-link:focus-visible, .row-link.is-focus { outline: var(--ring); outline-offset: var(--ring-offset); }
+
+/* --------------------------------------------------------------- 7. overlay --- */
+.stage { position: relative; height: 380px; border: 1px solid var(--border); border-radius: var(--r-card); overflow: hidden;
+  background: var(--bg); }
+.stage .behind { padding: calc(var(--u) * 6); display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 4); }
+.stage .ghost-card { height: 120px; border: 1px solid var(--border); border-radius: var(--r-card); background: var(--surface); }
+.backdrop { position: absolute; inset: 0; background: rgb(5 7 9 / 0.72); backdrop-filter: blur(2px);
+  display: grid; place-items: center; }
+.modal { width: 440px; max-width: calc(100% - 48px); background: var(--surface); border: 1px solid var(--border-strong);
+  border-radius: var(--r-card); }
+.modal header { display: flex; align-items: center; justify-content: space-between; padding: calc(var(--u) * 5) calc(var(--u) * 5) 0; }
+.modal h3 { margin: 0; font-size: 16px; font-weight: 600; }
+.modal .body { padding: calc(var(--u) * 3) calc(var(--u) * 5) calc(var(--u) * 5); color: var(--muted); font-size: 14px; }
+.modal .body code { font: 12px var(--font-mono); color: var(--fg); background: var(--surface-3); border: 1px solid var(--border);
+  border-radius: 4px; padding: 1px 5px; }
+.modal footer { display: flex; justify-content: flex-end; gap: calc(var(--u) * 2); padding: calc(var(--u) * 4) calc(var(--u) * 5);
+  border-top: 1px solid var(--border); }
+
+kbd { font: 11px var(--font-mono); color: var(--muted); border: 1px solid var(--border-strong); border-bottom-width: 2px;
+  border-radius: 4px; padding: 0 5px; }
+
+@media (max-width: 900px) {
+  .btn-grid { grid-template-columns: 80px repeat(5, minmax(140px, 1fr)); overflow-x: auto; }
+  .field-grid, .card-grid { grid-template-columns: 1fr 1fr; }
+  .nav-grid, .fb-grid { grid-template-columns: 1fr; }
+  .tokens { grid-template-columns: repeat(2, auto); }
+  .sheet-head { flex-direction: column; align-items: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 1ms !important; }
+  .spinner { animation-duration: 1.6s; }
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <header class="sheet-head">
+    <div>
+      <h1>CrossMap UI Component Kit</h1>
+      <p>Rulebook mapping for ecolabels and privacy law. Precise, calm, engineered: every state designed, nothing left to browser defaults.</p>
+    </div>
+    <div class="tokens" aria-label="Design tokens">
+      <span><i class="swatch" style="background:#0d1013"></i>bg</span>
+      <span><i class="swatch" style="background:#14181d"></i>surface</span>
+      <span><i class="swatch" style="background:#262c33"></i>border</span>
+      <span><i class="swatch" style="background:#e9edf1"></i>fg</span>
+      <span><i class="swatch" style="background:#7d8590"></i>muted</span>
+      <span><i class="swatch" style="background:#5b8cff"></i>accent</span>
+      <span><i class="swatch" style="background:#3fb950"></i>success</span>
+      <span><i class="swatch" style="background:#d29922"></i>warning</span>
+      <span><i class="swatch" style="background:#f85149"></i>danger</span>
+      <span>radius 6 / 10 · unit 4</span>
+    </div>
+  </header>
+
+  <!-- 1 BUTTONS -->
+  <section class="group" aria-labelledby="g1">
+    <div class="group-head"><span class="num">01</span><h2 id="g1">Buttons</h2><p>Four variants × five states. Focus ring: 2px accent, 2px offset.</p></div>
+    <div class="panel">
+      <div class="btn-grid">
+        <span></span>
+        <span class="col-label">default</span><span class="col-label">hover</span><span class="col-label">focus-visible</span><span class="col-label">disabled</span><span class="col-label">loading</span>
+
+        <span class="row-label">primary</span>
+        <div><button class="btn btn-primary">Run matching</button></div>
+        <div><button class="btn btn-primary is-hover">Run matching</button></div>
+        <div><button class="btn btn-primary is-focus">Run matching</button></div>
+        <div><button class="btn btn-primary" disabled>Run matching</button></div>
+        <div><button class="btn btn-primary is-loading" aria-busy="true"><span class="spinner" aria-hidden="true"></span>Matching…</button></div>
+
+        <span class="row-label">secondary</span>
+        <div><button class="btn btn-secondary">Export to Excel</button></div>
+        <div><button class="btn btn-secondary is-hover">Export to Excel</button></div>
+        <div><button class="btn btn-secondary is-focus">Export to Excel</button></div>
+        <div><button class="btn btn-secondary" disabled>Export to Excel</button></div>
+        <div><button class="btn btn-secondary is-loading" aria-busy="true"><span class="spinner" aria-hidden="true"></span>Exporting…</button></div>
+
+        <span class="row-label">ghost</span>
+        <div><button class="btn btn-ghost">Change label</button></div>
+        <div><button class="btn btn-ghost is-hover">Change label</button></div>
+        <div><button class="btn btn-ghost is-focus">Change label</button></div>
+        <div><button class="btn btn-ghost" disabled>Change label</button></div>
+        <div><button class="btn btn-ghost is-loading" aria-busy="true"><span class="spinner" aria-hidden="true"></span>Saving…</button></div>
+
+        <span class="row-label">danger</span>
+        <div><button class="btn btn-danger">Reject match</button></div>
+        <div><button class="btn btn-danger is-hover">Reject match</button></div>
+        <div><button class="btn btn-danger is-focus">Reject match</button></div>
+        <div><button class="btn btn-danger" disabled>Reject match</button></div>
+        <div><button class="btn btn-danger is-loading" aria-busy="true"><span class="spinner" aria-hidden="true"></span>Rejecting…</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 INPUTS -->
+  <section class="group" aria-labelledby="g2">
+    <div class="group-head"><span class="num">02</span><h2 id="g2">Inputs</h2><p>Label above, help below, errors in Danger with a mark (never colour alone).</p></div>
+    <div class="panel">
+      <div class="field-row">
+        <span class="cap">text field</span>
+        <div class="field-grid">
+          <div class="field"><span class="cap">default</span><label for="t1">Search rules</label><input id="t1" class="control" placeholder="Search rules…"><div class="help">Matches title, summary and original text.</div></div>
+          <div class="field"><span class="cap">focus</span><label for="t2">Search rules</label><input id="t2" class="control is-focus" value="formaldehyde"><div class="help">Matches title, summary and original text.</div></div>
+          <div class="field"><span class="cap">error</span><label for="t3">Rulebook code</label><input id="t3" class="control is-error" value="ff b" aria-invalid="true" aria-describedby="t3e"><div class="err" id="t3e">Use capitals, digits and hyphens, e.g. FF-B.</div></div>
+          <div class="field"><span class="cap">disabled</span><label for="t4">Rulebook code</label><input id="t4" class="control" value="FFFM-A" disabled><div class="help">Built-in rulebooks can't be renamed.</div></div>
+        </div>
+      </div>
+      <div class="field-row">
+        <span class="cap">select</span>
+        <div class="field-grid">
+          <div class="field"><span class="cap">default</span><label for="s1">Compare against</label><select id="s1" class="control"><option>GECA Furniture &amp; Fittings (Level B)</option><option>GECA Infant Mattresses</option></select><div class="help">Only rulebooks of the same kind.</div></div>
+          <div class="field"><span class="cap">focus</span><label for="s2">Compare against</label><select id="s2" class="control is-focus"><option>India DPDP Act 2023</option></select><div class="help">Only rulebooks of the same kind.</div></div>
+          <div class="field"><span class="cap">error</span><label for="s3">Kind of rulebook</label><select id="s3" class="control is-error" aria-invalid="true" aria-describedby="s3e"><option>Choose one…</option><option>Ecolabel standard</option><option>Privacy law</option></select><div class="err" id="s3e">Pick a kind so rules are matched like with like.</div></div>
+          <div class="field"><span class="cap">disabled</span><label for="s4">Compare against</label><select id="s4" class="control" disabled><option>Singapore PDPA 2012</option></select><div class="help">Upload a second law to compare.</div></div>
+        </div>
+      </div>
+      <div class="field-row">
+        <span class="cap">textarea</span>
+        <div class="field-grid">
+          <div class="field"><span class="cap">default</span><label for="a1">Reviewer note</label><textarea id="a1" class="control" placeholder="Why you accepted or changed this match…"></textarea><div class="help">Saved with the match and exported.</div></div>
+          <div class="field"><span class="cap">focus</span><label for="a2">Reviewer note</label><textarea id="a2" class="control is-focus">Level A also covers mattresses (10 years).</textarea><div class="help">Saved with the match and exported.</div></div>
+          <div class="field"><span class="cap">error</span><label for="a3">Reason for rejecting</label><textarea id="a3" class="control is-error" aria-invalid="true" aria-describedby="a3e"></textarea><div class="err" id="a3e">Say why, so the next reviewer can check it.</div></div>
+          <div class="field"><span class="cap">disabled</span><label for="a4">Reviewer note</label><textarea id="a4" class="control" disabled>Accepted by the GECA assessor on 18 Dec.</textarea><div class="help">Locked after export.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 CARDS -->
+  <section class="group" aria-labelledby="g3">
+    <div class="group-head"><span class="num">03</span><h2 id="g3">Cards</h2><p>Depth from border and background only. Interactive cards lift on hover.</p></div>
+    <div class="card-grid">
+      <div><span class="cap">base</span>
+        <div class="card"><h3>GECA Infant Mattresses</h3><p>Australia · ecolabel standard. Split into rules by criterion number.</p>
+          <div class="meta"><span>IM</span><span>41 rules</span></div></div>
+      </div>
+      <div><span class="cap">interactive · default</span>
+        <a class="card" href="#g3"><h3>What's new for me</h3><p>Moving from Level B to Level A: the rules you don't meet yet.</p>
+          <div class="meta"><span>19 rules to act on</span><span class="go">→</span></div></a>
+      </div>
+      <div><span class="cap">interactive · hover</span>
+        <a class="card is-hover" href="#g3"><h3>Strictness ladder</h3><p>The same criterion across standards, strictest first.</p>
+          <div class="meta"><span>12 ladders</span><span class="go">→</span></div></a>
+      </div>
+      <div><span class="cap">stat</span>
+        <div class="card stat"><div class="label">Matches found</div><div class="value">173</div>
+          <div class="delta"><b>+12</b> since the last run · 43 need a person</div></div>
+      </div>
+    </div>
+    <div class="card-grid" style="margin-top: calc(var(--u) * 4)">
+      <div><span class="cap">interactive · focus-visible</span>
+        <a class="card is-focus" href="#g3"><h3>PDPA self-check</h3><p>Answer twelve questions, get your gap list.</p>
+          <div class="meta"><span>5 gaps</span><span class="go">→</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 NAVIGATION -->
+  <section class="group" aria-labelledby="g4">
+    <div class="group-head"><span class="num">04</span><h2 id="g4">Navigation</h2><p>Tabs with an active underline; sidebar group with the sheet's only left-rule.</p></div>
+    <div class="nav-grid">
+      <div class="panel">
+        <span class="cap">tabs · active / hover / focus-visible / default</span>
+        <div class="tabs" role="tablist" aria-label="Match views">
+          <button class="tab" role="tab" aria-selected="true">All matches<span class="count">173</span></button>
+          <button class="tab is-hover" role="tab" aria-selected="false">Stricter<span class="count">76</span></button>
+          <button class="tab is-focus" role="tab" aria-selected="false">Conflicting<span class="count">37</span></button>
+          <button class="tab" role="tab" aria-selected="false">Needs a person<span class="count">43</span></button>
+        </div>
+        <div class="tab-body">Every match quotes both original rules and the judge's one-line reason.</div>
+      </div>
+      <div class="panel">
+        <span class="cap">sidebar group · active / hover / focus-visible / default</span>
+        <nav class="side" aria-label="Workspace">
+          <div class="side-title">Workspace</div>
+          <ul>
+            <li><a href="#g4" aria-current="page"><span class="glyph">▤</span>Rules<span class="n">233</span></a></li>
+            <li><a href="#g4" class="is-hover"><span class="glyph">⇄</span>Matches<span class="n">173</span></a></li>
+            <li><a href="#g4" class="is-focus"><span class="glyph">◐</span>Needs a person<span class="n">43</span></a></li>
+            <li><a href="#g4"><span class="glyph">↗</span>What's new for me</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 FEEDBACK -->
+  <section class="group" aria-labelledby="g5">
+    <div class="group-head"><span class="num">05</span><h2 id="g5">Feedback</h2><p>Toasts, an inline banner and an empty state. Icons are mono glyphs and CSS shapes.</p></div>
+    <div class="fb-grid">
+      <div class="panel" style="display:grid; gap: calc(var(--u) * 4)">
+        <div><span class="cap">toast · success</span>
+          <div class="toast ok" role="status"><span class="mark" aria-hidden="true">✓</span>
+            <div><div class="t">Match accepted</div><div class="d">FFFM-A GN-2.2 ↔ FF-B GN-2.2 is now in the export.</div></div>
+            <button class="x" aria-label="Dismiss">×</button></div></div>
+        <div><span class="cap">toast · error</span>
+          <div class="toast bad" role="alert"><span class="mark" aria-hidden="true">!</span>
+            <div><div class="t">Couldn't reach the API</div><div class="d">The backend didn't answer in 10 s. Your review is kept and will retry.</div></div>
+            <button class="x" aria-label="Dismiss">×</button></div></div>
+      </div>
+      <div class="panel" style="display:grid; gap: calc(var(--u) * 4); align-content: start">
+        <div><span class="cap">inline banner · warning</span>
+          <div class="banner" role="note"><span class="tri" aria-hidden="true"></span>
+            <span><strong>3 rules weren't split cleanly.</strong> Check pages 14–16 of IM before exporting.</span>
+            <button class="btn btn-secondary act" style="height:28px; font-size:13px">Show rules</button></div></div>
+        <div><span class="cap">empty state</span>
+          <div class="empty"><div class="shape" aria-hidden="true"></div>
+            <h3>No matches need a person</h3>
+            <p>Every unsure match has been reviewed.</p>
+            <button class="btn btn-secondary">Open all matches</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 DATA -->
+  <section class="group" aria-labelledby="g6">
+    <div class="group-head"><span class="num">06</span><h2 id="g6">Data</h2><p>Header row, zebra rows with hover (row 2 frozen in hover), numbers right-aligned in mono, status as dot + text.</p></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Rule</th><th>Matched with</th><th>Label</th><th>Status</th><th class="num">Confidence</th></tr></thead>
+        <tbody>
+          <tr><td><a class="row-link" href="#g6">Warranty</a> <span class="code">FFFM-A GN-2.2</span></td><td class="code">FF-B GN-2.2</td><td>Stricter</td><td><span class="status ok"><span>Accepted</span></span></td><td class="num">0.98</td></tr>
+          <tr class="is-hover"><td><a class="row-link" href="#g6">Formaldehyde emissions</a> <span class="code">FFFM-A EV-4.6</span></td><td class="code">IM EV-6.5</td><td>Equivalent</td><td><span class="status warn"><span>Needs a person</span></span></td><td class="num">0.64</td></tr>
+          <tr><td><a class="row-link is-focus" href="#g6">Consent for collection</a> <span class="code">PDPA S13</span></td><td class="code">DPDP S6</td><td>Conflicting</td><td><span class="status bad"><span>Rejected</span></span></td><td class="num">0.71</td></tr>
+          <tr><td><a class="row-link" href="#g6">Overseas transfers</a> <span class="code">PDPA S26</span></td><td class="code">DPDP S16</td><td>Stricter</td><td><span class="status idle"><span>Pending</span></span></td><td class="num">0.88</td></tr>
+          <tr><td><a class="row-link" href="#g6">Breach notification</a> <span class="code">PDPA S26D</span></td><td class="code">DPDP S8(6)</td><td>Equivalent</td><td><span class="status ok"><span>Accepted</span></span></td><td class="num">0.93</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 7 OVERLAY -->
+  <section class="group" aria-labelledby="g7">
+    <div class="group-head"><span class="num">07</span><h2 id="g7">Overlay</h2><p>Modal rendered open and static, over a dimmed page.</p></div>
+    <div class="stage">
+      <div class="behind" aria-hidden="true"><div class="ghost-card"></div><div class="ghost-card"></div><div class="ghost-card"></div><div class="ghost-card"></div><div class="ghost-card"></div><div class="ghost-card"></div></div>
+      <div class="backdrop">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="m1" aria-describedby="m1d">
+          <header><h3 id="m1">Remove this rulebook?</h3><kbd>esc</kbd></header>
+          <div class="body" id="m1d">This deletes <code>ACME-ECO</code>, its 58 rules and the 112 matches that point to them. Reviews of other rulebooks are kept.</div>
+          <footer><button class="btn btn-ghost">Keep it</button><button class="btn btn-danger">Remove rulebook</button></footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

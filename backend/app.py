@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from fastapi import FastAPI, HTTPException, Query  # noqa: E402
 from fastapi.middleware.cors import CORSMiddleware  # noqa: E402
+from fastapi.middleware.gzip import GZipMiddleware  # noqa: E402
 from fastapi.responses import StreamingResponse  # noqa: E402
 
 from crossmap import config, views  # noqa: E402
@@ -32,6 +33,8 @@ app.add_middleware(
     allow_origins=os.getenv("CORS_ORIGINS", "*").split(","),
     allow_methods=["*"], allow_headers=["*"],
 )
+# Rule texts compress ~6x (GET /rules: 851 KB -> 146 KB). Small responses are sent as they are.
+app.add_middleware(GZipMiddleware, minimum_size=1000)
 
 
 # ------------------------------------------------------------------ helpers ---
@@ -65,6 +68,7 @@ def documents():
     review = Counter(r["source_doc"] for r in rules if r.get("needs_review"))
     return [{"doc": d, **config.DOC_INFO.get(d, {"name": d, "family": config.family_of(d), "region": ""}),
              "rules": n[d], "rules_needing_review": review[d]} for d in available_docs()]
+
 
 
 @app.get("/rules", response_model=list[Rule])

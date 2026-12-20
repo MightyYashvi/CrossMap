@@ -1,0 +1,218 @@
+@import "tailwindcss";
+@import "shadcn/tailwind.css";
+@import "../styles/themes.css";
+@import "../styles/theme-paper.css";
+
+/* `dark:` utilities follow the active mode: dark, unless <html> has mode-light, or mode-system and a light OS. */
+@custom-variant dark {
+  :root:not(.mode-light):not(.mode-system) & {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root.mode-system & {
+      @slot;
+    }
+  }
+}
+
+/* Semantic tokens (src/styles/themes.css) exposed as Tailwind colours: bg-canvas, text-fg-muted, border-line … */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-selected: var(--selected);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-focus: var(--focus);
+  --color-highlight: var(--highlight);
+
+  --color-positive: var(--positive);
+  --color-positive-soft: var(--positive-soft);
+  --color-positive-fg: var(--positive-fg);
+  --color-positive-line: var(--positive-line);
+  --color-caution: var(--caution);
+  --color-caution-soft: var(--caution-soft);
+  --color-caution-fg: var(--caution-fg);
+  --color-caution-line: var(--caution-line);
+  --color-critical: var(--critical);
+  --color-critical-soft: var(--critical-soft);
+  --color-critical-fg: var(--critical-fg);
+  --color-critical-line: var(--critical-line);
+  --color-neutral: var(--neutral);
+  --color-neutral-soft: var(--neutral-soft);
+  --color-neutral-fg: var(--neutral-fg);
+  --color-neutral-line: var(--neutral-line);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-fg: var(--info-fg);
+  --color-info-line: var(--info-line);
+
+  --color-doc-1: var(--doc-1);
+  --color-doc-2: var(--doc-2);
+  --color-doc-3: var(--doc-3);
+  --color-doc-4: var(--doc-4);
+  --color-doc-5: var(--doc-5);
+  --color-on-doc: var(--on-doc);
+
+  /* shadcn/ui names, kept so the components in components/ui work unchanged. Aliases only. */
+  --color-background: var(--canvas);
+  --color-foreground: var(--fg);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--fg);
+  --color-popover: var(--surface);
+  --color-popover-foreground: var(--fg);
+  --color-primary-foreground: var(--on-primary);
+  --color-secondary: var(--sunken);
+  --color-secondary-foreground: var(--fg);
+  --color-muted: var(--sunken);
+  --color-muted-foreground: var(--fg-muted);
+  --color-accent: var(--selected);
+  --color-accent-foreground: var(--fg);
+  --color-destructive: var(--critical);
+  --color-border: var(--line);
+  --color-input: var(--line-strong);
+  --color-ring: var(--focus);
+
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+  --font-heading: var(--font-inter);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  --radius: 0.625rem;
+}
+
+@layer base {
+  * {
+    @apply border-line outline-focus/50;
+  }
+  body {
+    @apply bg-canvas text-fg;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/* ------------------------------------------------------------ CrossMap look --- */
+/* Product-page calm: near-black canvas, charcoal cards with large radii, tight sans headings,
+   one soft violet accent. Previews fade out at their edges instead of ending in a hard line. */
+
+@layer base {
+  h1, h2, h3 {
+    font-weight: 500;
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--primary) 35%, transparent);
+  }
+}
+
+/* headings and display numbers: same sans, tighter */
+@utility font-heading {
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* a card */
+@utility surface {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 1px 2px color-mix(in srgb, #000 6%, transparent);
+}
+
+/* quiet hover for clickable cards and rows */
+@utility lift {
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+  &:hover {
+    border-color: var(--line-strong);
+    transform: translateY(-2px);
+  }
+}
+
+/* small label above headings */
+@utility eyebrow {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--fg-muted);
+}
+
+/* content that runs off the right / bottom edge fades out, as if it continues */
+@utility fade-right {
+  mask-image: linear-gradient(to right, #000 70%, transparent);
+}
+@utility fade-bottom {
+  mask-image: linear-gradient(to bottom, #000 65%, transparent);
+}
+
+/* inline code / rule ids in running text */
+@utility chip-code {
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+  font-size: 0.85em;
+  padding: 0.1em 0.4em;
+  border-radius: 0.35rem;
+  background: var(--selected);
+  color: var(--primary);
+}
+
+@keyframes cm-rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes cm-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cm-open {
+  from { opacity: 0; transform: translateY(-3px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes cm-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@utility animate-page { animation: cm-rise 380ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@utility animate-rise { animation: cm-rise 380ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@utility animate-open { animation: cm-open 220ms ease-out both; }
+@utility animate-fade { animation: cm-fade 300ms ease both; }
+@keyframes cm-slide {
+  from { opacity: 0; transform: translateX(16px); }
+  to { opacity: 1; transform: none; }
+}
+@utility animate-slide { animation: cm-slide 600ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+/* feature previews: a scan line reading a page, a connector drawing itself, a verdict landing */
+@keyframes cm-scan { from { transform: translateY(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } to { transform: translateY(var(--scan-to, 150px)); opacity: 0; } }
+@keyframes cm-draw { from { stroke-dashoffset: var(--len, 100); } to { stroke-dashoffset: 0; } }
+@keyframes cm-pop { from { opacity: 0; transform: scale(0.92) translateY(4px); } to { opacity: 1; transform: none; } }
+@utility animate-scan { animation: cm-scan 1.6s cubic-bezier(0.4, 0, 0.2, 1) both; }
+@utility animate-draw { stroke-dasharray: var(--len, 100); animation: cm-draw 600ms cubic-bezier(0.65, 0, 0.35, 1) both; }
+@utility animate-pop { animation: cm-pop 380ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+@utility animate-grow { transform-origin: left; animation: cm-grow 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+/* children appear one after another */
+@utility stagger {
+  & > * { animation: cm-rise 360ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  & > *:nth-child(2) { animation-delay: 30ms; }
+  & > *:nth-child(3) { animation-delay: 60ms; }
+  & > *:nth-child(4) { animation-delay: 90ms; }
+  & > *:nth-child(5) { animation-delay: 120ms; }
+  & > *:nth-child(6) { animation-delay: 150ms; }
+  & > *:nth-child(7) { animation-delay: 180ms; }
+  & > *:nth-child(n + 8) { animation-delay: 210ms; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+  }
+}
